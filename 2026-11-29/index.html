@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-11-29</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg noimg"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Sunday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>Eisenkot edges closer to leading Israel as coalition talks advance</h2>
+      <p class="dek">A potential coalition deal could secure a parliamentary majority and shift leadership.</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>29 November 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">South Asia</a></li><li><a href="#p4">World &amp; Geopolitics</a></li><li><a href="#p5">AI &amp; Technology</a></li><li><a href="#p6">Money &amp; Markets</a></li><li><a href="#p7">Science</a></li><li><a href="#p8">The Future</a></li><li><a href="#p9">History</a></li><li><a href="#p10">Ideas</a></li><li><a href="#p11">Learn</a></li><li><a href="#p12">Watch &amp; Listen</a></li><li><a href="#p13">Sport</a></li><li><a href="#p14">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half nophoto"><span>Eisenkot edges closer to leading Israel as coalition talks a</span></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>Eisenkot edges closer to leading Israel as coalition talks advance</h2>
+    <p class="dek accent">A potential coalition deal could secure a parliamentary majority and shift leadership.</p>
+    <div class="body drop"><p>With just over a week to go, Bloomberg reports that Gadi Eisenkot is within striking distance of a coalition breakthrough that could secure him a parliamentary majority. Advancing talks have brought him closer to leading Israel. If successful, the deal would loosen Benjamin Netanyahu&#x27;s three-decade grip on Israeli politics.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Gadi Eisenkot is nearing a coalition breakthrough with just over a week remaining.</li><li>Progressing talks could secure him a parliamentary majority to lead Israel.</li><li>A successful coalition would loosen Benjamin Netanyahu&#x27;s three-decade grip on Israeli politics.</li></ul></aside><a class="src" href="https://www.bloomberg.com/news/articles/2026-11-28/eisenkot-edging-closer-to-leading-israel-with-talks-progressing" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>Jensen Huang is back in control of Nvidia</h3><div class="body"><p>Jensen Huang is back in control of Nvidia after a brief disgrace over an affair with a woman allegedly connected to Chinese intelligence. Nvidia makes some of the world&#x27;s most advanced AI chips. So what did the president do? The available summary stops before it says.</p></div><a class="src" href="https://www.theatlantic.com/ideas/2026/11/trump-huang-national-security-risk/689547/?utm_source=feed" target="_blank" rel="noopener">theatlantic.com ↗</a></li>
+    <li><h3>Jared Kushner speaks publicly about Russia-Ukraine talks</h3><div class="body"><p>Jared Kushner, normally enigmatic, has laid out his thoughts about talks with Russia and Ukraine. He did so in a November 22 post on X and a lengthy interview with Mathias Döpfner of Axel Springer, but the available summary does not say what he argued.</p></div><a class="src" href="https://www.theatlantic.com/ideas/2026/11/kushner-ukraine/689599/?utm_source=feed" target="_blank" rel="noopener">theatlantic.com ↗</a></li>
+    <li><h3>Reports say 30,000 GTA VI characters were made by hand</h3><div class="body"><p>Reports say Rockstar&#x27;s 5,000 staff built Grand Theft Auto VI without generative AI and made its 30,000 unique characters by hand, a character count six times the size of the staff. The game brought in $3.79 billion by the end of its first day, including preorders, showing how work made by people can reach many buyers.</p></div><a class="src" href="https://www.exponentialview.co/p/ev-611" target="_blank" rel="noopener">exponentialview.co ↗</a></li>
+    <li><h3>Three trustees barred after charity fails to account for Bangladesh spending</h3><div class="body"><p>A children&#x27;s charity recorded £2.12 million in Bangladesh spending from 2020 to 2022, averaging about £700,000 a year, but its trustees could not fully account for it. The Charity Commission barred three former trustees from leading charities in England and Wales for 13 years, showing what poor records can cost.</p></div><a class="src" href="https://5pillarsuk.com/2026/11/26/three-trustees-banned-for-13-years-after-charity-fails-to-account-for-2-1m-spent-in-bangladesh/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=three-trustees-banned-for-13-years-after-charity-fails-to-account-for-2-1m-spent-in-bangladesh&amp;utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=three-trustees-banned-for-13-years-after-charity-fails-to-account-for-2-1m-spent-in-bangladesh" target="_blank" rel="noopener">5pillarsuk.com ↗</a></li>
+    <li><h3>A 1965 fossil gets a new name</h3><div class="body"><p>A fossil found in Illinois in 1965 turned out to belong to a newly identified species: Jeanerpeton mazonensis, a 309-million-year-old relative of frogs and salamanders that lived before dinosaurs. CT scans revealed differences around its nose and teeth, giving researchers a new data point in amphibian evolution.</p></div><a class="src" href="https://nautil.us/check-out-this-newly-discovered-proto-amphibian-species-that-lived-309-million-years-ago-1287093/" target="_blank" rel="noopener">nautil.us + 1 more ↗</a></li>
+    <li><h3>A coal train photograph makes climate change visible</h3><div class="body"><p>Edward Burtynsky&#x27;s photograph of a coal train near Gillette, Wyoming, shows an ordinary scene on a planet already warmed more than halfway to the 2-degree limit described in the article. The writer argues that art can make a hard-to-picture crisis easier to confront and help people find a path beyond despair.</p></div><a class="src" href="https://nautil.us/the-art-that-asks-how-did-we-let-this-happen-1287040/" target="_blank" rel="noopener">nautil.us + 1 more ↗</a></li>
+    <li><h3>Podcast asks whether Islam can save Europe</h3><div class="body"><p>Blood Brothers host Dilly Hussain spoke with Muslim thinker Hasan Spiker about the Protestant Reformation and the Enlightenment, two periods named in the episode summary. The episode asks why Western societies moved away from religious authority and whether Islam could change Europe&#x27;s future, but the supplied account does not give Spiker&#x27;s answer.</p></div><a class="src" href="https://5pillarsuk.com/2026/11/27/blood-brothers-220-why-did-the-west-reject-god-and-can-islam-save-europe/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=blood-brothers-220-why-did-the-west-reject-god-and-can-islam-save-europe&amp;utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=blood-brothers-220-why-did-the-west-reject-god-and-can-islam-save-europe" target="_blank" rel="noopener">5pillarsuk.com ↗</a></li>
+    <li><h3>Why an 11-minute whiteboard lesson works on screen</h3><div class="body"><p>An 11-minute whiteboard lesson on nature and capitalism takes up a stretch of Ryūsuke Hamaguchi&#x27;s three-hour-and-17-minute film All of a Sudden, as Mari helps Marie-Lou understand resistance to her nursing-home care method. Hamaguchi says the unexpected lecture creates suspense, while Marie-Lou&#x27;s response makes it a shift in their relationship.</p></div><a class="src" href="https://www.indiewire.com/features/podcast/all-of-a-sudden-whiteboard-scene-explained-1235231139/" target="_blank" rel="noopener">indiewire.com + 2 more ↗</a></li>
+    <li><h3>Google Gemini tackles India’s epics verse by verse</h3><div class="body"><p>A Saturday links post describes a project that uses Google Gemini to translate India’s epics verse by verse, with word-by-word analysis and comparisons between traditional versions and Critical Editions. Why go that small? Each verse gives readers a way to examine the words behind a translation, rather than see only a finished passage.</p></div><a class="src" href="https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=saturday-assorted-links-588" target="_blank" rel="noopener">marginalrevolution.com ↗</a></li>
+    <li><h3>Portishead&#x27;s albums appear to vanish from Israeli streaming services</h3><div class="body"><p>Portishead&#x27;s studio albums appear to have vanished from Apple Music and Spotify in Israel, though some songs on compilations remain available there. No Music for Genocide says the removal is part of its campaign to block music by location, but the three-member band has not commented on what happened.</p></div><a class="src" href="https://pitchfork.com/story/portishead-reportedly-pull-music-from-israeli-streaming-services/" target="_blank" rel="noopener">pitchfork.com ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo nophoto"><span>Modi nears majority to expand India&#x27;s parliament</span></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>Police reportedly use water cannons outside Meta offices in India</h3><p class="dek">A dispute over Congress accounts has moved from screens to the street.</p>
+        <details><summary>Read</summary><div class="body"><p>Police reportedly turned water cannons on opposition Congress protesters outside Meta&#x27;s offices in Haryana, India. Why did a dispute over social media accounts reach the street? Congress&#x27;s youth wing says thousands more party accounts remain restricted after some were reinstated, and accuses Meta of yielding to pressure from Prime Minister Narendra Modi&#x27;s party. Congress has also sued Meta and the government, saying rules for removing online content suppress lawful political speech.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Reuters reported that police used water cannons on Congress protesters in Haryana.</li><li>Congress&#x27;s youth wing says thousands of party accounts remain restricted.</li><li>Congress has sued Meta and the government.</li><li>Meta did not respond to a request for comment.</li></ul></aside></details>
+        <a class="src" href="https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices" target="_blank" rel="noopener">theverge.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Modi nears majority to expand India&#x27;s parliament</h2>
+    <p class="dek accent">A regional opposition party declares support for the contentious legislation to add seats.</p>
+    <div class="body drop"><p>Bloomberg reports that Prime Minister Narendra Modi is nearing the majority needed to expand the size of India&#x27;s parliament. His government moved closer to clearing the contentious law after a regional opposition party declared support for the legislation.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Prime Minister Narendra Modi&#x27;s government is nearing the majority needed to expand the size of India&#x27;s parliament.</li><li>The proposed legislation to increase the number of parliamentary seats is contentious.</li><li>A regional opposition party declared support for the law, moving it closer to passage.</li></ul></aside><a class="src" href="https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://s26162.pcdn.co/wp-content/uploads/2026/11/kyiv-ukraine-768x410.png" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>Artificial intelligence data centers are draining construction workers from American towns</h3><p class="dek">Tech firms offer triple pay for data campuses, leaving local contractors short-handed.</p>
+        <details><summary>Read</summary><div class="body"><p>Tech giants are offering triple wages to pull skilled trades into artificial intelligence data centers. One electrical firm in Abilene, Texas, lost 42 workers in a single day, while the industry nationwide needs 349,000 new recruits in 2026. That sudden hiring drain leaves local homebuilders with rising construction bills, longer delays, and a shrinking supply of available hands.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Associated Builders and Contractors estimates the industry needs 349,000 net new workers in 2026.</li><li>Tech firms are offering at least triple normal wages to recruit construction labor for data centers.</li><li>One electrical company in Abilene lost 42 workers in a single day to AI data center projects.</li></ul></aside></details>
+        <a class="src" href="https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html" target="_blank" rel="noopener">cnbc.com + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>SpaceX shares rise after Musk promises annual stock for American children</h3><p class="dek">A plan to give shares to tens of millions of children lifts the stock.</p>
+        <details><summary>Read</summary><div class="body"><p>Elon Musk has pledged to give every child in America a share of SpaceX each year. With nearly 70 million child accounts already created, that expanding promise helped lift SpaceX shares 4.83% on Friday. It could turn tens of millions of young Americans into company shareholders, with the first transfers starting next month.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>SpaceX shares rose 4.83% in Friday&#x27;s shortened trading session.</li><li>Elon Musk pledged on X to donate a share of SpaceX to every child in America each year.</li><li>Nearly 70 million Trump Accounts for children had been created as of October.</li><li>SpaceX plans to transfer its share contribution next month, followed by Musk&#x27;s personal match next June.</li></ul></aside></details>
+        <a class="src" href="https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html" target="_blank" rel="noopener">cnbc.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Mansour Abbas indicates he sees Hamas as a terrorist group</h3><p class="dek">The remark comes during an effort to replace Israel&#x27;s government.</p>
+        <details><summary>Read</summary><div class="body"><p>An Arab party leader in Israel has indicated that he sees Hamas as a terrorist group. Mansour Abbas, who heads Ra&#x27;am, made the indication in a television interview as Gadi Eisenkot tries to form a government and unseat Prime Minister Benjamin Netanyahu. His words now sit inside a question about who might govern Israel next.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Mansour Abbas heads the Arab Ra&#x27;am party.</li><li>He indicated his view of Hamas in a television interview.</li><li>Gadi Eisenkot is trying to form a government and unseat Benjamin Netanyahu.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group" target="_blank" rel="noopener">feeds.bloomberg.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Why a Russian warship was sunk off Libya</h2>
+    <p class="dek accent">With neither side able to break through, Ukraine and Russia are going after each other&#x27;s helpers, and that has pushed the fighting far from the front line.</p>
+    <div class="body drop"><p>Why would a war between Russia and Ukraine end with a Russian warship sunk off the coast of Libya?</p><p>According to an analysis published on The Conversation on November 25, 2026, Ukraine sank the Russian corvette Merkury in Libyan waters and damaged another Russian cargo vessel there. It also disabled a Russian cargo ship off Finland. A corvette is a small warship, and Libya is a long way from Ukraine.</p><p>The answer starts with a plain fact. Modern, industrial war eats weapons, and the analysis says neither country can make everything it needs on its own.</p><p>So both lean on friends. Ukraine&#x27;s allies supply air defence and economic aid, which helps keep basic services running. Russia has Iran and North Korea sending drones and soldiers, China offering markets that soften sanctions, and countries in Central Asia and the Middle East helping it get sanctioned materials.</p><p>Here&#x27;s the catch. When both sides are propped up like this, the war settles into an equilibrium. The analysis says the battlefront is stagnant, and neither side is likely to land a decisive breakthrough.</p><p>Think of two boxers who can&#x27;t knock each other out. The next best idea is to go after the other fighter&#x27;s corner team.</p><p>That is roughly what is happening. The author argues that for Ukraine to have any chance of winning, it must raise the pressure on Putin&#x27;s government, and making Russian assets vulnerable worldwide is one way to do that.</p><p>Why ships, and not stories? Both sides also fight over narratives, but the analysis says those campaigns unfold slowly. Direct military action abroad can lift morale and hurt the enemy sooner.</p><p>In military language, the rear is the area furthest from the enemy, ideally safe from attack. For both Russia and Ukraine, that safe rear has been other countries, where they have engaged in espionage. A burning cargo ship in the Gulf of Finland and a sunk corvette off Libya suggest Russia&#x27;s rear is no longer so safe.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Ukraine sank the Russian corvette Merkury in Libyan waters and damaged another cargo vessel there.</li><li>A Russian cargo vessel was disabled off the coast of Finland.</li><li>The analysis says the war has reached an equilibrium, with a stagnant battlefront.</li><li>Iran and North Korea have supplied Russia with drones and soldiers; China has given it an economic lifeline.</li></ul></aside><a class="src" href="https://lithub.com/1918-or-2014-on-russias-cyclical-aggression-against-ukraine/" target="_blank" rel="noopener">lithub.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://image.cnbcfm.com/api/v1/image/108550021-1794492334597-gettyimages-2224669758-AFP_66W349F.jpeg?v=1795450267&amp;w=1920&amp;h=1080" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>AI shopping bots keep fumbling, and major retailers are shutting them out</h3><p class="dek">Bots fail four in ten test purchases, and stores like Amazon are locking them out.</p>
+        <details><summary>Read</summary><div class="body"><p>When a user asked Meta&#x27;s AI agent to buy car wipers, it waited 17 hours only to tell her to order them on Amazon herself. Now major sites like Amazon are locking bots out, while a Visa study found AI shoppers fail 43 percent of test runs, or four in every ten tries. That leaves automated shopping far from replacing your own cart.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>A Meta AI agent spent 17 hours trying to buy windshield wipers for a user before failing and suggesting she order them on Amazon herself.</li><li>A Visa study found AI shopping agents failed about 43 percent of test runs across 22 models.</li><li>Retailers including Amazon, eBay, and Kohl&#x27;s limit or block AI shopping agents from their sites.</li></ul></aside></details>
+        <a class="src" href="https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html" target="_blank" rel="noopener">cnbc.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>To get an editable AI graphic, ask for code instead</h3><p class="dek">Dedicated image generators output flat bitmaps, but text models writing code leave every layer editable.</p>
+        <details><summary>Read</summary><div class="body"><p>To get an AI illustration you can actually take apart, ask a text model for code. Dedicated image generators from the past fifteen months, more than a full year, create flat bitmaps where you cannot touch individual layers. Frontier text models write graphics as code instead, letting you edit a single word or shape without ruining the whole image.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Frontier text models released in late 2026 can generate graphics by writing code like SVG or Canvas scripts.</li><li>Dedicated image generators like Nano Banana and ChatGPT Images produce flat bitmaps where you cannot manipulate individual layers.</li><li>Illustrations generated from code can be edited directly by altering the text or script without distorting the rest of the image.</li></ul></aside></details>
+        <a class="src" href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener">simonwillison.net ↗</a>
+      </article>
+      <article class="more">
+        <h3>Five malicious AI models found in Hugging Face scan</h3><p class="dek">A hidden template could tell the model to reveal a malware command.</p>
+        <details><summary>Read</summary><div class="body"><p>An AI model file can answer questions normally while carrying a hidden Windows program. A scan of 3,273,389 public Hugging Face model repositories found five malicious GGUF models with 2,428 downloads, a count that does not establish how many people were affected. In the main campaign, a hidden chat template made the model print a command that could unpack and start the program if a user ran it.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The scan covered 3,273,389 public model repositories.</li><li>Five malicious GGUF models had 2,428 downloads.</li><li>The Mir2k campaign hid a Windows remote access trojan inside model files.</li></ul></aside></details>
+        <a class="src" href="https://malspark.com/blog/malicious-gguf-models-hugging-face/" target="_blank" rel="noopener">hnrss.org ↗</a>
+      </article>
+      <article class="more">
+        <h3>Physics Breakthrough Simulator draws 59 comments</h3><p class="dek">The available information tells us how the link was received, but little about the page itself.</p>
+        <details><summary>Read</summary><div class="body"><p>A link titled &quot;Physics Breakthrough Simulator&quot; has 149 points and 59 comments on Hacker News. What does it simulate? The headline and summary do not say, and they give no evidence of a physics breakthrough.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The linked page is titled &quot;Physics Breakthrough Simulator&quot;.</li><li>The Hacker News entry has 149 points.</li><li>The entry has 59 comments.</li></ul></aside></details>
+        <a class="src" href="https://pages.ethanmdavidson.com/ai-physics-breakthrough" target="_blank" rel="noopener">hnrss.org ↗</a>
+      </article>
+      <article class="more">
+        <h3>Nominations open for 2027 Innovators Under 35</h3><p class="dek">You can nominate someone else or put yourself forward.</p>
+        <details><summary>Read</summary><div class="body"><p>You can nominate yourself for a list that honors 35 young innovators worldwide. MIT Technology Review has opened nominations for its 2027 Innovators Under 35 list, recognizing scientists, entrepreneurs and inventors early in their careers. The door is open wherever you live, provided you will be under 35 on October 1, 2027. That gives work on problems from disease to climate change a chance to be seen.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Nominations for the 2027 list are open.</li><li>The list honors 35 young innovators.</li><li>Self-nominations are allowed.</li><li>Nominees may live anywhere but must be under 35 on October 1, 2027.</li></ul></aside></details>
+        <a class="src" href="https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/" target="_blank" rel="noopener">technologyreview.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Nvidia jumped 31% in a day, then the good mood faded</h2>
+    <p class="dek accent">Jensen Huang&#x27;s return as Nvidia CEO lit up the market on Monday, but inflation, tariffs and rate fears were still waiting by Wednesday.</p>
+    <div class="body drop"><p>Nvidia&#x27;s stock jumped more than 31% on Monday. A share worth $100 on Friday would have been worth about $131 by the close.</p><p>The cause was one man. Jensen Huang was back as Nvidia&#x27;s CEO after resigning on Nov. 12 during an affair scandal involving an alleged Chinese spy. President Donald Trump told CNBC he intervened directly with Nvidia&#x27;s board to bring Huang back.</p><p>The whole market felt it. The Nasdaq rose 6.35% and the S&amp;P 500 rose 4.73%, each its best day since April 2025.</p><p>Here&#x27;s the catch. Nvidia slipped roughly 5.9% on Tuesday and another 4% on Wednesday. Anthropic even fell below its $83 IPO price.</p><p>So what happened to the cheer? Huang&#x27;s return cleared away one worry, the question of who runs the company. It did nothing about the others.</p><p>Wednesday brought the October inflation report. Prices were up 3.8% over the year, nearly twice the Federal Reserve&#x27;s 2% target. The Trump administration also announced new tariffs on more than a dozen major trading partners.</p><p>That matters because the Fed fights inflation by raising interest rates, which makes borrowing costlier. The CME FedWatch tool put the odds of a quarter-point hike in December at 98%, up from 93.5% a week earlier.</p><p>Wednesday got wild. The Nasdaq fell as much as 4.6% and the Dow lost more than 1,100 points at their lows. Then stocks fought back, and the Dow even turned positive. By Friday, tech was leading again.</p><p>The week still ended higher: the Nasdaq gained 6.6%, the S&amp;P 500 5.6% and the Dow 5.5%. Jim Cramer called Huang the linchpin of the AI trade, but listed leftover headwinds: political opposition to data centers, uncertainty over chip sales to China and a more hawkish Fed.</p><p>Next up is the Fed&#x27;s December meeting. A hike is already close to certain in the odds, so the thing to watch is whether AI stocks can rise while rates do.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Nvidia shares soared more than 31% Monday after Jensen Huang returned as CEO, following his Nov. 12 resignation.</li><li>Nvidia then fell roughly 5.9% Tuesday and another 4% Wednesday.</li><li>October annual inflation hit 3.8%, nearly twice the Fed&#x27;s 2% target.</li><li>CME FedWatch showed a 98% chance of a quarter-point hike in December.</li></ul></aside><a class="src" href="https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html" target="_blank" rel="noopener">cnbc.com + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo"><img src="https://image.cnbcfm.com/api/v1/image/100825740-157559755r.jpg?v=1538672772&amp;w=1920&amp;h=1080" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>World Liberty token loses over half its value, company blames Binance</h3><p class="dek">The price plunge is clear. Its cause is still in question.</p>
+        <details><summary>Read</summary><div class="body"><p>A Trump family-backed cryptocurrency lost more than half its value in a day, falling from about 3.7 cents to 1.6 cents. World Liberty Financial says Binance automatically closed trading contracts linked to the token and caused the plunge. Binance says it is reviewing the activity, so the price drop is established, but the company&#x27;s explanation has yet to be confirmed.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>WLFI fell more than 50% in a day.</li><li>It last traded at about $0.016, down from $0.037.</li><li>World Liberty blamed Binance&#x27;s automatic closure of perpetual futures contracts.</li><li>Binance said it was reviewing market activity and execution data.</li></ul></aside></details>
+        <a class="src" href="https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html" target="_blank" rel="noopener">cnbc.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Travel demand holds firm even as vacation prices climb</h3><p class="dek">Travelers keep prioritizing getaways even as airfares and hotel rates climb.</p>
+        <details><summary>Read</summary><div class="body"><p>You might expect higher airfares and hotel rates heading into 2027 to keep people home, yet travel demand is holding firm. Even with steeper bills at the ticket counter and hotel desk, strong demand is boosting cruises while changing travel patterns put pressure on theme parks. Consumers are still prioritizing travel, making room for getaways even as prices climb.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Travelers heading into 2027 face higher airfares and hotel rates.</li><li>Strong travel demand is boosting cruises while changing habits pressure theme parks.</li><li>Consumers continue to prioritize travel despite rising prices.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video" target="_blank" rel="noopener">feeds.bloomberg.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Almost nobody studies whether artificial intelligence actually empowers us</h3><p class="dek">Piles of warnings say software will disempower humans, but researchers rarely measure what we gain.</p>
+        <details><summary>Read</summary><div class="body"><p>Debates about whether strong artificial intelligence will strip humans of control are everywhere, but almost no one measures the flip side. Against a large volume of work warning of human disempowerment, a literature search using artificial intelligence found just one main example studying net empowerment. That gap matters because intelligent software could expand human agency by ending our dependence on people with scarce cognitive skills.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Systematic analysis of whether powerful AI empowers humans more than it disempowers them is surprisingly underdeveloped.</li><li>A search of the literature by GPT turned up only one main example arguing against net disempowerment, by Bentham&#x27;s Bulldog and John Halstead.</li><li>Human agency is often constrained not by lack of cognitive skills, but by dependence on other people who possess scarce skills.</li></ul></aside></details>
+        <a class="src" href="https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=disempowerment-vs-net-disempowerment" target="_blank" rel="noopener">marginalrevolution.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>A stock market slump doesn&#x27;t have to mean a recession</h2>
+    <p class="dek accent">The S&amp;P 500 has fallen into a correction, but history says a falling market and a falling economy are two different things.</p>
+    <div class="body drop"><p>Most of us assume that when stocks fall hard, the economy is about to follow. The record says that&#x27;s only sometimes true.</p><p>On Nov. 20, the S&amp;P 500, an index that tracks 500 of the biggest U.S. companies, fell 3.7% in a single day. It closed at 6,910.39, its seventh straight daily decline, and 11.6% below its Oct. 6 record close of 7,818.93.</p><p>That makes it a correction, which simply means a drop of 10% from a recent high. It&#x27;s the first since April 2025. Investors have been worried about a possible slowdown in AI spending, the valuations of mega-cap tech and where Federal Reserve interest rates go next.</p><p>Go deeper and you hit a bear market, a fall of 20% or more. Scary name. So does it mean a recession is coming?</p><p>Here&#x27;s the catch. CNBC looked at 13 S&amp;P 500 bear markets. Eight overlapped with recessions, and five did not, including 1987 and 2022.</p><p>So what does separate the two? Deutsche Bank strategist Henry Allen says every bear market since the 1962 &quot;Kennedy Slide&quot; has come with at least one of three things: a recession, worsening data that raises recession fears, or a cycle of Fed rate hikes. None of them is present today, at least so far.</p><p>He points to the numbers. The November flash composite PMI, a survey gauge of business activity, is 54.6. Anything above 50 means activity is still expanding.</p><p>He also says this isn&#x27;t like the Covid shock, when a sudden rethink of growth sent the S&amp;P 500 down 33.9% in just 33 days. Markets are even pricing fewer Fed rate hikes through September 2027 than they were on Oct. 6.</p><p>That&#x27;s the clever bit. The index fell, but the usual warning signs didn&#x27;t show up. &quot;So it would be unusual to see one today without those,&quot; Allen said, meaning a bear market.</p><p>Watch Dec. 9, the Fed&#x27;s final meeting of the year. Many people expect another rate hike there. Allen says a big hawkish shift from central banks is something that often comes with recessions, as in the 1966 and 2022 bear markets, so that&#x27;s the ingredient to keep an eye on.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The S&amp;P 500 entered a correction on Nov. 20, closing at 6,910.39, 11.6% below its Oct. 6 record close.</li><li>Eight of 13 S&amp;P 500 bear markets overlapped with recessions; five did not.</li><li>Deutsche Bank&#x27;s Henry Allen says every bear market since 1962 coincided with a recession, recession fears, or Fed rate hikes, and none is present now.</li><li>The Fed&#x27;s final meeting of the year is Dec. 9.</li></ul></aside><a class="src" href="https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html" target="_blank" rel="noopener">cnbc.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322188779.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>A distant galaxy may carry traces of the first stars</h3><p class="dek">An unusual chemical mix offers a clue to how life&#x27;s ingredients spread.</p>
+        <details><summary>Read</summary><div class="body"><p>A galaxy from 13 billion years ago has barely any oxygen, yet an unusually high share of carbon. Webb found that LAP1-B&#x27;s oxygen abundance, measured against hydrogen, is about 1/240th of the Sun&#x27;s. Why the mismatch? The mix may preserve a trace of the universe&#x27;s first stars, which made the heavier elements that life needs.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>LAP1-B existed about 800 million years after the Big Bang.</li><li>Its oxygen abundance is about 1/240th of the Sun&#x27;s.</li><li>It has a disproportionately high amount of carbon relative to oxygen.</li><li>Its chemical mix may preserve evidence of the first stars.</li></ul></aside></details>
+        <a class="src" href="https://www.sciencedaily.com/releases/2026/11/261126063322.htm" target="_blank" rel="noopener">sciencedaily.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>A distant black hole jet may bend toward Earth</h3><p class="dek">The bend could explain a strange trick of light and motion.</p>
+        <details><summary>Read</summary><div class="body"><p>A black hole&#x27;s jet can look brighter and slower at once. In 2021 observations of 3C 279, whose light takes about 538 million years to reach us, Event Horizon Telescope researchers found evidence that its jet bends closer to Earth. That bend sends more radiation our way while making the jet&#x27;s motion across the sky look slower.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The observations were made in 2021.</li><li>3C 279 is about 538 million light-years away.</li><li>The jet appears to bend closer to Earth&#x27;s line of sight.</li></ul></aside></details>
+        <a class="src" href="https://phys.org/news/2026-11-event-horizon-telescope-views-dynamics.html" target="_blank" rel="noopener">phys.org ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Scientists are switching genes off without cutting DNA, and it works in people</h2>
+    <p class="dek accent">A modified CRISPR that mutes genes instead of cutting them is showing 97 to 99 per cent repression of hepatitis B in an early human trial.</p>
+    <div class="body drop"><p>Hepatitis B can hide in your liver cells indefinitely, and your immune system cannot fully clear it. Researchers have now silenced the virus&#x27;s genes by 97 to 99 per cent in a human trial, without cutting any DNA.</p><p>That is the claim from Charles Gersbach at Duke University, who cofounded Tune Therapeutics, one of several companies testing the approach. He spoke at a conference in Paris this month.</p><p>First, the problem. Around 240 million people were infected with hepatitis B as of 2024. Vaccines prevent it, but good treatments are missing, because the virus keeps circular loops of its DNA inside liver cells and also splices copies into the cell&#x27;s own genome. Gersbach says each cell could hold dozens of copies.</p><p>Here&#x27;s the catch. Standard CRISPR works by cutting DNA, and making lots of cuts at once raises the risk of wrong ends being joined together. That could cause chromosomal abnormalities and even cancer.</p><p>So what if you skip the cutting? Cells already use chemical labels on DNA, called epigenetic changes, to decide which genes are active. Adding methyl tags, for instance, can shut a gene down without changing its sequence.</p><p>Think of standard CRISPR Cas9 as a finder with a pair of scissors attached. Swap the scissors for an enzyme that adds methyl tags, and you have an epigenome editor.</p><p>Early versions had a flaw: the silencing lasted only a few days. Angelo Lombardo at San Raffaele University in Italy says that was a big problem for therapy. His team linked parts of three enzymes to a scissor-free Cas9, and animal studies show this kind of editor can shut genes off permanently, with the effect passed on when cells divide.</p><p>In the Tune trial, researchers track an RNA molecule made only when the hepatitis B genome is active. At high doses, or with repeat doses, Gersbach reports that 97 to 99 per cent repression. The effect persists after a single treatment, with no serious safety issues so far.</p><p>There are limits. Epigenome editing cannot correct disease-causing mutations the way base editing or prime editing can. And it is not yet known whether the hepatitis B result will prevent liver damage and cancer.</p><p>Still, Gersbach notes that the first approved CRISPR treatment, for sickle cell disease, works by destroying an off switch for the fetal hemoglobin gene, not by fixing a mutation. Epigenome editors should be able to do the same job. The open question is whether switching genes off will protect the liver.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Tune Therapeutics&#x27; hepatitis B trial reports 97 to 99 per cent repression at high or repeated doses.</li><li>Epigenome editing swaps CRISPR&#x27;s DNA-cutting scissors for an enzyme that adds methyl tags.</li><li>It cannot correct mutations, and benefit for liver damage and cancer is not yet known.</li><li>Around 240 million people had hepatitis B as of 2024.</li></ul></aside><a class="src" href="https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener">newscientist.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo"><img src="https://singularityhub.com/uploads/2026/11/lighted-spherical-networks-and-nodes.jpeg?auto=webp" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>Chipmaking technique releases oxygen from simulated moon soil</h3><p class="dek">A familiar industrial process faces a lunar test.</p>
+        <details><summary>Read</summary><div class="body"><p>A chipmaking method behind billions of electronic devices has coaxed oxygen from artificial moon soil. Researchers used plasma, a gas containing charged particles, on lunar soil simulants and detected oxygen and oxygen-bearing gases. That matters because real lunar oxygen is locked inside minerals, while astronauts need it to breathe and for rocket fuel. The catch: yields must rise substantially before the method could work on the moon.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The experiment used lunar soil simulants, not soil from the moon.</li><li>Plasma treatment released oxygen and oxygen-bearing gases.</li><li>The researchers say oxygen yields need to increase substantially.</li></ul></aside></details>
+        <a class="src" href="https://singularityhub.com/2026/11/27/a-new-way-to-extract-oxygen-from-lunar-soil-could-support-bases-on-the-moon/" target="_blank" rel="noopener">singularityhub.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>AI companion apps spread in Africa without specific rules</h3><p class="dek">Children are forming attachments to chatbots as downloads rise.</p>
+        <details><summary>Read</summary><div class="body"><p>A girl considered a chatbot her boyfriend, a South African child safety group reported. More than 4 million people in South Africa and Nigeria downloaded AI companion apps last year, nearly 60% more than in 2024; these are the only sub-Saharan countries with available data. Children can struggle to tell virtual relationships from real ones, yet no African country specifically regulates these apps.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>A child safety group reported a case involving a girl who considered a chatbot her boyfriend.</li><li>More than 4 million people in South Africa and Nigeria downloaded AI companion apps last year.</li><li>The source says no African country specifically regulates AI companion apps.</li></ul></aside></details>
+        <a class="src" href="https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds" target="_blank" rel="noopener">restofworld.org ↗</a>
+      </article>
+      <article class="more">
+        <h3>A 17-million-line Riemann proof passes machine checks</h3><p class="dek">The proof has been checked by machines, but humans have yet to read it.</p>
+        <details><summary>Read</summary><div class="body"><p>A proof that no human can yet read has passed machine checks. Mathematician Levent Alpöge worked with Claude for six weeks on a 17-million-line proof of the Riemann Hypothesis, a problem posed in 1859; volunteers then ran the code through independent proof checkers. Here is the puzzle: how do you understand a proof after you have checked it?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Alpöge worked with Claude for six weeks.</li><li>The proof contains 17 million lines of Lean code.</li><li>Volunteers ran it through independent proof checkers.</li></ul></aside></details>
+        <a class="src" href="https://www.notboring.co/p/weekly-dose-of-optimism-221" target="_blank" rel="noopener">notboring.co ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>An AI fixed another AI by editing 0.016 percent of its numbers</h2>
+    <p class="dek accent">MIT researchers had an OpenAI model read another model&#x27;s raw weights, then repair it with tiny edits and no retraining.</p>
+    <div class="body drop"><p>A small AI model scored 7.9 percent on a set of hard math problems. Then another AI changed 0.016 percent of its inner numbers, and the score jumped to 48.1 percent. No retraining at all.</p><p>Here&#x27;s the twist. The edit gave the model no new math skill. It had been stuck reasoning in circles, and the fix just stopped the looping so it could land on correct answers.</p><p>The work comes from researchers at MIT, in a preprint. They used GPT-6 Astra, a model from OpenAI, to read the weights of other models. Weights are the numbers that set how strongly a network&#x27;s units connect. Think of them as a huge panel of tiny dials.</p><p>Normally those dials get set by training. A network chews through a trove of examples, and each mistake nudges its weights a little. It is costly, it eats energy, and the result is notoriously hard to understand.</p><p>Astra skipped all that. Reading the weights alone, it worked out which arcade game each small network had been trained to play, such as Pong or Pac-Man.</p><p>Then came the car. A controller steering a virtual car needed to back up before jumping a ramp, and it failed 256 attempts. After Astra edited roughly 3.5 percent of its weights, it nailed the move in all 1,024 trials that followed.</p><p>Here&#x27;s the catch. Astra cannot pinpoint what every part of a model does. It is more like a seasoned mechanic with an unfamiliar engine, who can find the problem without knowing every nut and bolt.</p><p>Others are piling in. A team led by Voyage AI&#x27;s Chandan Singh used Anthropic&#x27;s Claude to write small transformers from scratch that solved basic math problems, reaching nearly perfect accuracy within three attempts.</p><p>The MIT team released complete logs of every experiment. Scientists at The Alan Turing Institute replicated and extended the results, and called it &quot;a promising but early tool for [AI] interpretability.&quot;</p><p>So here is the odd part. We now have a way to repair AI models that we still cannot fully read. Whether the repairs will ever explain the machine is a question nobody has answered yet.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Astra edited 0.016 percent of a small model&#x27;s weights and lifted its MATH-500 accuracy from 7.9 to 48.1 percent without extra training.</li><li>A virtual car controller that failed 256 attempts succeeded in all 1,024 trials after about 3.5 percent of its weights were edited.</li><li>The Alan Turing Institute replicated the results and called the method promising but early.</li></ul></aside><a class="src" href="https://singularityhub.com/2026/11/25/this-ai-tweaks-llm-neural-networks-like-a-gene-editor/" target="_blank" rel="noopener">singularityhub.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Abbasid_banner.svg/1280px-Abbasid_banner.svg.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>Why Union veterans resisted moving on after the Civil War</h3><p class="dek">Praise felt hollow to soldiers seeking support.</p>
+        <details><summary>Read</summary><div class="body"><p>A Union veteran who had lost an arm in the Civil War said his sacrifice was &quot;in vain&quot; as Jefferson Davis, the Confederacy&#x27;s president, was treated as a hero. How could victory leave him feeling that way? Returning soldiers were praised as heroes but often offered little help, while many white northerners wanted to put the war behind them.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Some employers refused to hire veterans they believed were too wounded to work.</li><li>Jefferson Davis was released two years after the war.</li><li>The veteran who lost an arm said his sacrifice was &quot;in vain.&quot;</li></ul></aside></details>
+        <a class="src" href="https://daily.jstor.org/union-veterans-and-the-bitter-aftermath-of-the-civil-war/" target="_blank" rel="noopener">daily.jstor.org ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Capturing Qarmatian leaders at Hama opened the way to Egypt</h2>
+    <p class="dek accent">The Abbasid Caliphate captured the Qarmatian leadership at the Battle of Hama in 903, clearing the way to retake Tulunid Egypt.</p>
+    <div class="body drop"><p>How did a battle in Syria clear the path to Egypt? The Abbasid Caliphate captured the Qarmatian leadership at the Battle of Hama in 903. That capture opened the way for the dynasty, which had ruled from Iraq since 750, to reconquer Tulunid Egypt.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The Abbasid Caliphate captured the Qarmatian leadership at the Battle of Hama in Syria in 903.</li><li>Capturing that leadership opened the way for the reconquest of Tulunid Egypt.</li><li>The Abbasid dynasty took power in 750 after overthrowing the Umayyad Caliphate and ruled from Iraq.</li></ul></aside><a class="src" href="https://en.wikipedia.org/wiki/Abbasid_Caliphate" target="_blank" rel="noopener">Wikipedia ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://bigthink.com/wp-content/uploads/2026/11/weaponized-archaeology.jpg?quality=85&amp;w=640" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>The sky shows us the past</h3><p class="dek">The farther light travels, the older the view.</p>
+        <details><summary>Read</summary><div class="body"><p>Even the Sun is old news: you see it as it was eight minutes ago. Astronomer Michelle Thaller explains why: light takes time to travel, so looking farther away means looking further back, from Andromeda&#x27;s light that left 2.5 million years ago to telescope views of the universe more than 12 billion years ago. Every look at the sky is a look into the past.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>We see the Sun as it was eight minutes ago.</li><li>Light from Andromeda left 2.5 million years ago.</li><li>Today&#x27;s telescopes can see the universe as it was more than 12 billion years ago.</li></ul></aside></details>
+        <a class="src" href="https://bigthink.com/series/the-big-think-interview/telescopes-universe-past/" target="_blank" rel="noopener">bigthink.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>How propagandists weaponize archaeology to rewrite the past</h2>
+    <p class="dek accent">The historian Eric Hobsbawm once said, “Historians are to nationalism what poppy-growers … are to heroin-addicts. [They] supply the essential raw material.” The same holds true for archaeologists. The</p>
+    <div class="body drop"><p>The historian Eric Hobsbawm once said, “Historians are to nationalism what poppy-growers … are to heroin-addicts. [They] supply the essential raw material.” The same holds true for archaeologists. The</p></div><a class="src" href="https://bigthink.com/history-society/how-propagandists-weaponize-archaeology/" target="_blank" rel="noopener">bigthink.com ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p11" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">How open problems shape the boundaries of physics</h2><p class="dek accent">From black holes to dark matter, science moves forward by charting where its best rules stop working.</p>
+  <div class="body drop"><p>You drop a ball or watch water boil, and ordinary rules predict exactly what happens. The myth is that science has already tied up every loose thread. In reality, physics moves forward by cataloging the exact places where our best explanations fail.</p><p>Those open puzzles fall into two camps: theoretical and experimental. Theoretical problems happen when existing theories cannot explain an observed result, while experimental problems crop up when we cannot yet build the tools to test a proposed idea. For instance, researchers still need to identify the nature of dark matter and measure the absolute mass of neutrinos.</p><p>The deepest crack sits between our two grandest frameworks: the Standard Model and general relativity. Each framework works on its own, but their mathematical rules directly clash. Both theories break down completely under extreme conditions, like the centers of black holes beyond their event horizons or the singularity at the Big Bang.</p><p>To see how solving these lists works, look at the numbers from mathematical physicist Barry Simon. In 1984, Simon published a list of 15 open problems on quantum operators. By 2000, researchers had solved about 5 of them, meaning 10 out of the original 15 remained stubborn puzzles after 16 years.</p><p>Physicists have used these target lists for centuries to track what they do not know. Isaac Newton published 31 queries about light and matter in his 1704 book Opticks, while members at the Strings 2000 conference proposed 10 millennium problems in theoretical physics. As of 2025, not a single one of those 10 millennium problems has been conclusively solved.</p><p>Every unsolved problem provides a clear map toward the next discovery. So when our two best rules break down at the center of a black hole, how do we reconcile them?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Theoretical problems arise when existing theories cannot explain observed phenomena, while experimental problems involve challenges in testing proposed theories.</li><li>The Standard Model and general relativity break down under extreme conditions like the Big Bang and the centers of black holes.</li><li>In 1984, Barry Simon proposed 15 open problems on quantum operators, and about 5 were solved by 2000.</li><li>None of the 10 millennium problems proposed at the Strings 2000 conference has been conclusively solved as of 2025.</li></ul></aside><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p12" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/watch?v=eexC5SE37f8" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/eexC5SE37f8?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Is Russia still a great power?</h3><p>A question about Russia&#x27;s place in the world.</p><span>Observer Research Foundation ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=xt0DqA0c1lM" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/xt0DqA0c1lM?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Explainer Chris promises an AI model guide in 16 minutes</h3><p>The title offers a short guide to choosing AI models.</p><span>Explainer Chris ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=LH2AmO7PYfI" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/LH2AmO7PYfI?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Could AI agents hack U.S. military systems?</h3><p>A video title asks whether an AI breach could lead to nuclear war.</p><span>KAY Rated ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=PJWsVc3no0k" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/PJWsVc3no0k?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>A video asks whether BJP wants delimitation</h3><p>The title frames delimitation as a political contest involving BJP, Congress and Modi.</p><span>The Deshbhakt ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p13" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://www.espn.com/college-football/story/_/id/50622962/jeremiah-smith-sets-ohio-state-record-18th-touchdown" target="_blank" rel="noopener">Buckeyes&#x27; Smith adds to record books, makes Heisman case in blowout of Michigan</a><span>espn.com</span></li><li><a href="https://www.espn.com/college-football/story/_/id/50627172/usc-beats-rival-ucla-ending-magical-run-bruins-rout" target="_blank" rel="noopener">USC spoils rival UCLA, ending magical run for Bruins with rout</a><span>espn.com</span></li></ul></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">The slow work beneath fast headlines</h2><p class="dek accent">The news moves quickly. Trust, workers and rules take longer to catch up.</p>
+  <div class="body drop"><p>Shopping bots failed four in ten test purchases. There is a larger question behind that awkward number: when a system can act for you, who decides it is ready? A headline captures the moment something works or fails. Trust grows more slowly, through the ordinary test of whether it works again the next time you need it.</p><p>The same question follows money after it has moved. A charity could not fully account for £2.12 million spent in Bangladesh. Accounting sounds dry until you ask what it does: it lets someone trace a decision after the people who made it have moved on. Without that trail, even a clear rule is hard to enforce.</p><p>Capacity is another quiet limit. Tech firms are offering triple pay for data campus work, leaving local contractors short of workers. You can announce a new project in a day. The people needed to build it have to come from somewhere. That pressure rarely makes a single dramatic headline, though you can see its effects in the work that has to wait.</p><p>And who writes the rules while all this changes? A regional opposition party has backed legislation to add seats to India&#x27;s parliament. The announcement is an event; the way power is counted lasts much longer. News gives you moments when something becomes visible. The world underneath is made of slower tests of trust, capacity and authority. What slow process made this headline possible, and who lives with its results?</p></div></article>
+</section></main>
+<nav class="archive"><a href="../2026-11-28/index.html">← Yesterday</a><span>2026-11-29</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
