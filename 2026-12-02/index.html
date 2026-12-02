@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-12-02</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Wednesday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict</h2>
+      <p class="dek">Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>2 December 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li><li><a href="#p15">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict</h2>
+    <p class="dek accent">Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.</p>
+    <div class="body drop"><p>Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 4 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>Warren Buffett dies at 96</h3><div class="body"><p>Warren Buffett, who died at 96, bought three shares at $38 each when he was 11, then sold after they rose to $40, missing a much larger gain. That lesson in patience shaped the approach with which he turned Berkshire Hathaway from a struggling textile firm into an investment company.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 9 more ↗</a></li>
+    <li><h3>Schumer wins another term leading Senate Democrats</h3><div class="body"><p>A closed-door vote gave Chuck Schumer another term leading Senate Democrats, a job that lets him shape which bills reach the Senate floor. He beat challenger Chris Van Hollen 38 to 12, ten votes above the 28 needed, so the party&#x27;s choice helps decide what the Senate debates.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 6 more ↗</a></li>
+    <li><h3>Nvidia chief denies sharing sensitive information with suspected spy</h3><div class="body"><p>Nvidia chief Jensen Huang said he had an affair with Alice Huang, a woman suspected of spying for China, but did not believe she was a spy or share sensitive information with her. His account matters because Nvidia&#x27;s chips power many of the world&#x27;s leading AI systems, and two US House panels are questioning him.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTnRSUi1xaXZXS3IybDZiMTlDYW1Xb3I4MDE5S21JMHllSUhwRkg0aFpXNW5qTWcxNXJWQ01sVGtqazBoZ29hdkNSOXQ2UVJ2TG9ManIxUjE2UEZ4WW51blg3QTd2QVQ3ejd0RzhabUJmMG1DWUpFTGZqVno2eVRuUy1xT0ZjdGdGRTFoenJfaWJQbGJleUFZbk1sVDdSSEYtV1JUTkV4dzk1Y3FCUVNVYW9jNGwzd216?oc=5" target="_blank" rel="noopener">Reuters + 5 more ↗</a></li>
+    <li><h3>Ford to end Cologne car production in 2028</h3><div class="body"><p>Ford spent £1.5bn converting its Cologne plant to build electric cars, but plans to stop making cars there in June 2028, affecting 2,300 jobs. The plant could build up to 250,000 electric cars a year, about 685 per calendar day, but Ford says costs and Chinese competition leave no path to profit.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a></li>
+    <li><h3>Official says 224 died in boat capsize off Mauritania</h3><div class="body"><p>More than half the people aboard a boat from Senegal to Spain died when it capsized off Mauritania: 224 of 395, according to a Senegalese official. The disaster shows the danger of an Atlantic route that brought more than 8,200 migrants to Spain&#x27;s Canary Islands in November&#x27;s first 12 days.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a></li>
+    <li><h3>UK ambassador&#x27;s Kyiv residence damaged during Russian strikes</h3><div class="body"><p>What Britain believes were fragments from an intercepted Russian drone damaged the UK ambassador&#x27;s Kyiv residence, though no one there was hurt. The wider attacks killed six people, including two when a missile struck an apartment building, showing how a strike can harm people far beyond one damaged residence.</p></div><a class="src" href="https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates" target="_blank" rel="noopener">theguardian.com + 4 more ↗</a></li>
+    <li><h3>India&#x27;s lower house backs expansion to 816 seats</h3><div class="body"><p>One Indian lawmaker represents 2.7 million people on average, and the lower house has approved a bill to expand parliament from 543 to 816 seats. The government says the change would help put a one-third quota for women into effect; opponents fear the new boundaries could favor Modi&#x27;s BJP, and the upper house must still approve the bill.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNbDFyOENPQnZTZHhnTy1LWFkybEk4Yk1uQVhULWRYT29mcjNkRkhPUUN3WUhrOFFfQUNfZUU4VDVPbzF5d0pfQ29ST2V3eVh3Vi1hNF9FYld4eWZZeG5tT3loN2dnc2hyQkpUTnQxS3FOSkFiWEJJaTFDZ0cyTmVnV2h4RTMxNklLNk9ZQ21aSVBWVThNTVprMzBmcHZDT2h3OS0yVkl6aFlvS1VtNFN4MHFJeU1ubTlfRlFXNmd5U3Jtd3hmWmVN?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Canada may take public websites offline after suspected AI-assisted intrusion</h3><div class="body"><p>Canada may temporarily take public websites and services offline after finding unauthorized activity in government networks over several weeks, apparently involving AI tools. Officials say any shutdown would be a precaution while they install security patches; they have not identified the attackers or said whether information was stolen.</p></div><a class="src" href="https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack" target="_blank" rel="noopener">theguardian.com + 3 more ↗</a></li>
+    <li><h3>Xi welcomes Kim as North Korea deepens ties with Russia</h3><div class="body"><p>Kim Jong Un has sent both weapons and troops to support Russia&#x27;s war in Ukraine, yet China welcomed him on Tuesday for his first state visit. Xi Jinping pledged closer trade ties, reaffirming a relationship with North Korea&#x27;s main diplomatic backer and economic lifeline even as Kim focuses more on Russia.</p></div><a class="src" href="https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html" target="_blank" rel="noopener">rss.nytimes.com + 2 more ↗</a></li>
+    <li><h3>Soldier dies during Hezbollah supporters&#x27; protests in Beirut</h3><div class="body"><p>A soldier died after a car struck him as thousands of Hezbollah supporters blocked Beirut roads over a case involving half a tonne of seized explosives, as heavy as 500 one-kilogram bags of sugar. The decision to refer the case to a national security court put the dispute over Hezbollah&#x27;s weapons on the streets.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2pkQ2FkbXJlY1o4VW1mTVNpT2ZZU0JhN3NWM2U3NllmeTlZMS14SlZtdWFKYVhPbTVjZzBnSlUwTnNtTnlrVzVzN1l0R0pIb0luOFA0bWcyZnNyNXVtczl5dXgycXdXRl9hQnRQZFhxRmlsOE9ES3RIMTI2ZDBLcUpFYk53dnVzQW1VUDB0dC1iVEdXeFBScWFMNjZxNE9xTnBRY1plR04zMWZ0Y0E?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://ecdn.dhakatribune.net/contents/cache/images/300x300x1/uploads/media/2026/12/02/bc74c57b8779e4da5f07d956883222ce-6b0f396114e5c.png?jadewits_media_id=78740" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>Garment pay rises 36%, but factories remain shut</h3><p class="dek">The new minimum wage is still far below what unions want.</p>
+        <details><summary>Read</summary><div class="body"><p>A 36% pay rise, and hundreds of garment factories around Dhaka are still shut. Bangladesh&#x27;s minimum wage board raised entry-level monthly pay from Tk12,500 to Tk17,000, an extra Tk4,500, while workers still face tear gas on the highways. Unions want Tk30,000, leaving a Tk13,000 gap that helps explain why the raise has not settled the dispute.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The wage board raised entry-level monthly pay from Tk12,500 to Tk17,000.</li><li>Hundreds of garment factories remain shut.</li><li>Unions demand a Tk30,000 living wage.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/opinion/op-ed/426337/the-wages-are-still-too-low" target="_blank" rel="noopener">dhakatribune.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>BNP leader challenges Hasina to return on 16 December</h3><p class="dek">Gayeshwar also called for party activists to stay alert.</p>
+        <details><summary>Read</summary><div class="body"><p>How do you prove you are alive? BNP leader Gayeshwar Chandra Roy told ousted prime minister Sheikh Hasina to come to Bangladesh on 16 December, after she reportedly said in writing that she was alive and healthy. He spoke at a rally launching a month-long Victory Day programme and urged activists to watch for what he called threats to the country&#x27;s independence.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Gayeshwar spoke at a BNP rally in Nayapaltan.</li><li>He challenged Hasina to return on 16 December.</li><li>The rally launched a month-long Victory Day programme.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/bangladesh/politics/come-bangladesh-16-dec-prove-you-are-alive-gayeshwar-tells-hasina-1620181" target="_blank" rel="noopener">tbsnews.net ↗</a>
+      </article>
+      <article class="more">
+        <h3>Hasina says she would risk death to return to Bangladesh</h3><p class="dek">She says she could cross by land if needed.</p>
+        <details><summary>Read</summary><div class="body"><p>Sheikh Hasina says she is ready to risk death to return to Bangladesh. If needed, she says, she would cross into the country by land.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Hasina says she is ready to risk death.</li><li>She says she could cross into Bangladesh by land if needed.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOejdVMW90dW5MdlU4TTU1MDNfWGhZb2pkcTNYR3FpZmVyekwxY1NnX1dwUFRpRUdRRy12TmRVN1ZDVEo0MDI0LTVXRG5HYk5ZWk9ISzZtWnZmcmhhOTMtYkd6YjE1T3BIcW9MdnhoaXp1MFZubllfazAwOE5KZm1NR3AzQnc0WlZoaVppTkQxaXhKajBKYURjZUhTTF9kQWRrSVpIZjBNaElGNXFMLUJrSFplcDJXMHotSVlDU09ldUpISlF5aldFeFlB?oc=5" target="_blank" rel="noopener">Reuters ↗</a>
+      </article>
+      <article class="more">
+        <h3>Dollar rises despite weak private import demand</h3><p class="dek">Government import bills are pressing against tight dollar supply.</p>
+        <details><summary>Read</summary><div class="body"><p>The dollar got dearer even while Bangladesh&#x27;s private import demand stayed weak. Banks paid up to Tk126.20 per dollar on 1 December, up Tk1 in a week, as government import bills pressed against tight dollar supply. That extra cost could reach shoppers: one business group says the Tk1 rise would add Tk3.3 crore to its $33 million import bill if the rate holds.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Banks paid up to Tk126.20 per dollar on 1 December.</li><li>The rate rose by up to Tk1 in a week.</li><li>Government import payments increased demand despite subdued private import demand.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/economy/banking/dollar-rate-climbs-tk1-week-tk12620-amid-supply-pressures-1620431" target="_blank" rel="noopener">tbsnews.net ↗</a>
+      </article>
+      <article class="more">
+        <h3>Awami League supporters demonstrate despite party ban</h3><p class="dek">Mujib&#x27;s movement still has supporters on the streets.</p>
+        <details><summary>Read</summary><div class="body"><p>Sheikh Mujibur Rahman&#x27;s statues were pulled down, and the party his daughter led was banned. So why are its supporters still demonstrating? After Sheikh Hasina&#x27;s 15-year tenure ended with her flight during the 2024 uprising, recent protests suggest the Awami League can still mobilize people. The ban removed the party from formal politics, but its network has not disappeared.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Hasina fled Bangladesh during the 2024 uprising.</li><li>The Awami League was banned and its registration suspended.</li><li>Awami League supporters have held recent demonstrations.</li></ul></aside></details>
+        <a class="src" href="https://thediplomat.com/2026/12/why-sheikh-mujibur-rahmans-legacy-is-alive/" target="_blank" rel="noopener">thediplomat.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Two former Awami League lawmakers arrested in Dhaka</h2>
+    <p class="dek accent">Police arrested Shirin Ahmed and Mamunur Rashid Kiron in separate operations.</p>
+    <div class="body drop"><p>The two former Awami League lawmakers were arrested in separate parts of Dhaka. Police arrested Shirin Ahmed in Mohammadpur and Mamunur Rashid Kiron in Bhatara late Tuesday night and early Wednesday. The arrests came during ongoing police operations against Awami League leaders and activists; the party&#x27;s activities remain banned.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Police arrested Shirin Ahmed in Mohammadpur.</li><li>Police arrested Mamunur Rashid Kiron in Bhatara.</li><li>The arrests took place in separate operations.</li></ul></aside><a class="src" href="https://www.dhakatribune.com/bangladesh/politics/426341/two-former-awami-league-mps-arrested-in-dhaka" target="_blank" rel="noopener">dhakatribune.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo"><img src="https://static01.nyt.com/images/2026/12/01/multimedia/01int-pakistan-netflix-fcwq/01int-pakistan-netflix-fcwq-mediumSquareAt3X.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>India&#x27;s lower house could grow to 850 seats</h3><p class="dek">The plan would also guarantee one-third of the seats to women.</p>
+        <details><summary>Read</summary><div class="body"><p>India&#x27;s lower house could grow from 543 seats to 850, with one-third of them guaranteed to women. So why the fight? The proposal has stirred old rivalries, and another outlet reports that Modi won a vote on the expansion as the opposition cried foul.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The proposed expansion is from 543 to 850 seats.</li><li>One-third of the seats would be guaranteed to women.</li><li>An FT headline reports that Modi won a vote and the opposition cried foul.</li></ul></aside></details>
+        <a class="src" href="https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html" target="_blank" rel="noopener">rss.nytimes.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>India&#x27;s lower house backs more MPs and redrawn constituencies</h3><p class="dek">A former opponent switched sides after a promise on Tamil Nadu&#x27;s seats.</p>
+        <details><summary>Read</summary><div class="body"><p>A party whose leader burned a copy of India&#x27;s proposed election bill has now backed it. After Modi&#x27;s government promised Tamil Nadu would lose no parliamentary representation, the lower house voted to grow from 543 MPs to 850 and redraw constituencies. Each MP now represents about 2.5 million people on average, but opponents fear the new map could favor Modi&#x27;s party; the upper house still must approve it.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The lower house voted to increase its seats from 543 to 850.</li><li>Each MP currently represents about 2.5 million people on average.</li><li>The bill still needs upper-house approval.</li></ul></aside></details>
+        <a class="src" href="https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi" target="_blank" rel="noopener">theguardian.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>A Netflix Romance Is Caught in the Rivalry Between India and Pakistan</h2>
+    <p class="dek accent">The Pakistani drama about love and intergenerational trauma is coming out on Dec. 4, but not in India. Pakistan asked Netflix for a retaliatory ban on Indian content.</p>
+    <div class="body drop"><p>The Pakistani drama about love and intergenerational trauma is coming out on Dec. 4, but not in India. Pakistan asked Netflix for a retaliatory ban on Indian content.</p></div><a class="src" href="https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html" target="_blank" rel="noopener">rss.nytimes.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c27d/live/aaed6370-ed8a-11f1-97fd-45a1fb62e199.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>China calls Kim’s visit a state visit for the first time</h3><p class="dek">A diplomatic label gives this meeting extra weight.</p>
+        <details><summary>Read</summary><div class="body"><p>China is giving Kim Jong-un a label it has never given his visits before: state visit, its highest grade of diplomatic protocol. Xi Jinping invited the North Korean leader, state media in both countries say, as talk grows of another meeting between Kim and Donald Trump. That makes the welcome worth watching: the visit is confirmed, but a Kim-Trump meeting is still speculation.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Xi invited Kim to China.</li><li>Both countries’ state media reported the visit.</li><li>Beijing had never before described a Kim visit as a state visit.</li><li>A Kim-Trump meeting remains speculation.</li></ul></aside></details>
+        <a class="src" href="https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping" target="_blank" rel="noopener">theguardian.com + 3 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Estonia seals Russia border with concrete blocks and razor wire</h3><p class="dek">The closure comes against a backdrop of sabotage fears and allegations against Moscow.</p>
+        <details><summary>Read</summary><div class="body"><p>Concrete blocks and razor wire seal Estonia&#x27;s border with Russia. Why the closure? Officials blame Moscow for alleged sabotage and arson plots, according to other outlets&#x27; headlines.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Estonia closed its border with Russia.</li><li>The barrier includes concrete blocks and razor wire.</li><li>Officials blame Moscow for alleged sabotage and arson plots.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQd053MS1Ed1l6S3N3VUVZQ05kdjU1bTZPekRwMzlrelZ6VVVkRXJIaGlqdzJLaDJwVlJUYWNUNGV4djBZM0l3bGZQaGFmeXI2U0ExNnVDd0p3NFVIOV82UW1LeFhLMW94VEplUlBRYmpzWnZTWGJNU3I5VV9oOWdNVTZvbkFmb0ZkLVFYSWhGdy1CREdhVVVLMlFiNVdBa3pXUUxfQmNVbUdOS3F6S0UxeVJ6VG9JSUNoZEREM2x3?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Trump says Turkey agreed to give up Russian air defenses</h3><p class="dek">The S-400 dispute has blocked Turkey&#x27;s path to F-35 jets.</p>
+        <details><summary>Read</summary><div class="body"><p>To buy US fighter jets, Turkey has agreed to give up Russian air defenses, according to Trump. Turkey bought the S-400 systems in 2019; Washington then barred it from the F-35 program and imposed sanctions. Why did that purchase block the sale? Washington considers the Russian systems a security risk to US combat aircraft.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Trump says Turkey agreed to get rid of its S-400 systems.</li><li>Turkey bought the systems in 2019.</li><li>Washington removed Turkey from the F-35 program and imposed sanctions.</li><li>Washington considers the S-400s a risk to US combat aircraft.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjNKOUVXQ0RjMEZWS25JUDFzTVFNTlltVHp1TWJIclNJd3F4MEFZeHBtdVlkT2lsZTNEd2JBYUNnaHh4UWVpSkY5a0J2akp3d0hlT0NMNW1IZHhVRldkc1dadXZvd1YyN1dPOGZsd2FsbkkzLVk3S0Rpd2xHOFJWMlJXLVE3X0dkT1Mtd0lKVFF4WEdrR3YwRFZaZHBBV2pzSUppazdYdUJELW4zRDNRRi0xVGNYT0VOUUgtLWp3SQ?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Sanctioned Russian cargo ship reportedly sank off Egypt</h3><p class="dek">The key word is &quot;reportedly.&quot;</p>
+        <details><summary>Read</summary><div class="body"><p>A Russian cargo ship may have sunk off Egypt, yet the key word is &quot;said.&quot; The sanctioned vessel reportedly came under attack, but the supplied account names no attacker and offers no confirmation that it sank. One ship, two open questions: who attacked it, and what happened to it?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The ship was a sanctioned Russian cargo ship.</li><li>It reportedly came under attack off Egypt.</li><li>It is said to have sunk.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQb3ZqZmZodGhRVUgzZ3M1RHlrNzdTeWJwSGVHc2hZaTd4cUFlTnJYeFVPRXMyZUtuR0MxVjAwbExwT2tFdU5teDZhQXd4dGtOOHNhNE91Ti1UdEJrQXR4M2ZKdHpra3F6VkRZOXNPYUlrWURhLUhZa2JDeEwyd2tKMXhzVXhZNmRkY05JNFFBdWpRVEx6endVb01ieE5MaTk4?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Iraqi prime minister discusses developments in Iraq with Trump, office says</h3><p class="dek">Trump on Friday backed al-Zaidi&#x27;s drive to assert state control, including ​stopping the ​smuggling of ⁠Iraqi oil, moves that put Baghdad in direct confrontation with Iran&#x27;s militia allies ​and Kurdis</p>
+        <details><summary>Read</summary><div class="body"><p>Trump on Friday backed al-Zaidi&#x27;s drive to assert state control, including ​stopping the ​smuggling of ⁠Iraqi oil, moves that put Baghdad in direct confrontation with Iran&#x27;s militia allies ​and Kurdis</p></div></details>
+        <a class="src" href="https://www.tbsnews.net/world/iraqi-prime-minister-discusses-developments-iraq-trump-office-says-1620411" target="_blank" rel="noopener">tbsnews.net + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>China&#x27;s Xi vows &#x27;firm support&#x27; to Kim on first day of North Korean leader&#x27;s state visit</h2>
+    <p class="dek accent">This marks Kim&#x27;s second meeting with Xi Jinping this year, after Xi&#x27;s trip to Pyongyang in June.</p>
+    <div class="body drop"><p>This marks Kim&#x27;s second meeting with Xi Jinping this year, after Xi&#x27;s trip to Pyongyang in June.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 4 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://image.cnbcfm.com/api/v1/image/108561109-1796150909036-108561109-1796079232281-gettyimages-2249060109-776419988_09.jpeg?v=1796150931&amp;w=1920&amp;h=1080" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>Cerebras shares surge on Nvidia tie-up to speed up AI agents</h3><p class="dek">Cerebras shares surge on Nvidia tie-up to speed up AI agents Reuters</p>
+        <details><summary>Read</summary><div class="body"><p>Cerebras shares surge on Nvidia tie-up to speed up AI agents Reuters</p></div></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWhTVndmN2t5SnRKeUtxTjd5SlVfbDFBMUZ6ejYyVjlYcUpZMnBqMnJzM0EwbF9fa2dCamt2NTY3ZXgxNFJHMk1HMjVlclBLeDR1MEhEMFlSSmFMSDdQVG5IYnN4eWs3aUNFQ3NlcVlJRng5U2hzZVVLMFVmcE9qc3BnRC04MndTNzlQRl9xdDR1Sm5qYjZfMi04bmdsTVU?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Gambhir rebukes critics over Siraj&#x27;s omission</h3><p class="dek">India&#x27;s leading wicket-taker missed both Tests against New Zealand.</p>
+        <details><summary>Read</summary><div class="body"><p>India left its leading wicket-taker out of both Tests against New Zealand. Mohammed Siraj has taken 43 wickets in the current World Test Championship cycle, yet he did not play as the series ended in a draw. Coach Gautam Gambhir dismissed the criticism, saying commentators&#x27; opinions held no value in India&#x27;s dressing room. The argument matters because India sit fourth in the championship table.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Siraj was omitted from both Tests against New Zealand.</li><li>He has 43 wickets in the current World Test Championship cycle.</li><li>The series was drawn, and India are fourth in the championship table.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/sport/cricket/articles/cw4gnkx9ynv9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Asian stocks rise for fifth day as yen weakens</h3><p class="dek">A US semiconductor rally lifted confidence in the AI trade.</p>
+        <details><summary>Read</summary><div class="body"><p>Asian stocks rose for a fifth straight day after US semiconductor shares rallied. The rally lifted confidence in the artificial intelligence trade and prompted investors to shift away from bonds, while the yen weakened.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Asian stocks rose for a fifth consecutive day.</li><li>US semiconductor shares rallied.</li><li>Investors shifted away from bonds.</li><li>The yen weakened.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Anthropic says Claude found a theoretical encryption weakness</h3><p class="dek">The method poses no practical threat today, but raises questions about future security.</p>
+        <details><summary>Read</summary><div class="body"><p>An unreleased Claude model found a theoretical way to solve some of the maths behind encryption designed to resist quantum computers. Anthropic says the method is dramatically slower than existing ones and cannot threaten today&#x27;s systems. Encryption protects everything from bank transfers to diplomatic cables, which is why a result that weakens confidence in future defences matters.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Anthropic used an unreleased Claude model.</li><li>The method solves some relevant maths problems in theory.</li><li>Anthropic found no practical threat to today&#x27;s security systems.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Expert says Nvidia should answer for chips sent to China</h3><p class="dek">The question is how far a chipmaker&#x27;s responsibility reaches.</p>
+        <details><summary>Read</summary><div class="body"><p>Could Nvidia be held accountable for where its chips ended up even if it did not know they were going there? Sunny Cheung, a Wilson Centre fellow, told FRANCE 24 that Nvidia chips reached China through Megaspeed, another company in the chain. He argues Nvidia should be held accountable whether it knew or not, pointing to reports of its chips being used on Russian drones targeting Ukrainian civilians.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Sunny Cheung spoke to FRANCE 24.</li><li>Cheung said Nvidia chips reached China through Megaspeed.</li><li>Cheung said Nvidia should be held accountable whether it knew or not.</li></ul></aside></details>
+        <a class="src" href="https://www.france24.com/en/tv-shows/a-propos/20261201-china-espionage-whether-not-nvidia-was-aware-it-must-be-held-accountable-expert-says" target="_blank" rel="noopener">france24.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Amazon unveils new open-weight AI model, faster chip at annual conference</h2>
+    <p class="dek accent">Amazon unveils new open-weight AI model, faster chip at annual conference Reuters</p>
+    <div class="body drop"><p>Amazon unveils new open-weight AI model, faster chip at annual conference Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo nophoto"><span>Chile&#x27;s central bank chief to leave board in February</span></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>Wall Street brokerages expect a Fed rate rise in 2027</h3><p class="dek">Persistent inflation is the reason given for the forecast.</p>
+        <details><summary>Read</summary><div class="body"><p>Wall Street brokerages expect the Federal Reserve to raise interest rates in 2027. Their reason, according to the Reuters headline, is persistent inflation.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Wall Street brokerages expect a rate rise.</li><li>They expect it in 2027.</li><li>The headline links the forecast to persistent inflation.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQXzhJdzhfNm5yMnlwNXd5UjA4TkpYSEtzX2d3YkxDdkgxaGRjdjkwLVRDejdkc3JEOTFQRHBSWHJHa1NVWkY1V1pRVVNGZUcxMWowUnJGT2tmenRxdG5GdzFmYm1JM2pSc2h5N0dnX0lIejBTdWNyOUY0cUFUczRnWFo0UG9Rbnd6VFBBaUZqU2tyRE4xTnlRX0dkY19GbDBlX2hoRTV5N2tkTktFNEV3Qk8zT1FHNzViWkE?oc=5" target="_blank" rel="noopener">Reuters ↗</a>
+      </article>
+      <article class="more">
+        <h3>Chinese car brands could take 25% of UK market in 2027</h3><p class="dek">Cox Automotive forecasts a quarter of the UK market for Chinese car brands.</p>
+        <details><summary>Read</summary><div class="body"><p>One in four: that is the share of the UK car market Chinese car brands could take in 2027, according to Cox Automotive. The 25% figure is a forecast.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Cox Automotive made the forecast.</li><li>It puts Chinese car brands at 25% UK market share in 2027.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbU8tT3JmczFMQ3JrVi1YeGRGeDFCYjctVm1kUVpRbXBOMElacHZBWWJkRWtuTDU5OXFfWG0tTjRqcFJkU0tIVGo4TFA4a3p3MFdyUUdnblhPanlJV1FCTGxZS0kzSkVNMkY4bVRwZW5RNDFtR0lBT3l3V25EN21UczdYelR6LVVUV2hQbEMwdEZJdnRtck9kcWtyTVp4SW5JT3pnT0V0bG43ODNSc3Z2WlNMV1dMOERURWhFMTZSUXJCS2c5aUxjOUwtMHRLcHhSdWY1aUdn?oc=5" target="_blank" rel="noopener">Reuters ↗</a>
+      </article>
+      <article class="more">
+        <h3>AI could trigger bank runs and market meltdowns</h3><p class="dek">A Financial Times summary asks whether regulators need to do more.</p>
+        <details><summary>Read</summary><div class="body"><p>AI could cause a bank run. The Financial Times summary also warns of market meltdowns and major security breaches, leaving a question open: do regulators need to do more?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>AI could cause bank runs.</li><li>AI could cause market meltdowns.</li><li>AI could cause major security breaches.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Chile&#x27;s central bank chief to leave board in February</h2>
+    <p class="dek accent">Rosanna Costa&#x27;s departure will give the president a chance to appoint a top policymaker.</p>
+    <div class="body drop"><p>Chile&#x27;s president will get a chance to choose a new top central bank policymaker. Rosanna Costa, the bank&#x27;s chief, says she will leave its board in February. That will give President José Antonio Kast an appointment to make while the economy faces a downturn and renewed inflation pressures.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Rosanna Costa says she will leave the board in February.</li><li>Her departure will give President José Antonio Kast a chance to appoint a new top policymaker.</li><li>The economy faces a downturn and renewed inflation pressures.</li></ul></aside><a class="src" href="https://www.bloomberg.com/news/articles/2026-12-01/chile-central-bank-chief-says-she-ll-resign-in-february" target="_blank" rel="noopener">feeds.bloomberg.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://media.nature.com/lw1200/magazine-assets/d41586-026-03514-0/d41586-026-03514-0_53916252.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>AI could widen the search for Nobel-worthy science</h3><p class="dek">Past prizes can shape who gets noticed next.</p>
+        <details><summary>Read</summary><div class="body"><p>Past prizes can reassure the people choosing new winners. Toshio Yamagata, who has helped select recipients of international science awards, says relying on those prizes risks concentrating honors among scientists already celebrated. In a Nature correspondence, he suggests AI could widen the search for Nobel-worthy science. The question is whether a wider search would bring less familiar work into view.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Toshio Yamagata has helped select recipients of international scientific awards.</li><li>He says previous prestigious prizes can reassure award committees.</li><li>He warns that relying on those prizes can concentrate honors among already celebrated scientists.</li><li>The correspondence proposes AI as a way to broaden the search.</li></ul></aside></details>
+        <a class="src" href="https://www.nature.com/articles/d41586-026-03908-0" target="_blank" rel="noopener">nature.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>How environmental damage comes back to people</h3><p class="dek">A town can strain the resources that drew people there.</p>
+        <details><summary>Read</summary><div class="body"><p>People can become victims of the environmental damage they cause. The article says towns often grow near resources such as water, while concentrated populations, waste and resource use disturb the surrounding environment. The damage can reach air, water and soil, which is why caring for a resource means paying attention to what happens around it.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The article describes people as victims of environmental damage they cause.</li><li>It says towns often grow near natural resources.</li><li>It links population density, waste and resource use to environmental disruption.</li></ul></aside></details>
+        <a class="src" href="https://aboutislam.net/muslim-issues/science-muslim-issues/environment-ecology-in-holy-quran/" target="_blank" rel="noopener">aboutislam.net ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Brain cells for hire: scientists are using computers that run on human neurons</h2>
+    <p class="dek accent">Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03514-0 Commercial hardware are making it easier for scientists to work on biocomputers.</p>
+    <div class="body drop"><p>Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03514-0 Commercial hardware are making it easier for scientists to work on biocomputers.</p></div><a class="src" href="https://www.nature.com/articles/d41586-026-03514-0" target="_blank" rel="noopener">nature.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo"><img src="https://singularityhub.com/uploads/2026/11/lighted-spherical-networks-and-nodes.jpeg?auto=webp" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>Marvell&#x27;s revenue rose 52% and met estimates</h3><p class="dek">Its next-quarter forecast topped the average estimate, but fell below the highest.</p>
+        <details><summary>Read</summary><div class="body"><p>Marvell&#x27;s third-quarter revenue rose 52% from a year earlier to $3.16 billion. That was in line with estimates. Its fourth-quarter revenue forecast came in above the average estimate, though below the highest.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Third-quarter revenue was $3.16 billion.</li><li>Revenue rose 52% year over year.</li><li>Third-quarter revenue was in line with estimates.</li><li>The fourth-quarter forecast was above the average estimate but below the highest.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNZExVaGRFQXc3dFNhUHd1MlY0NDFHdm1ldzQtQ2dZdlZyQnhRUU5jcVloX1MxakR0OHZRY19BdTFoeVFuLXBVREtIMGVGRm83VlhLZmJ5cHpZaWtlWm5obUF1WHBMSG81Y1pSa29ZYTlSVTNIUE5TUkNmWmdoMGo4dzNPLTNoTWt4MzN4aXk4T1lSOXAxUDVHdy1QVDNMd0k?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Mini brains responded differently to the same space trip</h3><p class="dek">Their genes shaped what changed during 40 days in orbit.</p>
+        <details><summary>Read</summary><div class="body"><p>Pea-sized, lab-grown clusters of human brain cells returned from a 40-day space trip with a puzzle: they did not all change alike. Those carrying different Alzheimer’s-linked mutations showed different shifts in toxic protein buildup and cell metabolism. The result may help researchers understand why genetic forms of Alzheimer’s respond differently to the same stress.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The organoids spent 40 days on the International Space Station.</li><li>They carried one of three Alzheimer’s-linked mutations.</li><li>Changes in toxic proteins and metabolism varied with their genetics.</li></ul></aside></details>
+        <a class="src" href="https://singularityhub.com/2026/12/01/mini-brains-took-a-trip-to-space-they-came-back-carrying-clues-about-alzheimers/" target="_blank" rel="noopener">singularityhub.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Outlook outage could cost Microsoft nearly $500 million</h3><p class="dek">A nearly daylong disruption may leave a mark on Microsoft&#x27;s revenue.</p>
+        <details><summary>Read</summary><div class="body"><p>A nearly daylong email outage could cost Microsoft nearly $500 million in revenue. A company executive said affected customers will get credits under Microsoft&#x27;s promises to keep Outlook available, and the outage should trim Microsoft 365 Commercial Cloud revenue growth by 1 to 2 percentage points. That&#x27;s the catch with selling a service people expect to work: when it goes down, the company pays too.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Outlook was down for nearly a day in November.</li><li>An executive said the outage could cost nearly $500 million in revenue.</li><li>Affected customers will receive credits under service agreements.</li></ul></aside></details>
+        <a class="src" href="https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html" target="_blank" rel="noopener">cnbc.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>This AI Tweaks LLM Neural Networks Like a Gene Editor</h2>
+    <p class="dek accent">OpenAI’s GPT-6 Astra looked at raw numbers behind neural networks to decipher what they do, repair faults, and write working AI models from scratch. The post This AI Tweaks LLM Neural Networks Like a </p>
+    <div class="body drop"><p>OpenAI’s GPT-6 Astra looked at raw numbers behind neural networks to decipher what they do, repair faults, and write working AI models from scratch. The post This AI Tweaks LLM Neural Networks Like a </p></div><a class="src" href="https://singularityhub.com/2026/11/25/this-ai-tweaks-llm-neural-networks-like-a-gene-editor/" target="_blank" rel="noopener">singularityhub.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Time%2C_3-22_p.m%2C_December_2%2C_1942._Place%2C_Racquets_Court_under_West_Stands_of_Stagg_Field%2C_University_of_Chicago...._-_NARA_-_542144.tif/lossy-page1-1920px-Time%2C_3-22_p.m%2C_December_2%2C_1942._Place%2C_Racquets_Court_under_West_Stands_of_Stagg_Field%2C_University_of_Chicago...._-_NARA_-_542144.tif.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>Christmas in wartime Britain included mock turkeys</h3><p class="dek">Rationing changed what families could put on the table.</p>
+        <details><summary>Read</summary><div class="body"><p>A Christmas turkey in wartime Britain could be a mock turkey. Looking at homes in 1940s Britain, social historian Ruth Goodman describes families facing rationing and shortages, making presents at home and even using beetroot as blusher. The HistoryExtra preview says hardship also brought Christmas traditions within reach of ordinary families. How could having less do that?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The story concerns Christmas in 1940s Britain.</li><li>Families faced rationing and shortages.</li><li>The preview mentions mock turkeys, homemade presents and beetroot blusher.</li></ul></aside></details>
+        <a class="src" href="https://www.historyextra.com/period/general-history/video-how-ww2-changed-christmas-forever-ruth-goodman/" target="_blank" rel="noopener">historyextra.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>On this day in 1942: Manhattan Project scientists led by Enrico Fermi initiated the first self-sustaining chain reaction in the experimental nuclear reactor Chicago Pile-1.</h2>
+    <p class="dek accent">The Manhattan Project was a research and development program undertaken during World War II to produce the first nuclear weapons. It was led by the United States in collaboration with the United Kingd</p>
+    <div class="body drop"><p>The Manhattan Project was a research and development program undertaken during World War II to produce the first nuclear weapons. It was led by the United States in collaboration with the United Kingd</p></div><a class="src" href="https://en.wikipedia.org/wiki/Manhattan_Project" target="_blank" rel="noopener">Wikipedia ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&amp;quality=75&amp;format=auto" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>FRANCE 24 points readers to its web documentaries</h3><p class="dek">The outlet looks back on 20 years of interactive storytelling.</p>
+        <details><summary>Read</summary><div class="body"><p>Twenty years of stories, and FRANCE 24 is inviting readers to explore them through its web documentaries. The interactive long reads cover history, geopolitics and social issues, drawing on the outlet&#x27;s investigations and storytelling.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>FRANCE 24 says it has published web documentaries over 20 years.</li><li>The interactive long reads cover history, geopolitics and social issues.</li></ul></aside></details>
+        <a class="src" href="https://www.france24.com/en/media/20261201-20-years-of-france-24-read-our-prize-winning-web-documentaries" target="_blank" rel="noopener">france24.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>What was coding?</h2>
+    <p class="dek accent">AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming - by Samuel Arbesman Read on Aeon</p>
+    <div class="body drop"><p>AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming - by Samuel Arbesman Read on Aeon</p></div><a class="src" href="https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too" target="_blank" rel="noopener">aeon.co ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">Physics from first principles, lesson 15: open problems</h2><p class="dek accent">Go deeper: Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium</p>
+  <div class="body drop"><p>Go deeper: Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium</p></div><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/watch?v=mWt-mvauKe4" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/mWt-mvauKe4?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>A video questions Pakistan&#x27;s competing ties</h3><p>KAY Rated&#x27;s title pairs Shehbaz&#x27;s Russia visit with a claim about troops bound for Saudi Arabia and Israel.</p><span>KAY Rated ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=OaUYBvRBDgc" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/OaUYBvRBDgc?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video examines Russia&#x27;s nuclear bomber fleet</h3><p>The title says the fleet is disappearing, but the feed gives no details.</p><span>Preston Stewart  ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=MVUWsJIktdA" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/MVUWsJIktdA?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video title links open source, AI and millionaires</h3><p>Greg Isenberg’s video makes a claim that the available feed does not explain.</p><span>Greg Isenberg ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/_TA1eh7aeIU" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/_TA1eh7aeIU?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>O Tunir Ma Chatgaiya version</h3><p>A short video billed as a Chatgaiya version of O Tunir Ma.</p><span>Nusrat Jahan Arpita  ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Have England made most of lengthy World Cup qualification?</a><span>feeds.bbci.co.uk</span></li><li><a href="https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Bullish Wilkinson says Wales can still reach World Cup despite first-leg defeat</a><span>feeds.bbci.co.uk</span></li><li><a href="https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html" target="_blank" rel="noopener">Another Step Toward a Changed Europe?</a><span>rss.nytimes.com</span></li><li><a href="https://www.aljazeera.com/sports/2026/12/1/newcastle-vs-manchester-united-premier-league-teams?traffic_source=rss" target="_blank" rel="noopener">Newcastle vs Manchester United: Premier League – teams, prediction, lineups</a><span>aljazeera.com</span></li><li><a href="https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions" target="_blank" rel="noopener">🏀 Men&#x27;s Bracketology: Louisville leaps, Houston stays No. 1 overall</a><span>espn.com</span></li></ul></div>
+</section>
+<section class="page plain" id="p15" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">The pressures beneath the headlines</h2><p class="dek accent">A vote, a raise or a closure is the moment a longer struggle becomes visible.</p>
+  <div class="body drop"><p>Garment pay rose 36%, and factories remain shut. A number can change while the problem around it keeps moving. You can see the decision in a headline; it takes longer to learn whether workers and factories can live with it.</p><p>The next pattern is about who gets to set the rules. India&#x27;s lower house backed more seats and redrawn constituencies. Adding voices sounds simple until you ask who draws the boundaries around those voices, and who trusts the result. A rule may settle how a decision is made without settling the argument that led to it.</p><p>There is strain in arrangements that once seemed settled, too. Ford&#x27;s electric-car conversion could not make its Cologne factory pay; China&#x27;s old partnership with North Korea is getting fresh attention as Kim deepens ties with Russia. These are very different stories, but each asks what happens when an old way of doing things meets a new demand.</p><p>News gives us the moment we can point to: a raise, a vote, a factory decision, a visit. Beneath each moment is slower work, as people and institutions decide what they can afford, whom they answer to and which ties they will keep. That slower work is harder to see, which is why a headline can feel sudden even when its causes have been growing for years. When you read the next one, what pressure has just become visible, and who gets to decide what happens next?</p></div></article>
+</section></main>
+<nav class="archive"><a href="../2026-12-01/index.html">← Yesterday</a><span>2026-12-02</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
