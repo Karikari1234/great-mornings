@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-12-03</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Thursday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>North Korea and China pledged closer ties in Kim&#x27;s first state visit</h2>
+      <p class="dek">Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president&#x27;s overtures.</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>3 December 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li><li><a href="#p15">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>North Korea and China pledged closer ties in Kim&#x27;s first state visit</h2>
+    <p class="dek accent">Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president&#x27;s overtures.</p>
+    <div class="body drop"><p>Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president&#x27;s overtures.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 7 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>Congress passes bill to let survivors sue over Epstein files</h3><div class="body"><p>Congress passed another Epstein files bill after the Justice Department released nearly 3.5 million pages, enough to count one each second for over 30 days. If Trump signs it, survivors and others could sue over records they believe were unlawfully withheld or redacted, letting courts examine the department&#x27;s handling of the files.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 5 more ↗</a></li>
+    <li><h3>Pentagon says China tested a weapon in space</h3><div class="body"><p>The Pentagon says China recently tested a weapon in space, while the US has also tested weapons in orbit. It gave no details, but Reuters cited anonymous sources saying China&#x27;s system could strike a single satellite with a missile or projectile, making machines above Earth potential targets in this rivalry.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 4 more ↗</a></li>
+    <li><h3>At least 17 killed in Papua unrest</h3><div class="body"><p>At least 17 people, more than a dozen, were killed on Wednesday as mobs burned homes, shops and vehicles across Indonesia&#x27;s Papua region. The violence unfolded during tensions surrounding the anniversary of Papua&#x27;s independence declaration, a date tied to the question of who governs the region.</p></div><a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_violence-erupts-amid-indonesias-papua-independence-021226?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 4 more ↗</a></li>
+    <li><h3>Russian strikes kill at least 25 across Ukraine, hit Kyiv opera</h3><div class="body"><p>A Russian drone struck Kyiv&#x27;s opera house during a rehearsal, killing an 80-year-old double bass player, as strikes across Ukraine killed at least 25 people, including at least 10 in Kyiv. The German embassy was also damaged, but no one there was injured; the opera suspended its performances after the musician&#x27;s death.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 3 more ↗</a></li>
+    <li><h3>The U.A.E. Quits Group Aiming to End Sudan’s War</h3><div class="body"><p>The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.</p></div><a class="src" href="https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html" target="_blank" rel="noopener">rss.nytimes.com + 3 more ↗</a></li>
+    <li><h3>Warren Buffett, Berkshire Hathaway’s &#x27;Oracle of Omaha&#x27; and billionaire philanthropist, dies at 96</h3><div class="body"><p>Warren Buffett, Berkshire Hathaway’s &#x27;Oracle of Omaha&#x27; and billionaire philanthropist, dies at 96 AP News</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlhFV1ltakM5OWtsNW5SVVV1LXlaMXhmN25wczl2SlFtVU5oeDVtaFA1azlYYi11emk4SnB1MkhJTlBUem5ubkJveXYxVDlKd0lqZGwyNFVIQVgtbXhKOHpqTGFoQ3AtbGFobV9GMzlqeHZIZFhfT0ZPUlcyZDJ5TG9LVmxMMk4zR1ZmNWxDOHdrMTI4VDFZVnpQd09BRUFfMUFEYzNlWl81LWtYVHByUDFWLVhUZldU?oc=5" target="_blank" rel="noopener">AP News + 3 more ↗</a></li>
+    <li><h3>Wall Street ends mixed; Nvidia weighs on Nasdaq</h3><div class="body"><p>Wall Street ends mixed; Nvidia weighs on Nasdaq Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Michael Caine dies at 93</h3><div class="body"><p>Michael Caine announced his retirement at 90, after winning two Oscars 13 years apart. The British actor died at home on December 1 aged 93; his roles stretched from Alfie and The Italian Job to Alfred in Christopher Nolan&#x27;s Dark Knight trilogy, where a new generation found him.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMihgFBVV95cUxNMGNWaWU0amVwTHd0cmNyUHJfZ3AzWkNoOHY1QUplcFJxQldyVFB4US1NajZIQnJvMXRva3NmbmZPUXhzZlJ6ZHU1MGFtd3ZZNWVvV0hHWFdEVFlqRHlDWThYcGVGRElGMnhwcno2OHM0U3J3RXhCRlFyVF9nYkUwSE1HSG1UUQ?oc=5" target="_blank" rel="noopener">AP News + 4 more ↗</a></li>
+    <li><h3>California sues Kalshi over alleged sports betting</h3><div class="body"><p>California wants $2,500 for each violation it can prove in its lawsuit against Kalshi, so ten violations would mean $25,000 in penalties. The state says Kalshi&#x27;s sports contracts are illegal bets; Kalshi says they are federally regulated trades, making the case a fight over who gets to set the rules.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFIydXpqNFo1dTlrOVRjdUMxdnVVckdCSkZ0OVhRdUZiTGFMaUR5V29qZDhVdTRRYVpIbTN4dU9TenBNZ1ZINEZUWkFSS1hqTFFQQ2FSMm5RUnZoSkl3Y01ZYjRsVGtSZnR3NHhVMjZzUEdjbEFxMjI4ZjhZVVpBOGxrSnpaaTNnU3F0eTNmVV90WXVKVlMxb2V5RWxrYm51MVhVNDFiSQ?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Weight-loss drug could treat scarred livers on England&#x27;s NHS</h3><div class="body"><p>A weight-loss drug may soon treat scarred livers: England&#x27;s NHS could offer Wegovy to about 64,000 people with MASH in its first year. In trials, disease cleared without further scarring in 63 of every 100 patients given the drug, versus 34 given placebo, offering a treatment where care had focused on diet and exercise.</p></div><a class="src" href="https://www.theguardian.com/science/2026/dec/03/nhs-wegovy-england-fatty-liver-disease-mash" target="_blank" rel="noopener">theguardian.com + 3 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/10/30/mia_golam_porwar_1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>Mongla Port exceeds revenue target by Tk 59.19 crore in FY26</h3><p class="dek">Regular dredging allows five ships to berth at five jetties simultaneously Details</p>
+        <details><summary>Read</summary><div class="body"><p>Regular dredging allows five ships to berth at five jetties simultaneously Details</p></div></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/nation/426445/mongla-port-exceeds-revenue-target-by-tk-59.19" target="_blank" rel="noopener">dhakatribune.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>If Sheikh Hasina returns, her execution will be shown live: Bangladesh PM&#x27;s aide</h3><p class="dek">If Sheikh Hasina returns, her execution will be shown live: Bangladesh PM&#x27;s aide The Times of India</p>
+        <details><summary>Read</summary><div class="body"><p>If Sheikh Hasina returns, her execution will be shown live: Bangladesh PM&#x27;s aide The Times of India</p></div></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT0RwTVJtOGZOVkNWZERsVFNNMTVTdEk2ZXBjZWVuZk56Vms0ajJYR29CNmZCU0FsVURxQW1GdlZiVnJ4RDA1N1Q4eGRNMldwVlFEeUUtLTI5Q002dWhCaEIwaWo3MEFmUTRqbkw5aDdpcDBoVGlSQlRVRndTYVFMQ1lTb1lkNzlESEM2SU5abVpjdXRpNnhfQldQRkxFYm9neE5uam1TUG01Mkx3U3VhVjlWU250NkZDVHNwQ21aSkViMkZzaUhTdExXT3RLbkxiWDFGSG5Rd2N2Xy1oeUVGSEN3aTN3N0tfc1MwV9IB8gFBVV95cUxPTVBuOFRkazUycUlhTVg3SGpSUFVRR1V1LWQ5WlZUMGdPcEx5VXh0RUh0X0JxOGtNRDZ2T3hTMXFTMWFhTUxiZnl3NFRhSXl5cWxwVWoyWGhsYnV3SzVBMUl3S1h6eU16MVNQUmNUajRncXlQOTZUTFZtQzJUZGV2QjZudDAtM1hSdWJpbHh0c2xUTEhNOVR2SGRPX0tGTmRnQzE2Wm1DcC1uXzViNnFFVDR5RVhjUHVHNU5ZRFRJdnlhcGxJeF9YUHRXMlVxV3RZQ3BlLVZtblhYUmktYzhNM3c0aDNzR21XcDRfTXM0S2Y5dw?oc=5" target="_blank" rel="noopener">The Times of India + 4 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Bangladesh Bank sells $144m after dollar crosses Tk126</h3><p class="dek">The bank plans another dollar sale on 3 December.</p>
+        <details><summary>Read</summary><div class="body"><p>How much does it cost to nudge a dollar? On 2 December, Bangladesh Bank sold $144 million from reserves, about $5 for every $1,000 left, after the dollar crossed Tk126; some banks then paid Tk0.15-0.25 less per dollar for remittances. Government and import payments are keeping demand for dollars high, and the bank plans another sale.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Bangladesh Bank sold $144 million from reserves on 2 December.</li><li>Reserves stood at $29.12 billion after the sale.</li><li>Some banks paid Tk0.15-0.25 less per dollar for remittances than the day before.</li><li>The bank plans another sale on 3 December.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/economy/banking/bangladesh-bank-sells-144m-reserves-restrain-rising-dollar-rate-1621571" target="_blank" rel="noopener">tbsnews.net ↗</a>
+      </article>
+      <article class="more">
+        <h3>Third terminal to raise Dhaka airport’s capacity to 20 million passengers</h3><p class="dek">The new facility, capable of handling 12 million passengers annually Details</p>
+        <details><summary>Read</summary><div class="body"><p>The new facility, capable of handling 12 million passengers annually Details</p></div></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/development/426425/third-terminal-to-raise-dhaka-airport%E2%80%99s-capacity" target="_blank" rel="noopener">dhakatribune.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Hasina says she will not return on December 16</h3><p class="dek">Headlines point to a new timeline but give no return date.</p>
+        <details><summary>Read</summary><div class="body"><p>Sheikh Hasina has no flight tickets for December 16, according to India Today. The Times of India quotes her saying she is not returning to Bangladesh that day; both headlines mention a new timeline, but neither gives a new date.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Hasina said she is not returning to Bangladesh on December 16.</li><li>India Today reported she has no flight tickets for that date.</li><li>Neither available headline gives a new return date.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcVVzZGRHN3pkUk9wa1Fja3FOa0JfUjAwbUtwYzViWHRGczI1dGJHeFlOQjJkUmZ6THpYUXhzR1EtZUUzRGJOaGRBYnVOUzFNZGI3SzlxMHE0b0ppc2xhVjBpQ19MVFJFc0NYTGdvWS15eGFHNEdtaURvUDU5T2pWVXZKUk5yT2ZydXhocUY5MThoWGNyUVhfSzlIY0J0V3loaUN1Mm5nN1hWaVJ1QzllMS15MXo4UzBrejRFVXB4Q1ZMSjBsazJlTS1lN09nN2xHU3luNV92a3p6QUZLQWVMUG45SjNiUkF3bUd3TTdpcjfSAfYBQVVfeXFMTTF4UWhWN09JUXdENTBKWFpEM1gtTm5mbXVLN29xZ0xBRzhsbXpVOVFodktrSTllRlowbGprVGcteFBSX2RBTlk4QVJrUFI4X2pBbC1CWkpIMVZVNWladTZjek8ycVZnVlNPU0lyb0Y4UVJMTDNkc2NxOWx3dFBFQ0xtOEg1OXdvcDU3TTJFTVlpQ2p0a0U1N2dSdGZ2MVlsZjFGeGVtRTE5dkN0WEx0OEpwd0ctWUtMek8xUWhVZ0lOLTFSTGd4WnFlUlZLb2s1LVN5TW5UejN6clZLWHFncmxWVFpMaWhyczZrQjc1dHJTSVBiS3Z3?oc=5" target="_blank" rel="noopener">The Times of India + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Govt must resolve garment sector crisis, ensure workers&#x27; rights: Golam Porwar</h2>
+    <p class="dek accent">The Jamaat-e-Islami leader says the government must implement the new wage structure from December and address workers&#x27; concerns over benefits, healthcare and education.</p>
+    <div class="body drop"><p>The Jamaat-e-Islami leader says the government must implement the new wage structure from December and address workers&#x27; concerns over benefits, healthcare and education.</p></div><a class="src" href="https://www.tbsnews.net/bangladesh/politics/govt-must-resolve-garment-sector-crisis-ensure-workers-rights-golam-porwar" target="_blank" rel="noopener">tbsnews.net + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo nophoto"><span>Modi charts path to 2029 vote with sweeping electoral overha</span></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>India&#x27;s bigger Parliament could reshape who gets heard</h3><p class="dek">More seats bring a fight over voting boundaries.</p>
+        <details><summary>Read</summary><div class="body"><p>India could add hundreds of lawmakers and still argue over who gets heard. Its lower house passed a bill to grow from 543 seats to as many as 850, reserving one-third for women; each lawmaker now represents about 2.7 million people. The catch is the new district map: opposition parties fear the boundaries could favor Modi&#x27;s party, while his government says the process will be fair.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The lower house passed the bill; the upper house must still approve it.</li><li>The lower house has 543 elected seats and could grow to as many as 850.</li><li>One-third of seats would be reserved for women.</li><li>Opposition parties fear the new boundaries could favor Modi&#x27;s party.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPR0RHSWdQTmVWemRkZk1SNDl2WGxnQ2NjdHR4SnRpMVhvT2xFS1VsRFg1ZXl4R3UtY0NYejhQelVLWWpEa3RtZzd0eFBpUHE1THV4UUJVWUs3aVhNWW1BclBXTkE0ZTY3emJPeEdESUhPdlJjUTlSQk9uakgyVE40ZXIzaEdoZXppRXcyUVpGdGpwdFBxakgxRjJ3?oc=5" target="_blank" rel="noopener">AP News + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Netflix romance caught in India-Pakistan streaming dispute</h3><p class="dek">One series, two governments&#x27; content demands.</p>
+        <details><summary>Read</summary><div class="body"><p>How did one Netflix romance become a fight over Indian entertainment across Pakistan? Ahead of the Pakistani series&#x27; December 4 release, India reminded Netflix of its restriction on Pakistani content, based on a 2025 advisory; Pakistan then asked Netflix to suspend Indian entertainment in return. One show&#x27;s release has brought the wider fight over what viewers can watch across the border into focus.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The Pakistani series is scheduled for release on December 4.</li><li>India&#x27;s restriction is based on a May 2025 government advisory.</li><li>Pakistan asked Netflix to suspend Indian entertainment content in Pakistan.</li></ul></aside></details>
+        <a class="src" href="https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html" target="_blank" rel="noopener">rss.nytimes.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Modi charts path to 2029 vote with sweeping electoral overhaul in India</h2>
+    <p class="dek accent">Modi charts path to 2029 vote with sweeping electoral overhaul in India Reuters</p>
+    <div class="body drop"><p>Modi charts path to 2029 vote with sweeping electoral overhaul in India Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1FDdnVsZVpCM3U1MHBMX3ZiN0dYRk1YU1J1cFVlTkV2OW9mN2pRN0FBSXJBdWJ2U2dlVGo5U1dtcFY1Zi1BQ1h2UkhpOHZoVE9hTGhKbnM5Rm1VWXVpSzRldU5uMHBuZDFoamRCMkFzc3Z1MXlXd2hVTlJWTzhISlM2NnNmVFJnWExneFJRUERKZDN0X0hDbzFKVlRETmJWV0ZiZ2Jwdm9iMUU2dmkyWWFlQQ?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b108168-1796243816.jpg?resize=1920%2C1440" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>What Did North Korea’s Kim Jong-un Get in Beijing?</h3><p class="dek">The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.</p>
+        <details><summary>Read</summary><div class="body"><p>The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.</p></div></details>
+        <a class="src" href="https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html" target="_blank" rel="noopener">rss.nytimes.com + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Poland&#x27;s missile question has no Nato answer</h3><p class="dek">A border crossing has become a question about when to fire.</p>
+        <details><summary>Read</summary><div class="body"><p>Three Russian cruise missiles crashed in Poland last week, on the territory of a country whose Nato allies promise to defend it. Poland has asked those allies to consider shooting down missiles over Ukraine when they head toward Nato territory, and US Secretary of State Marco Rubio warned in Brussels that the war risks spreading. Nato&#x27;s chief says members have no agreement on Poland&#x27;s proposal.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Three Russian cruise missiles crashed on Polish territory.</li><li>Poland asked allies to consider shooting down missiles over Ukraine if they head toward Nato territory.</li><li>Nato&#x27;s chief said members had no consensus on the proposal.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Why a Saudi nuclear power deal worries US senators</h3><p class="dek">A civilian pact has a weapons question inside it.</p>
+        <details><summary>Read</summary><div class="body"><p>A civilian nuclear deal has US senators worried about a bomb. The proposed 30-year pact with Saudi Arabia includes a two-year study of domestic uranium enrichment, which can make reactor fuel or material for a weapon. Democratic senators seek to block the pact in a vote possible this week, though enrichment would need further US consent.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The proposed pact would last 30 years.</li><li>It includes a two-year study of domestic uranium enrichment.</li><li>Enrichment covered by the deal would require further US consent.</li><li>The senators expect a vote as early as this week.</li></ul></aside></details>
+        <a class="src" href="https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>NATO has no agreement on intercepting Russian attacks over Ukraine</h3><p class="dek">Rutte would not say whether Poland could act alone.</p>
+        <details><summary>Read</summary><div class="body"><p>After three questions about interceptions, NATO&#x27;s chief still would not say whether Poland could shoot down Russian missiles or drones over Ukraine on its own. Following a meeting of foreign ministers in Brussels, Mark Rutte said there was &quot;no consensus&quot; on interceptions, while US Secretary of State Marco Rubio warned that the deadlocked war could spread. NATO defends its own territory; Ukraine lies outside it.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Rutte said NATO had no consensus on interceptions over Ukraine.</li><li>Rutte did not answer whether Poland could act on its own.</li><li>Rubio said the deadlocked war could spread.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFM0NExsd29HS0dpaGpjNFFGN242T3lIZDZnb3RJVy1zMEhfcExKMG9HNHlNRm4tUmhybUtXeW5LOERnZlVVOGp0UUZVUjcxRHlqMUNlTzMxaTZ5ZWVOTVFRTlAxTWxSSXk5LVg5ZnRuM1BZNWpKV2I5VHRXOHNleFAwOGNobkZfb01qR2tlanp2cHBUT2YtZUVHYzVRSU9wOVVYTlNrdU4xdw?oc=5" target="_blank" rel="noopener">AP News + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>By rolling out red carpet for Kim, China is positioning itself as world’s mediator</h3><p class="dek">Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leader Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un b</p>
+        <details><summary>Read</summary><div class="body"><p>Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leader Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un b</p></div></details>
+        <a class="src" href="https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin" target="_blank" rel="noopener">theguardian.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Rubio: Russia-Ukraine war could spread across the globe</h2>
+    <p class="dek accent">US Secretary of State Marco Rubio warned that Russia’s war in Ukraine risks “metastasising” into NATO territory.</p>
+    <div class="body drop"><p>US Secretary of State Marco Rubio warned that Russia’s war in Ukraine risks “metastasising” into NATO territory.</p></div><a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/02/15d0cc67-d660-4375-857f-5988fc9ef54f_4e4768e9.jpg?itok=xfqjs0ub&amp;v=1796200433" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>Nvidia’s CEO surprises Nvidia’s own conference</h3><p class="dek">Jensen Huang joked about leaving and returning to the top job.</p>
+        <details><summary>Read</summary><div class="body"><p>The surprise guest at Nvidia’s conference was Nvidia’s own CEO. Jensen Huang appeared unannounced at the company’s developers conference in Washington DC on Wednesday, after resigning and being reinstated. He joked that the crowd “might not have heard” about it. His appearance made the unusual turn plain: the person leading the company had left the job and come back.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Huang is Nvidia’s CEO.</li><li>He appeared unannounced at its developers conference in Washington DC.</li><li>He joked about his resignation and reinstatement.</li></ul></aside></details>
+        <a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 3 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Nvidia AI chips reached China despite US restrictions</h3><p class="dek">Media investigations found some of the chips in Chinese data centres.</p>
+        <details><summary>Read</summary><div class="body"><p>Some of Nvidia&#x27;s high-end AI chips reached Chinese data centres despite Washington&#x27;s efforts to restrict access. How did they get there? Reports of chip smuggling put that question in focus as CEO Jensen Huang faced a closed-door congressional hearing Tuesday.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Some Nvidia AI chips reached Chinese data centres.</li><li>Washington has tried to restrict access.</li><li>Jensen Huang faced a closed-door congressional hearing Tuesday.</li></ul></aside></details>
+        <a class="src" href="https://www.france24.com/en/video/20261202-the-race-for-ai-nvidia-under-pressure-over-ai-chip-smuggling-to-china" target="_blank" rel="noopener">france24.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>AI solves UK cyber test in just over five hours</h3><p class="dek">The test took five months to build.</p>
+        <details><summary>Read</summary><div class="body"><p>A cyberattack test took five months to build; GPT-6.2 Astra solved it in just over five hours without human help. The UK AI Security Institute says the test simulated a company network holding sensitive research, and another OpenAI model, GPT-6 Astra, solved it too. There was no human defence team, yet the speed of progress caught the institute off guard.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The test was called Zero Energy.</li><li>GPT-6.2 Astra solved it in just over five hours without human assistance.</li><li>The simulated network had no human defence team.</li></ul></aside></details>
+        <a class="src" href="https://www.dawn.com/news/2048558/openai-models-crack-hardest-uk-cybersecurity-test" target="_blank" rel="noopener">dawn.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Scientists are asking ChatGPT for research ideas</h3><p class="dek">A study shows how far AI has entered the research process.</p>
+        <details><summary>Read</summary><div class="body"><p>Scientists are asking ChatGPT to help come up with research ideas. OpenAI examined more than 580,000 messages from 1,819 scientists using its research plan and found that more than two-thirds had used the model to generate or refine ideas. Does that lead to better ideas, or just more of them? The study, which has not been peer reviewed, cannot yet answer that.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>OpenAI analysed more than 580,000 messages from 1,819 scientists.</li><li>More than two-thirds used ChatGPT to generate or refine ideas.</li><li>The study has not been peer reviewed.</li></ul></aside></details>
+        <a class="src" href="https://www.nature.com/articles/d41586-026-03898-z" target="_blank" rel="noopener">nature.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>US parents sue Google demanding removal of Gemini AI from schools</h3><p class="dek">Parents allege Gemini AI harms students&#x27; critical thinking as company says it would consider claims.</p>
+        <details><summary>Read</summary><div class="body"><p>Parents allege Gemini AI harms students&#x27; critical thinking as company says it would consider claims.</p></div></details>
+        <a class="src" href="https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Tencent, Alibaba and ByteDance shift Nvidia budgets to domestic chips</h2>
+    <p class="dek accent">Sources say the shift follows US curbs.</p>
+    <div class="body drop"><p>US curbs on Nvidia are sending some planned chip spending elsewhere. Sources told Reuters that Tencent, Alibaba and ByteDance are shifting Nvidia budgets to domestic chips, so money once set aside for Nvidia is now headed toward domestic alternatives.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Tencent, Alibaba and ByteDance are shifting Nvidia budgets.</li><li>The budgets are moving toward domestic chips.</li><li>Sources link the shift to US curbs.</li></ul></aside><a class="src" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo nophoto"><span>Buffett versus hedge funds, with no clear verdict</span></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>French wine producers eye India&#x27;s untapped market</h3><p class="dek">A planned EU-India trade deal could cut tariffs on imported wine.</p>
+        <details><summary>Read</summary><div class="body"><p>A planned EU-India trade deal could make French wine more affordable in India by cutting import tariffs. French producers are eyeing a vast but largely untapped market as European exporters face trade tensions and slower demand in traditional markets. The catch: the deal is still planned.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>French wine producers are looking to India.</li><li>India&#x27;s wine market is described as vast but largely untapped.</li><li>A planned EU-India trade deal could cut import tariffs.</li></ul></aside></details>
+        <a class="src" href="https://www.france24.com/en/video/20261202-from-bordeaux-to-bollywood-french-wine-producers-look-to-uncork-indian-market" target="_blank" rel="noopener">france24.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Pakistan&#x27;s tech training trails demand for specialist skills</h3><p class="dek">Record freelancer earnings hide a skills gap.</p>
+        <details><summary>Read</summary><div class="body"><p>Pakistan&#x27;s finance minister celebrated record freelancer earnings as a World Bank report warned that tech training is missing the jobs now in demand. Those jobs increasingly call for AI, cloud and cybersecurity specialists, yet universities offer little applied exposure; just 16% of Pakistani Coursera learners are women, about one in six. The report urges shared training standards and industry-linked internships to help future workers keep up.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The finance minister celebrated record freelancer earnings.</li><li>The World Bank report found growing demand for specialised digital roles.</li><li>Women make up 16% of Pakistani Coursera learners.</li><li>The report calls for shared training standards and industry-linked internships.</li></ul></aside></details>
+        <a class="src" href="https://www.dawn.com/news/2048483/falling-behind" target="_blank" rel="noopener">dawn.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Asian stocks edge up as oil climbs</h3><p class="dek">A shift away from chipmakers stalled the AI trade&#x27;s rebound on Wall Street.</p>
+        <details><summary>Read</summary><div class="body"><p>Asian stocks rose modestly in early trading, even as the artificial intelligence trade&#x27;s rebound stalled on Wall Street. A shift away from chipmakers marked a divergent Wall Street session; oil climbed too.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Asian stocks gained modestly in early trading.</li><li>Wall Street had a divergent session.</li><li>A shift away from chipmakers stalled the AI trade&#x27;s rebound.</li><li>Oil climbed.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Buffett versus hedge funds, with no clear verdict</h2>
+    <p class="dek accent">The available headlines leave the contest unexplained.</p>
+    <div class="body drop"><p>A headline pits Warren Buffett against the world&#x27;s mightiest hedge funds, but the brief summary gives no account of what happened. A separate Reuters headline says Dan Sundheim&#x27;s D1 hedge fund is up 26.3% on the year despite an AI selloff. How that gain relates to Buffett is unclear.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The FT headline pits Warren Buffett against hedge funds.</li><li>Reuters says D1 is up 26.3% on the year.</li><li>Reuters describes an AI selloff.</li></ul></aside><a class="src" href="https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851" target="_blank" rel="noopener">ft.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11356-z/MediaObjects/41586_2026_11356_Fig1_HTML.png" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>NSA urges faster shift to post-quantum cryptography</h3><p class="dek">Encrypted data collected today could be read later.</p>
+        <details><summary>Read</summary><div class="body"><p>An encrypted message can be copied today while its contents stay unread. That is why the NSA is urging federal agencies and companies supplying national security systems to move faster to post-quantum cryptography, encryption designed to withstand future quantum computers: it says adversaries are collecting encrypted data now to decrypt later. Once a copy is taken, upgrading the original system cannot pull it back.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The NSA urged a faster shift to post-quantum cryptography.</li><li>Its call covers federal agencies and suppliers of national security systems.</li><li>The NSA says adversaries are collecting encrypted data to decrypt later.</li></ul></aside></details>
+        <a class="src" href="https://www.techmeme.com/261202/p34#a261202p34" target="_blank" rel="noopener">techmeme.com + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>China&#x27;s telescopes hunt life&#x27;s building blocks from ice to space</h3><p class="dek">Dusty clouds hide clues to life&#x27;s ingredients.</p>
+        <details><summary>Read</summary><div class="body"><p>China is deploying new telescopes on the Tibetan Plateau, Antarctica&#x27;s ice sheets and in space to search for life&#x27;s building blocks across three very different frontiers. Why go to such extremes? Researcher Liu Daizhong says terahertz and submillimetre-wave telescopes can study pre-life molecules in dusty clouds where stars form, places traditional telescopes largely cannot see.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Chinese astronomers are deploying instruments on the Tibetan Plateau, in Antarctica and in space.</li><li>They aim to study dusty clouds where stars form.</li><li>Liu Daizhong says terahertz and submillimetre-wave telescopes can study pre-life molecules.</li></ul></aside></details>
+        <a class="src" href="https://www.scmp.com/news/china/science/article/3375580/how-chinese-telescopes-are-hunting-lifes-building-blocks-tibet-deep-space" target="_blank" rel="noopener">scmp.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Expanding the lexicon of composite elements in the gene regulatory code</h2>
+    <p class="dek accent">Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11356-z Genome-wide identification and functional validation of composite transcription factor elements, combined with deep learning,</p>
+    <div class="body drop"><p>Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11356-z Genome-wide identification and functional validation of composite transcription factor elements, combined with deep learning,</p></div><a class="src" href="https://www.nature.com/articles/s41586-026-11356-z" target="_blank" rel="noopener">nature.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo nophoto"><span>UK fiscal watchdog could raise forecast if AI boost is prove</span></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>UPS CEO says early holiday shipments meet or top forecasts</h3><p class="dek">Package volume is at or above what retailers expected.</p>
+        <details><summary>Read</summary><div class="body"><p>UPS&#x27;s CEO says early holiday package volume is at or above retailers&#x27; forecasts. Another holiday headline offers a different view: Macy&#x27;s shares fell despite a forecast boost as cash-strapped shoppers retreated.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>UPS&#x27;s CEO reported early holiday package volume at or above retailer forecasts.</li><li>Macy&#x27;s shares fell despite a forecast boost.</li><li>The Macy&#x27;s headline described cash-strapped holiday shoppers retreating.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOY2dheVIwejhrR1RsdnNHUG1nc0stQTlHNTZyWTlPZnNTOFhwMGNlSGl6ZHNGRmxlN29tYlFDbGNEOGI2WFZ6Z1dBRnRnNWZHcThIY0xYbG9nSlVHTHNIT2lJMHptZmt2YmZNTERwTWlzeHc2YVdadUZhbkhEUXVTYVRILXhWUlpFMjRHX1NESlhMY0FMZlBqRFZpRlFMYkpWYVdIR3FwcHVVaDZzUlZaVjlUbUN0RXFnNmJYdDdHQQ?oc=5" target="_blank" rel="noopener">Reuters ↗</a>
+      </article>
+      <article class="more">
+        <h3>China&#x27;s technology route runs through Kazakhstan toward Europe</h3><p class="dek">A corridor carries more than goods.</p>
+        <details><summary>Read</summary><div class="body"><p>China&#x27;s route to Europe runs through Kazakhstan, where a Chinese-built metro opened in Astana in May. The Middle Corridor stretches from China&#x27;s industrial cities across the Caspian Sea to Europe, with solar panels and AI models flowing outward. The puzzle is what kind of future travels with them: the author argues China offers economic modernity without political modernity.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>A Chinese-built metro opened in Astana in May.</li><li>The Middle Corridor connects China to Europe through Kazakhstan and across the Caspian Sea.</li><li>The article describes solar panels and AI models flowing outward from China.</li></ul></aside></details>
+        <a class="src" href="https://www.noemamag.com/the-road-to-modernity-leads-west-from-china" target="_blank" rel="noopener">noemamag.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>AI&#x27;s tech boom has a test ahead</h3><p class="dek">Today&#x27;s data centers earn enough to cover their costs. The next wave needs much faster growth.</p>
+        <details><summary>Read</summary><div class="body"><p>Three in four technology booms that needed a physical buildout ended in a bust. So why might AI be different? Exponential View estimates AI infrastructure now brings in $1.43 for every $1 of yearly cost for data centers in service, while past busts built ahead of paying customers. But covering data centers committed for the next two years would require revenue to grow 64% a year.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Three in four physical buildout booms ended in a bust.</li><li>AI infrastructure revenue covers an estimated 143% of yearly costs for data centers in service.</li><li>Covering data centers committed for the next two years requires 64% annual growth.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/monday-data-300-years-tech-booms" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>UK fiscal watchdog could raise forecast if AI boost is proven</h2>
+    <p class="dek accent">The OBR says new research could change its view of productivity.</p>
+    <div class="body drop"><p>The UK’s fiscal watchdog has cut its productivity forecast, but it is open to raising it if an AI boost is proven. An “avalanche” of new research could prompt the OBR to rethink its call.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The OBR cut its productivity forecast.</li><li>It is open to revising the forecast upward.</li><li>New AI research could prompt a rethink.</li></ul></aside><a class="src" href="https://www.ft.com/content/f7e9d98b-f8f7-4a51-a8e0-f341b557bd3d?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/3/39/War_of_the_second_coalition.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>Mars Polar Lander vanished just before arrival</h3><p class="dek">NASA lost contact moments before the craft reached Mars&#x27;s atmosphere.</p>
+        <details><summary>Read</summary><div class="body"><p>The Mars Polar Lander was almost at Mars when NASA lost contact with it. In 1999, the US civilian space agency stopped hearing from the craft moments before it reached the planet&#x27;s atmosphere, and it disappeared. That tiny stretch before arrival is the puzzle: getting a spacecraft to another planet does not mean you know what happened when it got there.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>NASA lost contact with the Mars Polar Lander in 1999.</li><li>Contact was lost moments before it reached Mars&#x27;s atmosphere.</li><li>The lander disappeared.</li></ul></aside></details>
+        <a class="src" href="https://en.wikipedia.org/wiki/NASA" target="_blank" rel="noopener">Wikipedia ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>On this day in 1800: War of the Second Coalition: French forces defeated Austrian and Bavarian troops at the Battle of Hohenlinden, eventually resulting in the Austrians signing the Treaty of Lunéville.</h2>
+    <p class="dek accent">The War of the Second Coalition (1798–1802) was the second war between revolutionary France and a coalition of European monarchies, led by Britain, Austria and Russia, and including the Ottoman Empire</p>
+    <div class="body drop"><p>The War of the Second Coalition (1798–1802) was the second war between revolutionary France and a coalition of European monarchies, led by Britain, Austria and Russia, and including the Ottoman Empire</p></div><a class="src" href="https://en.wikipedia.org/wiki/War_of_the_Second_Coalition" target="_blank" rel="noopener">Wikipedia ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://i.guim.co.uk/img/media/db28896c46b164521366125adf3b7baafbabdb1c/159_544_6092_4874/master/6092.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a9c9105bb7246019eecea9ceda4f30d0" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>Programming began before code on screens</h3><p class="dek">AI is changing how we tell computers what to do.</p>
+        <details><summary>Read</summary><div class="body"><p>A computer program once meant rearranging wires. Now AI agents can write and debug software, and a survey of more than 30,000 technologists published in October 2026 found that about two in three use AI coding assistants at work. The method keeps changing, but the job underneath is familiar: getting a machine to do what you meant.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>ENIAC had to be rewired for each task.</li><li>AI coding agents can write and debug software.</li><li>About two-thirds of surveyed technologists use AI coding assistants at work.</li></ul></aside></details>
+        <a class="src" href="https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too" target="_blank" rel="noopener">aeon.co ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Ibrahim Mahama tops annual art power list for second consecutive year</h2>
+    <p class="dek accent">Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influe</p>
+    <div class="body drop"><p>Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influe</p></div><a class="src" href="https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year" target="_blank" rel="noopener">theguardian.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">Open problems in physics</h2><p class="dek accent">The final lesson is about the questions an explanation cannot yet answer.</p>
+  <div class="body drop"><p>You can finish a physics course and still have questions. That is the idea behind lesson 15, called &quot;open problems.&quot; An open problem is a question without a settled answer. But the supplied material names no specific problem or measurements, so there is no honest numerical example to work through here.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>This is lesson 15 of 15.</li><li>Its topic is open problems.</li><li>The summary names Welch Labs, 3Blue1Brown, PBS Space Time, and Veritasium as places to go deeper.</li></ul></aside><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/shorts/F8LfIkMMT-4" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/F8LfIkMMT-4?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video asks how Pakistan balances ties with three powers</h3><p>A meeting in Russia frames a question about Pakistan&#x27;s foreign relationships.</p><span>KAY Rated ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=OaUYBvRBDgc" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/OaUYBvRBDgc?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>A video about Russia&#x27;s nuclear bomber fleet</h3><p>The title makes a claim that the available material does not explain.</p><span>Preston Stewart  ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=X5S0fiW79A8" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/X5S0fiW79A8?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Did Whitehead anticipate relational quantum physics?</h3><p>Andrew M. Davis takes up the question in a Closer To Truth video.</p><span>Closer To Truth ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/ZZzBeonDOfk" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/ZZzBeonDOfk?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Nusrat Jahan Arpita shares a Bangla sad song cover</h3><p>A short music video presented as a Bangla sad song cover.</p><span>Nusrat Jahan Arpita  ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://www.dhakatribune.com/sport/football/426455/bff-vows-strict-punishments-as-players-officials" target="_blank" rel="noopener">BFF vows strict punishments as players, officials questioned over match-fixing allegations</a><span>dhakatribune.com</span></li><li><a href="https://www.aljazeera.com/sports/2026/12/2/newcastle-beat-manchester-united-2-1-as-premier-league-relegation-woe-grows?traffic_source=rss" target="_blank" rel="noopener">Newcastle beat Manchester United 2-1 as Premier League relegation woes grow</a><span>aljazeera.com</span></li><li><a href="https://www.dhakatribune.com/sport/football/426369/mohammedan-thrash-police-arambagh-hold-kings-in" target="_blank" rel="noopener">Mohammedan thrash Police, Arambagh hold Kings in Federation Cup</a><span>dhakatribune.com</span></li><li><a href="https://www.espn.com/golf/story/_/id/50654746/tiger-woods-hero-world-challenge-expectations" target="_blank" rel="noopener">What are the expectations this week and moving forward for Tiger Woods?</a><span>espn.com</span></li><li><a href="https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Pochettino makes worst Man Utd start for 105 years - next, a &#x27;must-win&#x27; game</a><span>feeds.bbci.co.uk</span></li></ul></div>
+</section>
+<section class="page plain" id="p15" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">The rules are being tested</h2><p class="dek accent">The headlines move quickly. The questions underneath them take longer to settle.</p>
+  <div class="body drop"><p>A rule can sound clear until someone tries to use it. Congress has passed a bill letting survivors challenge withheld Epstein records. That is a concrete step. It also points to a slower question running through today&#x27;s news: when an institution holds information people need, what gives anyone confidence that the institution will release it? Trust depends on what people can actually see and contest.</p><p>The same strain appears wherever old rules meet new tools. California calls Kalshi&#x27;s sports contracts bets; Kalshi calls them federally regulated trades. The dispute turns on a name, but the name decides which authority gets to set the terms. You can feel how much rests on that choice even before a court settles it. A new way of doing something can arrive faster than agreement about who governs it.</p><p>Then there is the gap between a boundary and its effect. Nvidia AI chips reached Chinese data centres despite US restrictions. The restriction is an event you can announce. Making it hold across a chain of buyers and sellers is a continuing process. The NSA&#x27;s call for a faster move to post-quantum cryptography carries another time problem: encrypted data gathered now could be read later. A decision delayed today can matter years from now.</p><p>News gives us the sharp moment: a vote, a lawsuit, a discovery, a warning. Under each one sit slower struggles over access, authority and time. Those struggles explain why a headline can feel finished while its real question is still open. When you read the next one, ask: what long process did this event briefly make visible?</p></div></article>
+</section></main>
+<nav class="archive"><a href="../2026-12-02/index.html">← Yesterday</a><span>2026-12-03</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
