@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-12-06</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Sunday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>Pilot rescued after US fighter jet downed in Strait of Hormuz</h2>
+      <p class="dek">Donald Trump says the pilot &quot;is in great shape&quot; and &quot;nobody knows exactly what happened to the plane&quot;.</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>6 December 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li><li><a href="#p15">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>Pilot rescued after US fighter jet downed in Strait of Hormuz</h2>
+    <p class="dek accent">Donald Trump says the pilot &quot;is in great shape&quot; and &quot;nobody knows exactly what happened to the plane&quot;.</p>
+    <div class="body drop"><p>Donald Trump says the pilot &quot;is in great shape&quot; and &quot;nobody knows exactly what happened to the plane&quot;.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>US military carries out first execution since 1961</h3><div class="body"><p>For the first time since 1961, the US military has executed a prisoner: Nidal Hasan, by firing squad at Fort Hood. Hasan killed 13 unarmed military personnel and injured more than twice as many others there in 2009; the Supreme Court rejected his final request to delay the execution.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 7 more ↗</a></li>
+    <li><h3>Mike Waltz named White House press secretary after Signal chat mistake</h3><div class="body"><p>Mike Waltz mistakenly added a journalist to a Signal chat about military plans in Yemen; now Trump has named him White House press secretary, starting 1 January. After serving as UN ambassador, he will take a job Katie Zacharia held for five days, about one working week.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 7 more ↗</a></li>
+    <li><h3>Tanker struck off UAE port of Fujairah</h3><div class="body"><p>A tanker was struck by an unidentified projectile off the UAE port of Fujairah, UKMTO said; the agency also reported three vessels struck in the area. The wider disruption matters because the Strait of Hormuz has been largely closed for around ten months, leaving far fewer tankers able to pass.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Truck fire kills 26 in China tunnel</h3><div class="body"><p>A truck tyre caught fire 600 metres from a tunnel exit in China&#x27;s Fujian province, igniting cargo; the driver detached the tractor, leaving the trailer blocking a bus with 40 passengers. Most of the 26 killed were on that bus, showing how a blocked route can trap people in smoke.</p></div><a class="src" href="https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel" target="_blank" rel="noopener">theguardian.com + 3 more ↗</a></li>
+    <li><h3>Hadjar takes first F1 pole in Abu Dhabi</h3><div class="body"><p>Isack Hadjar crashed before his first grand prix started; now he has taken his first F1 pole in Abu Dhabi, beating teammate Max Verstappen by 0.208 seconds, about a fifth of a second. Pole puts him first on the grid for the season finale and shows how far he has come since that debut.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGFqOTlyQ0RWQzlyMDl3TlpwazVxQ3Bqd19RbFJyS1pLSDFzWEZvT1RfbXdBaklqT1dfeEo5SVota2loenh1VTdHVXUxS3Bmb05sc2RDb0R1RW04OElPajJGRlIzV1h5X214c20zemRtUzNIcENMUnZuekNEWWVaazd2U3lkUm5UMDY1bVZpOGU2RzFvNjhQTUhkOXplV2p6?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>MI6 chief urges AI checks, warns of Russian manipulation</h3><div class="body"><p>More than £2tn goes into AI each year, yet Britain&#x27;s AI safety institute gets £80m, or 0.004% of that total, according to MI6 chief Blaise Metreweli. Warning that AI can scale personalised manipulation as Russia increases its misinformation budget, she urged independent checks before release and human accountability for decisions with serious consequences.</p></div><a class="src" href="https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning" target="_blank" rel="noopener">theguardian.com + 2 more ↗</a></li>
+    <li><h3>NSU wins national debate on gender-based violence</h3><div class="body"><p>Online abuse has real-life consequences, a UNFPA representative told students at a national debate on gender-based violence. Across two days, 24 university teams competed at BRAC University, moving from four preliminary rounds to knockouts before North South University won, while the discussion connected survivor justice with safer digital and physical spaces.</p></div><a class="src" href="https://www.tbsnews.net/bangladesh/24-university-teams-compete-national-debate-gender-based-violence-bracu-1624236" target="_blank" rel="noopener">tbsnews.net + 2 more ↗</a></li>
+    <li><h3>Eight hostages killed in Pakistan mining camp attack</h3><div class="body"><p>All seven attackers died during a rescue operation at Pakistan&#x27;s Reko Diq mining camp, yet eight of about two dozen hostages were killed too, roughly one in three. The dead included five Pakistani civilians, one Australian and two South Africans, so the loss fell on both local civilians and foreign workers.</p></div><a class="src" href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html" target="_blank" rel="noopener">rss.nytimes.com + 2 more ↗</a></li>
+    <li><h3>India&#x27;s 10-day Winter Session has seven sittings</h3><div class="body"><p>India&#x27;s Parliament is scheduled to meet from December 21 to 30, but its 10-day Winter Session has seven sittings, with a three-day Christmas break. The short calendar matters because the government is expected to seek approval for extra 2026-27 spending, while opposition lawmakers have questioned how much room it leaves for scrutiny and debate.</p></div><a class="src" href="https://www.thehindu.com/news/national/parliament-winter-session-from-december-21-to-30-christmas-holiday-to-be-taken-care-of-rijiju/article71780084.ece" target="_blank" rel="noopener">thehindu.com + 2 more ↗</a></li>
+    <li><h3>AI models found old weaknesses in internet cryptography</h3><div class="body"><p>AI models tested by OpenAI and Anthropic helped uncover weaknesses in internet cryptography that had been there all along, in the underlying math. The companies say there is no immediate threat to the public, but they have moved their own switch to newer protections from several years away to the first half of 2027.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://www.thehindu.com/theme/images/og-image.png" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>Chhatra Dal leader conditions India friendship on Hasina&#x27;s return</h3><p class="dek">A Dhaka University rally tied a demand for Hasina&#x27;s return to a call for unity.</p>
+        <details><summary>Read</summary><div class="body"><p>Friendship with India came with a condition at a Dhaka University rally: return Sheikh Hasina, Chhatra Dal president Ganesh Chandra Roy Sahas said. He put the uprising&#x27;s death toll before August 5 at 1,400 people, and urged unity against attempts to destabilize Bangladesh. General Secretary Nasir Uddin Nasir accused India of sheltering Hasina and fugitives.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Chhatra Dal held a rally at Dhaka University.</li><li>Ganesh called on India to return Sheikh Hasina.</li><li>Ganesh said 1,400 people were shot dead before August 5.</li><li>Nasir accused India of sheltering Hasina and fugitives.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/politics/426720/chhatra-dal-leader-india-has-become-a-haven-for" target="_blank" rel="noopener">dhakatribune.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Bangladesh Bank forms council to manage banking crises</h3><p class="dek">Bad loans have reached nearly a third of outstanding lending.</p>
+        <details><summary>Read</summary><div class="body"><p>Nearly one in three taka of outstanding bank loans was in default at the end of September. Bangladesh Bank has formed a seven-member council, led by Governor Mostaqur Rahman, to coordinate government agencies and regulators during banking crises. That coordination matters because some banks have struggled to meet withdrawals, though the bank has not yet explained how the council will work.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Defaulted loans were nearly 34% of outstanding loans at the end of September.</li><li>The council has seven members and is headed by Governor Mostaqur Rahman.</li><li>Some banks have struggled to meet depositors&#x27; withdrawal demands.</li><li>Bangladesh Bank&#x27;s spokesperson could not provide operational details.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/economy/banking/bangladesh-bank-forms-7-member-council-tackle-banking-sector-crisis-1624126" target="_blank" rel="noopener">tbsnews.net + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Protesters demand MP Amir Hamza lose his seat</h3><p class="dek">A march over an alleged attempt to force a religious conversion.</p>
+        <details><summary>Read</summary><div class="body"><p>Can an allegation about one man&#x27;s religion cost a lawmaker his seat? Student and social groups marched from Shahbagh to the Central Shaheed Minar on Friday with three demands: cancel MP Amir Hamza&#x27;s parliamentary membership, arrest him and prosecute him. They accuse him of trying to force a Hindu man to convert to Islam. The report does not establish whether that happened.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Student and social groups marched from Shahbagh to the Central Shaheed Minar.</li><li>Protesters demanded the cancellation of Amir Hamza&#x27;s parliamentary membership, his arrest and prosecution.</li><li>Protesters accused Hamza of attempting to force a Hindu man to convert to Islam.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/government-affairs/426741/students-demand-removal-arrest-of-mp-amir-hamza" target="_blank" rel="noopener">dhakatribune.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>China and Japan skip talks but leave room to talk</h3><p class="dek">A cold reception did not close the diplomatic door.</p>
+        <details><summary>Read</summary><div class="body"><p>China considered not inviting Japan&#x27;s prime minister to the Shenzhen APEC summit, according to a former Japanese ambassador to China. Takaichi Sanae went, but the leaders held no formal meeting; afterward, she reaffirmed Japan&#x27;s position on Taiwan under a diplomatic framework dating to 1972, more than half a century ago. That leaves a narrow opening: after the missed meeting, Japan still pointed to the old rules for managing the relationship.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>A former Japanese ambassador said China had considered not inviting Takaichi.</li><li>The Chinese and Japanese leaders held no formal meeting at the summit.</li><li>Takaichi said Japan&#x27;s position on Taiwan remained unchanged.</li></ul></aside></details>
+        <a class="src" href="https://thediplomat.com/2026/12/can-china-and-japan-reset-relations-after-the-shenzhen-apec-summit/" target="_blank" rel="noopener">thediplomat.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Hasina plans December return as UN restricts visits</h3><p class="dek">She says she could not get a December 16 flight and now plans to return by December 31.</p>
+        <details><summary>Read</summary><div class="body"><p>Hasina says she could not get a December 16 flight and plans to return to Bangladesh by December 31. The Times of India reports that the UN has restricted visits as she plans her return; the available headlines do not say which visits were restricted or why.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Hasina said she could not get a December 16 flight.</li><li>She plans to return by December 31.</li><li>The Times of India reports that the UN has restricted visits.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGdLRUtLM2RGVV9xZW8yWWpyMUJVZk14WkdiLVdzWVZHd1U5ajJYZkhkT3l4WGF5Sk5jRkttQnE4ajNBMWZlQ09kUFJNamhweVBIWWF6eHJXT3JJeTdpUDZOcWpZcmR1Nnl2SVpjczBScS1MbzNQSEUtekxoUzRlS2Jfcm1BX0JiWnl3X0xIQ1VyT3ZVWlB3UkdiNUt3TGFSdjkzd1RxYnRIOF9vTTBXemtIZGw5VXRxa0RDQTU4Z0s5YUVlRTlQYzZMYndJVEFzb2pkdUlHQdIB3AFBVV95cUxNYU53MGFLWndqVUlfVThFVlNjaEFhdVdKZzQ5S1BvT1lTR0RIdGJtb052MnRLZWlaeGliSm1rSTZsOEtnVW10bzN0YlpabHJDREx6ZEZtdVpMNEpHbnprd25mT0wzejFzaFlJREVjMEJheFV0dzJzTU5oYV9IdGZNOHBpVldsTmVob2d4Zk43SHE0eGVZM2NhVDdfNUZxbDkydDRJbUtUQlJPN1RUd01yMmxhVi1mZWhlSUZtVlFfQndra2NuRlpEWGN4OTMwMUV5UTdwZVNMcnEtZngt?oc=5" target="_blank" rel="noopener">The Times of India + 3 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>EAGLE Force uncovers Goa-Bengaluru-Hyderabad drug network, six held</h2>
+    <p class="dek accent"></p>
+    <div class="body drop"></div><a class="src" href="https://www.thehindu.com/news/national/telangana/eagle-force-uncovers-goa-bengaluru-hyderabad-drug-network-six-held/article71781370.ece" target="_blank" rel="noopener">thehindu.com + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo"><img src="https://i.dawn.com/large/2026/12/05083647240a3e0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>Faulty latch lets tiger escape near Chennai</h3><p class="dek">Villages were alerted as teams searched for the injured animal.</p>
+        <details><summary>Read</summary><div class="body"><p>A minor latch defect let a 12-year-old tiger out of its enclosure near Chennai, and police mobilised 250 personnel to help find one animal. A forest official said the tiger&#x27;s injured leg made it unlikely to go far. Still, nearby villagers were told to stay indoors and secure their animals: one faulty latch had put the surrounding area on alert.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The tiger escaped from a rescue centre near Vandalur Zoo.</li><li>A forest official blamed a minor defect in the enclosure latch.</li><li>Police mobilised 250 personnel.</li><li>Nearby villagers were advised to stay indoors.</li></ul></aside></details>
+        <a class="src" href="https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Anbumani objects to &#x27;traitors&#x27; label for MPs</h3><p class="dek">A dispute over delimitation-linked Bills turns on representation.</p>
+        <details><summary>Read</summary><div class="body"><p>MPs from Tamil Nadu who backed delimitation-linked Bills were called &quot;traitors&quot; by Congress, drawing an objection from PMK president Anbumani Ramadoss. The Bills recently passed both Houses of Parliament, and Anbumani says a proposed expansion to 351 Assembly seats would benefit the state. Delimitation redraws electoral boundaries, so the dispute also concerns how voters will be grouped into constituencies.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Anbumani Ramadoss is president of the PMK.</li><li>He objected to Congress calling the MPs &quot;traitors&quot;.</li><li>He supports a proposed expansion of Tamil Nadu&#x27;s Assembly to 351 seats.</li></ul></aside></details>
+        <a class="src" href="https://www.thehindu.com/news/national/tamil-nadu/anbumani-objects-to-congress-remarks-against-mps-who-backed-delimitation-bills/article71781670.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Naqvi, Saudi envoy discuss bilateral ties, regional situation</h2>
+    <p class="dek accent">ISLAMABAD: Federal Interior Minister Mohsin Na­­q­­vi on Friday met Saudi Ambassador to Pakistan Dr Rajeh bin Thami Al-Baqami at the Ministry of Interior, where both sides discussed regional developme</p>
+    <div class="body drop"><p>ISLAMABAD: Federal Interior Minister Mohsin Na­­q­­vi on Friday met Saudi Ambassador to Pakistan Dr Rajeh bin Thami Al-Baqami at the Ministry of Interior, where both sides discussed regional developme</p></div><a class="src" href="https://www.dawn.com/news/2049139/naqvi-saudi-envoy-discuss-bilateral-ties-regional-situation" target="_blank" rel="noopener">dawn.com + 3 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://s.france24.com/media/display/d3e75e78-f0b6-11f1-849a-6f4f4903fd92/w:1024/p:16x9/2026-12-04T091654Z-283335432-RC2L2OACC2L6-RTRMADP-3-UKRAINE-CRISIS-KYIV-KLITSCHKO.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>Germany urges Pakistan and China to help end Ukraine war</h3><p class="dek">Wadephul takes the appeal to Asia.</p>
+        <details><summary>Read</summary><div class="body"><p>Pakistan and China have been asked to help end Russia&#x27;s war in Ukraine. Germany&#x27;s foreign minister, Johann Wadephul, urged the two governments to help ahead of an Asia trip; his Sunday talks in Pakistan also focus on the global impact of that war and the US-Israeli war in Iran. The question now is what help either country can offer.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Wadephul urged Pakistan and China to help end Russia&#x27;s war in Ukraine.</li><li>He made the appeal ahead of an Asia trip.</li><li>His Sunday talks in Pakistan focus on the global impact of the wars in Ukraine and Iran.</li></ul></aside></details>
+        <a class="src" href="https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">rss.dw.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Former ambassadors differ on Trump’s diplomacy</h3><p class="dek">Gordon Sondland and Julianne Smith discussed Trump’s foreign policy on Bloomberg This Weekend.</p>
+        <details><summary>Read</summary><div class="body"><p>Two former US ambassadors offered differing views of President Donald Trump’s diplomatic approach. Gordon Sondland, a former ambassador to the European Union, and Julianne Smith, a former ambassador to NATO, discussed negotiations over Ukraine, tensions with Russia and uncertainty around the conflict with Iran with host David Gura.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Sondland is a former US ambassador to the European Union.</li><li>Smith is a former US ambassador to NATO.</li><li>The discussion covered Ukraine, Russia and Iran.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Iran reports tanker fires, but the count conflicts</h3><p class="dek">The live report says six tankers; its feed headline says five.</p>
+        <details><summary>Read</summary><div class="body"><p>The tanker count does not match across this live update. Iran says six oil tankers exploded and caught fire while trying to cross the Strait of Hormuz, a half-dozen ships in one passage, while the feed headline says five. That gap leaves a basic question open: how many tankers are involved? For now, the fires and both counts remain claims in a developing report.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Iran says six oil tankers exploded and caught fire in the Strait of Hormuz.</li><li>The feed headline says five tankers.</li><li>The report describes the tankers as trying to cross the strait.</li></ul></aside></details>
+        <a class="src" href="https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>At least 82 US aircraft lost or damaged in Iran war</h3><p class="dek">A downed F-16 adds to a tally led by drones.</p>
+        <details><summary>Read</summary><div class="body"><p>An F-16 went down near the Strait of Hormuz, but most US aircraft lost or damaged in the Iran war have no pilot aboard. Its pilot was rescued, and the crash brings the count to at least 82 since February 28; 49 are drones, more than half. The cause is still under investigation, and the tally includes damaged aircraft that may have returned to service.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>An F-16 crashed near the Strait of Hormuz on Friday; its pilot was rescued.</li><li>At least 82 US aircraft have been lost or damaged since February 28.</li><li>The tally includes 49 uncrewed aircraft.</li><li>Some damaged aircraft may have returned to service.</li></ul></aside></details>
+        <a class="src" href="https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Democrats see Iran war leverage in shutdown threat</h3><p class="dek">A possible government shutdown could give Democrats an opening to seek restrictions on Trump&#x27;s war in Iran.</p>
+        <details><summary>Read</summary><div class="body"><p>A possible government shutdown is looming, and Democrats see new leverage to restrict Trump&#x27;s war in Iran. The available summary does not say what restrictions they want or whether they can secure them.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Democrats see new leverage.</li><li>They want to restrict Trump&#x27;s war in Iran.</li><li>A government shutdown is possible.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEw3bjZSdjRjdmlXT2lTSzlWNm1Vd0hqT2tGWllEcW1hWFphRXhjSWxvcHEyT2VIWlVicEZXTHZrUVpHNG9SV0RKVTNxWWNlN051Tm1GZ3lzOHQ0aWpxd3FCNHpHNmtWMDhQTExua1VPYzlnei00eldBemRmWmxacWJJNWhPXzRFeU5ycVByai1BNU45NnBmbmdrYXo0SEZPdXZwaUhqNkdhdUxRSlFBVw?oc=5" target="_blank" rel="noopener">AP News ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Europe pushes for Ukraine peace talks as Russia fuels new controversy</h2>
+    <p class="dek accent">Europe is once again urging Russia to the negotiation table to end the war in Ukraine. This comes after a transcript in Japanese surfaced this week of an ​alleged conversation between the leaders of B</p>
+    <div class="body drop"><p>Europe is once again urging Russia to the negotiation table to end the war in Ukraine. This comes after a transcript in Japanese surfaced this week of an ​alleged conversation between the leaders of B</p></div><a class="src" href="https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy" target="_blank" rel="noopener">france24.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>Anthropic and OpenAI speed up AI safeguards after cryptography tests</h3><p class="dek">A planned switch to new standards is moving years ahead.</p>
+        <details><summary>Read</summary><div class="body"><p>Anthropic and OpenAI found weaknesses in the cryptography protecting the internet, yet say those weaknesses pose no immediate threat to the public. They are bringing their own switch to new cryptography standards forward from several years away to the first half of 2027, with critical systems moving earlier. They are also speeding up safeguards to keep their AI models from being used to attack that protection.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Company tests found weaknesses in cryptography.</li><li>The companies say there is no immediate threat to the public.</li><li>Their systems are due to move to new standards by the first half of 2027, with critical systems earlier.</li></ul></aside></details>
+        <a class="src" href="https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards" target="_blank" rel="noopener">theguardian.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Former IBM CEO tells Nvidia to take its lumps</h3><p class="dek">Sam Palmisano and Lise Buyer discuss Nvidia&#x27;s governance and its board&#x27;s succession planning.</p>
+        <details><summary>Read</summary><div class="body"><p>Former IBM CEO Sam Palmisano has blunt advice for Nvidia: &quot;Take lumps and get on with it.&quot; He and Lise Buyer of Class V Group discuss what went wrong with Nvidia&#x27;s corporate governance, why its board should have had a succession plan, and what the fallout means for AI companies including Anthropic and OpenAI.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Sam Palmisano is a former IBM CEO.</li><li>Lise Buyer is with Class V Group.</li><li>Their discussion covers Nvidia&#x27;s governance and board succession planning.</li><li>The summary names Anthropic and OpenAI as companies that could face fallout.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>AI tests found weaknesses in internet cryptography</h3><p class="dek">Two AI labs are moving faster to protect their own systems.</p>
+        <details><summary>Read</summary><div class="body"><p>The weak spots were already in the math protecting the internet. OpenAI and Anthropic say tests of unreleased AI models found them, and both are moving their own systems to newer cryptography by the first half of 2027, a change from plans that were several years away. They say there is no immediate public threat; the newer standards use different math that does not share these weaknesses.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Researchers at both companies found weaknesses while testing unreleased models.</li><li>The weaknesses do not affect NIST&#x27;s post-quantum standards.</li><li>Both companies moved up their own migration plans to the first half of 2027.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Protesters carry ‘coffins’ in march against UK immigration reforms</h3><p class="dek">Protesters marched in London against UK immigration reforms due to take effect in January.</p>
+        <details><summary>Read</summary><div class="body"><p>Protesters marched in London against UK immigration reforms due to take effect in January.</p></div></details>
+        <a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Bitcoin&#x27;s security scare meets a slow upgrade process</h3><p class="dek">A sharp price fall has put its decentralized design under scrutiny.</p>
+        <details><summary>Read</summary><div class="body"><p>Bitcoin has a security problem that may be hard to fix quickly. Its price fell to $40,906.74 early Saturday, about half its value a month earlier, after a US warning that advances in AI could affect encryption. No single person or group can order a Bitcoin upgrade, and its last one took three years. The warning did not say Bitcoin&#x27;s encryption had been cracked.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Bitcoin fell as low as $40,906.74 early Saturday.</li><li>That low was about 50% below its value a month earlier.</li><li>Bitcoin&#x27;s last upgrade took three years.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI</h2>
+    <p class="dek accent">Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are v</p>
+    <div class="body drop"><p>Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are v</p></div><a class="src" href="https://www.nature.com/articles/d41586-026-03994-0" target="_blank" rel="noopener">nature.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo nophoto"><span>Wall St Week Ahead: Fed interest rate outlook set to test US</span></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>SEC charges Kazakh billionaire with $4bn fraud</h3><p class="dek">Regulators allege Timur Turlov&#x27;s Freedom Holding failed to execute trades for millions of shares of US IPO securities.</p>
+        <details><summary>Read</summary><div class="body"><p>Kazakh billionaire Timur Turlov faces a $4bn fraud charge from the SEC, the US stock market regulator. Its allegation concerns his Freedom Holding: regulators say it failed to execute trades for millions of shares of US IPO securities.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The SEC charged Timur Turlov with $4bn fraud.</li><li>Turlov is a Kazakh billionaire.</li><li>Regulators allege Freedom Holding failed to execute trades for millions of shares of US IPO securities.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Miami finance growth fills new towers</h3><p class="dek">A Bank of America executive expects South Florida&#x27;s growth to continue.</p>
+        <details><summary>Read</summary><div class="body"><p>Miami&#x27;s new towers are filling as finance grows there. Will that growth last? Bank of America&#x27;s Seta Kiremidjian told Bloomberg&#x27;s Lisa Abramowicz that wealth is moving into South Florida and that she expects the growth to continue in coming years as the region becomes a financial hub.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The feed headline says finance growth is filling new towers in Miami.</li><li>Seta Kiremidjian is Bank of America&#x27;s head of global markets for the Southern US.</li><li>She discussed wealth migration into South Florida with Bloomberg&#x27;s Lisa Abramowicz.</li><li>She said the growth is likely to continue in coming years.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Government advice points to a second bank account</h3><p class="dek">A question about cash under the mattress leads to advice about a second account.</p>
+        <details><summary>Read</summary><div class="body"><p>Cash under the mattress? The headline asks whether AI panic makes that tempting, but the government advice in the summary is to open a second bank account. The summary calls this a prepper mentality moving into personal finances; it gives no answer to the mattress question.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The headline asks about AI panic and cash under the mattress.</li><li>The summary mentions government advice to open a second bank account.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/73a59c73-89c8-4898-a19b-6e7fa5f64344?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Wall St Week Ahead: Fed interest rate outlook set to test US stocks&#x27; fragile rebound</h2>
+    <p class="dek accent">Wall St Week Ahead: Fed interest rate outlook set to test US stocks&#x27; fragile rebound Reuters</p>
+    <div class="body drop"><p>Wall St Week Ahead: Fed interest rate outlook set to test US stocks&#x27; fragile rebound Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://www.sciencedaily.com/images/1920/homo-erectus-in-tropical-forest.webp" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>Changing light may reveal flaws in thin semiconductors</h3><p class="dek">A theoretical method finds clues in a tangled glow.</p>
+        <details><summary>Read</summary><div class="body"><p>A semiconductor&#x27;s light can be so tangled that its individual signals are hard to separate. By tracking how that light changes across two stacked layers, a new theoretical method found signs of flaws on two scales: gradual changes over several micrometers and much finer defects. The idea could help researchers judge materials for optical and quantum devices without identifying every signal.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The method analyzes patterns in emitted light.</li><li>The analysis used previously reported relationships in a two-layer semiconductor.</li><li>It identified signs of disorder at two spatial scales.</li></ul></aside></details>
+        <a class="src" href="https://www.sciencedaily.com/releases/2026/12/261201010141.htm" target="_blank" rel="noopener">sciencedaily.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>A leaky dam helps Richmond Park hold water</h3><p class="dek">A small intervention shows how nature recovery works on the ground.</p>
+        <details><summary>Read</summary><div class="body"><p>A dam that leaks can help a park face both floods and drought. In Richmond Park, volunteers built one from branches, earth and twigs, as part of a project that slows water from its rivers down to its soil. Holding water longer can reduce local flooding after heavy rain and help habitats stay healthier through heatwaves. That is what a global nature goal looks like on the ground.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>A volunteer described building a porous dam from branches, earth and twigs.</li><li>Richmond Park&#x27;s Slow the Flow project retains water for longer.</li><li>The project aims to reduce local flooding and help habitats during heatwaves.</li></ul></aside></details>
+        <a class="src" href="https://www.newscientist.com/article/2602733-nature-recovery-needs-urban-biodiversity-management/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener">newscientist.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>An extinct human species survived where scientists thought it couldn’t</h2>
+    <p class="dek accent">Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The disco</p>
+    <div class="body drop"><p>Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The disco</p></div><a class="src" href="https://www.sciencedaily.com/releases/2026/12/261201200721.htm" target="_blank" rel="noopener">sciencedaily.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo"><img src="https://singularityhub.com/uploads/2026/12/nasa-international-space-station-earth.jpeg?auto=webp" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>AI-assisted writing can hide a debt of understanding</h3><p class="dek">A polished essay may tell you less about what its writer learned.</p>
+        <details><summary>Read</summary><div class="body"><p>An essay can look like proof that someone understands a subject, even when AI helped do the writing. In a June 2025 preprint, researchers recorded brain activity as 54 people, roughly two classrooms&#x27; worth, wrote essays; ChatGPT users showed weaker recall and lower brain connectivity. James O&#x27;Sullivan calls the larger problem intellectual debt: if writing helps you discover what you know, what happens when you skip that work?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The June 2025 study was a preprint.</li><li>Researchers recorded brain activity from 54 essay writers, mostly students.</li><li>Participants using ChatGPT showed weaker recall and lower EEG connectivity.</li><li>O&#x27;Sullivan argues that composing helps people test their understanding.</li></ul></aside></details>
+        <a class="src" href="https://www.noemamag.com/intellectual-debt-after-generative-ai" target="_blank" rel="noopener">noemamag.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>China&#x27;s technology heads west through Kazakhstan</h3><p class="dek">A route to Europe carries a bigger idea.</p>
+        <details><summary>Read</summary><div class="body"><p>China&#x27;s road to Europe runs through Kazakhstan, and the cargo is more than goods. The Middle Corridor stretches from China&#x27;s industrial cities across the Caspian Sea to Azerbaijan and Turkey, carrying technology west. The Noema essay argues that China is also offering a model of economic change without political change. What happens when a country takes the tools but leaves the politics behind?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The Middle Corridor connects China to Europe.</li><li>The route crosses the Caspian Sea to Azerbaijan and Turkey.</li><li>The essay describes Chinese technology flowing outward.</li></ul></aside></details>
+        <a class="src" href="https://www.noemamag.com/the-road-to-modernity-leads-west-from-china" target="_blank" rel="noopener">noemamag.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>AI&#x27;s data center boom faces a revenue test</h3><p class="dek">History looks grim, but today&#x27;s bills are covered.</p>
+        <details><summary>Read</summary><div class="body"><p>Three out of four technology booms that required a physical buildout ended in a bust. So why might AI escape that pattern? Exponential View estimates that AI infrastructure revenue now covers 143% of the yearly cost of data centers already running. Past busts built ahead of paying customers, but covering the data centers committed for the next two years would require 64% growth each year.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Three in four physical buildout booms ended in a bust.</li><li>Estimated AI infrastructure revenue covers 143% of the yearly cost of data centers in service.</li><li>Covering committed data centers for the next two years needs 64% annual growth.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/monday-data-300-years-tech-booms" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Mini Brains Took a Trip to Space. They Came Back Carrying Clues About Alzheimer’s.</h2>
+    <p class="dek accent">Forty days in space changed toxic protein buildup and cell metabolism. The effects varied wildly with each organoid&#x27;s genetics. The post Mini Brains Took a Trip to Space. They Came Back Carrying Clues</p>
+    <div class="body drop"><p>Forty days in space changed toxic protein buildup and cell metabolism. The effects varied wildly with each organoid&#x27;s genetics. The post Mini Brains Took a Trip to Space. They Came Back Carrying Clues</p></div><a class="src" href="https://singularityhub.com/2026/12/01/mini-brains-took-a-trip-to-space-they-came-back-carrying-clues-about-alzheimers/" target="_blank" rel="noopener">singularityhub.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://i.guim.co.uk/img/media/d93892b250d6bad60c0e66caf226d3307c95018a/495_1880_2210_1768/master/2210.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a49a1ed77125f5def47a8d1429864766" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>The U.S. recognized Jerusalem as Israel&#x27;s capital in 2017</h3><p class="dek">An official declaration changed the U.S. position on the city.</p>
+        <details><summary>Read</summary><div class="body"><p>Jerusalem stayed where it was. In 2017, under President Donald Trump, the United States officially recognized it as Israel&#x27;s capital, changing the U.S. government&#x27;s stated position on the city. Recognition matters because it tells other governments which city the United States treats as a country&#x27;s capital.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The United States officially recognized Jerusalem as Israel&#x27;s capital in 2017.</li><li>Donald Trump was president at the time.</li><li>Trump&#x27;s first presidency ran from 2017 to 2021.</li></ul></aside></details>
+        <a class="src" href="https://en.wikipedia.org/wiki/Donald_Trump" target="_blank" rel="noopener">Wikipedia ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>At least two Australians among miners taken hostage in Pakistan</h2>
+    <p class="dek accent">Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email , free app or daily news podcast At</p>
+    <div class="body drop"><p>Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email , free app or daily news podcast At</p></div><a class="src" href="https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb" target="_blank" rel="noopener">theguardian.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&amp;quality=75&amp;format=auto" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>The peace system many people do not understand</h3><p class="dek">An Atlantic essay connects the Ukraine war to a network of diplomacy and treaties.</p>
+        <details><summary>Read</summary><div class="body"><p>A system that helps keep peace can be hardest to notice when it works. The Atlantic argues that Kushner and Witkoff do not understand the Ukraine war, while Putin does. Its larger point is that diplomacy and treaties have helped stave off a third world war and sustain a high standard of living for the United States and its friends for almost a century.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The Atlantic headline makes a claim about Kushner, Witkoff and Putin.</li><li>The summary describes a network of diplomacy and treaties.</li><li>The summary credits that network with helping stave off a third world war.</li></ul></aside></details>
+        <a class="src" href="https://www.theatlantic.com/ideas/2026/12/kushner-witkoff-ukraine-negotiations/689662/?utm_source=feed" target="_blank" rel="noopener">theatlantic.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>What was coding?</h2>
+    <p class="dek accent">AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming - by Samuel Arbesman Read on Aeon</p>
+    <div class="body drop"><p>AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming - by Samuel Arbesman Read on Aeon</p></div><a class="src" href="https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too" target="_blank" rel="noopener">aeon.co ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">Physics from first principles, lesson 15: open problems</h2><p class="dek accent">Go deeper: Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium</p>
+  <div class="body drop"><p>Go deeper: Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium</p></div><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/shorts/L-vMIFI-GyI" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/L-vMIFI-GyI?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Startup idea: A repair agent that can see</h3><p>A short video note based on the feed title alone.</p><span>Greg Isenberg ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/cwUZ5OxP_lY" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/cwUZ5OxP_lY?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>How to use Claude AI in eight hours</h3><p>A video billed as a one-project guide.</p><span>Jack Roberts ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=tAWj5Mk0uKc" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/tAWj5Mk0uKc?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>An 11-minute guide to Claude models</h3><p>Explainer Chris presents a short video about Claude models.</p><span>Explainer Chris ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=nWHyXioJVzQ" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/nWHyXioJVzQ?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>A video about a busy week in AI news</h3><p>The title promises an AI news roundup, but no description is available.</p><span>Matthew Berman ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://www.espn.com/football/story/_/id/49637958/arteta-alonso-iraola-tiny-basque-club-shaped-premier-league-top-bosses" target="_blank" rel="noopener">Arteta, Alonso and Iraola: How one tiny club shaped Premier League&#x27;s top bosses</a><span>espn.com</span></li><li><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5" target="_blank" rel="noopener">Incumbent Barrow seeks third term as Gambia votes for president</a><span>Reuters</span></li><li><a href="https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss" target="_blank" rel="noopener">Man United fans block team bus, delaying Coventry match</a><span>aljazeera.com</span></li><li><a href="https://www.bbc.co.uk/sport/football/videos/cm742wp33013o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Grimsby score stoppage-time winner to beat Oldham</a><span>feeds.bbci.co.uk</span></li><li><a href="https://www.france24.com/en/tv-shows/sports/20261205-ligue-1-paris-saint-germain-make-it-10-wins-in-a-row-with-victory-at-toulouse" target="_blank" rel="noopener">Ligue 1: Paris Saint-Germain make it 10 wins in a row with victory at Toulouse</a><span>france24.com</span></li></ul></div>
+</section>
+<section class="page plain" id="p15" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">The slow decisions beneath the headlines</h2><p class="dek accent">A sudden event gets the headline. The conditions that made it possible often take years to form.</p>
+  <div class="body drop"><p>A tanker was struck off Fujairah. Traffic through the Strait of Hormuz remains sharply reduced. You can see the strike in a headline. The harder thing to see is what happens to trust in a route that people depend on. A single event has a date; confidence has to be rebuilt through many ordinary journeys.</p><p>The same question reaches into a bank. Bad loans have grown to nearly a third of outstanding lending in Bangladesh. That number did not arrive in one dramatic moment. It grew loan by loan, through decisions about who could borrow and whether the money would come back. By the time a problem is big enough to lead the news, much of its story has already happened.</p><p>Technology has its own version of this delay. AI tests found old weaknesses in internet cryptography. The surprising part is the word &quot;old&quot;: a system can keep working while a weakness sits underneath it. Then a test changes the pace of repair. Who decides what is safe enough while that work is under way? The MI6 chief&#x27;s call for AI checks before release puts that question in human hands.</p><p>So much news is a record of moments: a strike, a number, a discovery, a warning. Under those moments are slower choices about upkeep, responsibility and whose assurances we accept. The event tells you where to look. When you read a headline tomorrow, what slow process brought the world to that moment, and who is responsible for what happens next?</p></div></article>
+</section></main>
+<nav class="archive"><a href="../2026-12-05/index.html">← Yesterday</a><span>2026-12-06</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
