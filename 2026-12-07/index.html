@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-12-07</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Monday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>Hamas military chief killed in overnight Gaza strike</h2>
+      <p class="dek">The IDF says Nafez Sabih, the head of Hamas&#x27;s military wing, was killed &quot;to remove the threat he posed&quot;.</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>7 December 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li><li><a href="#p15">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>Hamas military chief killed in overnight Gaza strike</h2>
+    <p class="dek accent">The IDF says Nafez Sabih, the head of Hamas&#x27;s military wing, was killed &quot;to remove the threat he posed&quot;.</p>
+    <div class="body drop"><p>The IDF says Nafez Sabih, the head of Hamas&#x27;s military wing, was killed &quot;to remove the threat he posed&quot;.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 4 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>Schumer will not seek re-election in 2028</h3><div class="body"><p>Chuck Schumer won the Senate Democrats&#x27; leadership vote 38 to 12 last week, then said he will not seek re-election in 2028. He will lead their new Senate majority for his final two years, leaving contests for both his New York seat and his party&#x27;s top Senate job.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 8 more ↗</a></li>
+    <li><h3>Eisenkot says he has formed an emergency government</h3><div class="body"><p>A new government has been announced in Israel, but Benjamin Netanyahu is still prime minister. Opposition leader and Yashar party chief Gadi Eisenkot says he has formed an emergency government that could replace Netanyahu&#x27;s, making parliament&#x27;s approval the step that matters now.</p></div><a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 7 more ↗</a></li>
+    <li><h3>Barrow wins third term after term-limit pledge</h3><div class="body"><p>Adama Barrow won a third term as The Gambia&#x27;s president despite pledging to introduce a two-term limit, taking about 39 percent of the vote to Ousainou Darboe&#x27;s 34 percent. Attempts to add the limit to the constitution failed in parliament twice, leaving the pledge unenforced.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 5 more ↗</a></li>
+    <li><h3>Drone boat rescues pilot after US fighter jet goes down</h3><div class="body"><p>A drone boat rescued a US F-16 pilot after the jet went down near Oman, one of only a few fighter jets among more than 80 US aircraft lost or damaged over nine months of conflict. Officials are investigating whether friendly fire brought it down, leaving the cause unsettled even after the pilot&#x27;s rescue.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a></li>
+    <li><h3>Houthis claim strike on Riyadh skyscraper</h3><div class="body"><p>Five attacks have damaged Riyadh office towers in the past month, yet authorities reported no injuries in Sunday&#x27;s strike on Faisaliah Tower. The Yemen-based Houthis claimed they hit the skyscraper in retaliation for a Saudi attack on Sanaa, bringing their fight with a Saudi-backed coalition to another office building in the capital.</p></div><a class="src" href="https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html" target="_blank" rel="noopener">rss.nytimes.com + 3 more ↗</a></li>
+    <li><h3>Giants receiver Malik Nabers active against 49ers</h3><div class="body"><p>Malik Nabers was active for the Giants against the 49ers, a single receiver&#x27;s status settled for a game between two teams. That gave the Giants the option to use him in their passing game, though the report does not say whether he took the field.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxOMEcyM0VZTlJFMTBSd3A4WDNwSG01b3J2dlZ3MVJ1N0QxN1M2aVBuTDRGQVJycXFhQWdIa3c1Z05zYWRsQnJCNEFDSFdvQTVrOU9KR1loN0NJOXhqUlJWZFdQNFE0eFFDMC14NmVjY2pQTHF5dWxralVobzJDbGc1dmtHMEJ4VUlnWDV4M1pTSQ?oc=5" target="_blank" rel="noopener">Reuters + 5 more ↗</a></li>
+    <li><h3>Standard Chartered restores digital banking in some countries</h3><div class="body"><p>Standard Chartered has restored digital banking services in some countries after an outage, Reuters reports. The word &quot;some&quot; matters: services are back in part of the bank&#x27;s network, but the available report does not say which countries are covered or whether customers elsewhere can bank online.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Bangladesh and India in standoff over Hasina&#x27;s possible return</h3><div class="body"><p>Sheikh Hasina says she plans to return to Bangladesh by the end of December. Yet Bangladesh and India are locked in a diplomatic standoff over her possible return. Asia Times argues India has nothing to gain from it.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGZyUXNidV84NUJJRnhGN2k5UkxscGFDR3luejdud1owZnVyNFVldGNRcktxLWFDOGJnYVZVNEx0MGdVRFMwUW1BQllzeVhxMWZpb3dUUVFmQm5waGhWc2xkR3FMbl83NDByamdLb1NfMGtCWWF3R0cyU3hfclZGbWtPMnlFU0JUblZUVl9EeTJLTDlV?oc=5" target="_blank" rel="noopener">Asia Times + 9 more ↗</a></li>
+    <li><h3>BJP chief turns Ambedkar tribute into election pitch</h3><div class="body"><p>A tribute to Ambedkar became an election pitch in Uttar Pradesh: BJP president Nitin Nabin accused the Samajwadi Party of neglecting Scheduled Caste people and cited 33% reservation for women, roughly one in three places, as BJP work. He sought support for a third straight NDA government next year.</p></div><a class="src" href="https://www.thehindu.com/news/national/pms-vision-rooted-in-ambedkars-ideas-nitin-nabin/article71783186.ece" target="_blank" rel="noopener">thehindu.com + 3 more ↗</a></li>
+    <li><h3>CIA chief says Putin may wait until spring to consider peace</h3><div class="body"><p>Putin was getting rosier reports about the war than US intelligence had, CIA director John Ratcliffe said, while Russia prepared to fight through the coming months of winter. If Ukraine holds its ground, Ratcliffe thinks Putin may consider peace talks next spring, leaving both sides facing months more fighting.</p></div><a class="src" href="https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief" target="_blank" rel="noopener">theguardian.com + 2 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/06/hsbc_bangladesh.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>Minister calls for broader exports and steadier labour relations</h3><p class="dek">Garments bring in nearly 85% of Bangladesh&#x27;s export earnings.</p>
+        <details><summary>Read</summary><div class="body"><p>Nearly 85 cents of every export dollar Bangladesh earns comes from garments. Commerce Minister Khandakar Abdul Muktadir told an HSBC awards event in Dhaka that future growth depends on selling more kinds of goods abroad and keeping relations between factory owners and workers steady. When one industry brings in so much, unrest there can put a large share of export earnings at risk.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Garments account for nearly 85% of Bangladesh&#x27;s exports.</li><li>Total exports have reached nearly $48 billion, the minister said.</li><li>HSBC honoured four local companies at its export awards.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/economy/export-diversification-better-worker-owner-relations-key-future-growth-muktadir-1625401" target="_blank" rel="noopener">tbsnews.net + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Hasina&#x27;s return plan adds to tension with India</h3><p class="dek">Her announced date has sharpened a political dispute.</p>
+        <details><summary>Read</summary><div class="body"><p>Sheikh Hasina&#x27;s proposed return is stirring a dispute before she has come back. She named December 16, though the date may change, and Prime Minister Tarique Rahman grouped India with Hasina and the Awami League in a speech about recent unrest. Hasina is among hundreds of party figures who took shelter in India after 2024, making her return a test of ties between the two countries.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Hasina announced December 16 as her return date, though the schedule may change.</li><li>Rahman grouped India, Hasina and the Awami League in a speech about unrest.</li><li>Hundreds of Awami League figures, including Hasina, took shelter in India after 2024.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/opinion/op-ed/426819/tarique-rahman-s-challenge-to-india-over-sheikh" target="_blank" rel="noopener">dhakatribune.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Hormuz shipping disruption delays Qatar&#x27;s gas expansion</h3><p class="dek">Equipment delays add to the cost of damaged gas facilities.</p>
+        <details><summary>Read</summary><div class="body"><p>Qatar can still move some gas through the Strait of Hormuz, yet equipment for expanding production cannot get through. Energy Minister Saad Sherida Al Kaabi says the shipping disruption has cost &quot;billions and billions&quot; of dollars. A missile strike also knocked out two of Qatar&#x27;s 14 LNG processing units, cutting export capacity by 17%. The trouble reaches both gas sales today and plans for more production.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Qatar is moving gas through the strait sparingly.</li><li>Equipment delays are holding up parts of two gas expansions.</li><li>Two of Qatar&#x27;s 14 LNG processing units were knocked out.</li></ul></aside></details>
+        <a class="src" href="https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html" target="_blank" rel="noopener">cnbc.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Potato growers receive most of NRB Bank&#x27;s farm loan cheques</h3><p class="dek">The loans carry 7% interest under a Bangladesh Bank refinancing scheme.</p>
+        <details><summary>Read</summary><div class="body"><p>Potato growers received most of the loan cheques NRB Bank handed out in Rajshahi. On December 2, the bank gave cheques to 35 farmers in Jaynagar Union, including 22 potato growers, with loans carrying 7% interest under a Bangladesh Bank refinancing scheme. The bank&#x27;s stated aim is to raise farm production and create rural jobs.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>NRB Bank distributed loan cheques to 35 farmers on December 2.</li><li>Twenty-two recipients were potato growers.</li><li>The loans carry 7% interest under a Bangladesh Bank refinancing scheme.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/business/banks/426792/nrb-bank-arranges-open-agri-loan-disbursement" target="_blank" rel="noopener">dhakatribune.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Ganga water treaty may lapse over India-Bangladesh standoff</h3><p class="dek">An analysis headline links the treaty&#x27;s future to a standoff over Hasina.</p>
+        <details><summary>Read</summary><div class="body"><p>A standoff over Hasina could affect a treaty about Ganga water. An analysis headline says the India-Bangladesh dispute might cause the treaty to lapse, but the available headlines do not say that it has lapsed.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The Hindu&#x27;s headline concerns India, Bangladesh and the Ganga Water Treaty.</li><li>A Eurasia Review analysis headline links a possible lapse to a standoff over Hasina.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMixgFBVV95cUxOcXhRUGlaUzVLY29OcndzdjlTNVF0Wi00bHljeS1JOFEyaDRTaEtDcVdvQi1yelNWLVJpRnJlSU9nMi1tVGhvOUZySWVOWF9taXJ0ZHpsaVRMQk13UjdIUmNtd2xCeEhkVUczcGtTNGhUcVpBS2kzMVFWc0RTYXd5V1IwNVdHQmdNVjFQTHpXc2lXcU9nZThaRm5NaFkyMVh2bmhQeVlRWHk2YnI4Z0NVZGVpMUM1cUt1TmliU2YteVVqRWpVVkHSAcwBQVVfeXFMUExRMXZ3ZGs5VGU3c2RYUnRGWERzeEVGM1pabm1YT0JOLUdHdHNVN1ROUEE2dnRndloxb0tJZ2ZPYkM2eHQyakpPVFN5ck12QkhFQzV1LXBpM0p0MGxoMTB2WE51RS1RMXlSMXZpb2xvNjd6X3p5N1hTMzNfYVBONHV4czNJWUdxNzVDSmE1Y25IeXFnWk9MYm5nRlBDRzl0Ry1YdjBfaGJTeV84R2xfNXRPR2x6YzNfUmhlUTMwN0lOdS1TMjJTU1UyMkJw?oc=5" target="_blank" rel="noopener">The Hindu + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Four Bangladeshi firms win HSBC Export Excellence Awards 2026</h2>
+    <p class="dek accent">The winners represented four categories covering ready-made garments (RMG), textile backward linkages, manufacturing and emerging service sectors.</p>
+    <div class="body drop"><p>The winners represented four categories covering ready-made garments (RMG), textile backward linkages, manufacturing and emerging service sectors.</p></div><a class="src" href="https://www.tbsnews.net/bangladesh/four-bangladeshi-firms-win-hsbc-export-excellence-awards-2026-1625326" target="_blank" rel="noopener">tbsnews.net + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo"><img src="https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1796586592.jpg?resize=1920%2C1080&amp;quality=80" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>AJUP chief Kabir drops plan to name mosque in Murshidabad ‘Babri Masjid’</h3><p class="dek">CM Suvendu Adhikari objected to the name ‘Babri Masjid’; Adhikari said that anyone could build a mosque, but one named after Babur would not be permitted</p>
+        <details><summary>Read</summary><div class="body"><p>CM Suvendu Adhikari objected to the name ‘Babri Masjid’; Adhikari said that anyone could build a mosque, but one named after Babur would not be permitted</p></div></details>
+        <a class="src" href="https://www.thehindu.com/news/national/west-bengal/ajup-mla-humayun-kabir-decides-to-drop-babri-masjid-name-for-proposed-mosque-in-murshidabad/article71783457.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>India rejects Pakistan&#x27;s claim about Balochistan mine attack</h3><p class="dek">At least nine died; Pakistan&#x27;s accusation came without evidence.</p>
+        <details><summary>Read</summary><div class="body"><p>More than 1,000 employees were evacuated after gunmen took hostages at a copper and gold mine in Pakistan&#x27;s Balochistan province. At least nine people died, including three foreigners and a soldier killed during the rescue. Pakistan&#x27;s foreign minister accused India of sponsoring the attack without offering evidence; India rejected the claim, leaving the accusation unproven in this account.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Gunmen attacked the Reko Diq mining project in Balochistan.</li><li>At least nine people died, including three foreigners.</li><li>Security forces evacuated more than 1,000 employees.</li><li>Pakistan&#x27;s foreign minister accused India without presenting evidence; India rejected the claim.</li></ul></aside></details>
+        <a class="src" href="https://indianexpress.com/article/india/india-mea-pakistan-allegations-balochistan-reko-diq-gold-mine-attack-10994276/" target="_blank" rel="noopener">indianexpress.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Massive car bomb used in Pakistani mining camp attack, officials say</h2>
+    <p class="dek accent">Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives</p>
+    <div class="body drop"><p>Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives</p></div><a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 3 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://www.aljazeera.com/wp-content/uploads/2026/12/AP23005560694589-1796573537_328499-1796582875.jpg?resize=1200%2C630&amp;quality=80" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>CIA chief says Russia won&#x27;t end Ukraine war this winter</h3><p class="dek">The chief also praised Trump&#x27;s approach to Iran.</p>
+        <details><summary>Read</summary><div class="body"><p>Russia won&#x27;t end its war in Ukraine this winter, the CIA chief says. The chief also touted Trump&#x27;s &quot;strategic patience&quot; on Iran.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The CIA chief said Russia won&#x27;t end the Ukraine war this winter.</li><li>The chief touted Trump&#x27;s &quot;strategic patience&quot; on Iran.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazNFdFh6ZUFYQzR2X2ZFbDE1V1FrTlpXRjBPQUFzcXo3WUtJVldRSmh0YnB4WTc3SlRBZEdETXRtQ0JraWlwZjFoS1l5NV9RVjFtRWx4dFM0M01oa2ZwOUlDUlZWaW16SzNZR2tTT2pIemd4WnNtQ3pVSGVaMVE2TElHUnJNazZ2WGdxVHF1Z3dUSUs3STBhUWJrZmY4NFRVWEtheThtdk8?oc=5" target="_blank" rel="noopener">AP News ↗</a>
+      </article>
+      <article class="more">
+        <h3>Democrats vow to defund Trump&#x27;s war in Iran</h3><p class="dek">A new Congress could force a US withdrawal by blocking funds.</p>
+        <details><summary>Read</summary><div class="body"><p>A new Congress could force the US to withdraw from Trump&#x27;s war in Iran by blocking its funding. Democrats have vowed to do just that.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Democrats vow to defund the war.</li><li>Lawmakers in the new Congress could block funds.</li><li>Blocking funds could force a US withdrawal.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>France plans to halve tourist visas issued to Russians</h3><p class="dek">The planned cut compares next year&#x27;s visas with the 2025 total.</p>
+        <details><summary>Read</summary><div class="body"><p>France plans to issue half as many tourist visas to Russians next year as it did in 2025. Its foreign minister said Saturday that the cut is the latest measure over Russia&#x27;s war in Ukraine.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>France plans to halve tourist visas issued to Russians.</li><li>The comparison is with 2025.</li><li>France&#x27;s foreign minister announced the plan Saturday.</li></ul></aside></details>
+        <a class="src" href="https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials" target="_blank" rel="noopener">france24.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>MI6 chief says merging conflicts are harder to end</h3><p class="dek">She singled out Russia and Iran, while saying conflict with Russia is not inevitable.</p>
+        <details><summary>Read</summary><div class="body"><p>Global conflicts are merging, making them harder to end, Britain&#x27;s spy chief says. The head of MI6, Britain&#x27;s foreign intelligence service, singled out Russia and Iran as the most acute threats to peace and warned of difficult times. Still, she said conflict with Russia is not inevitable.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The MI6 chief says global conflicts are merging.</li><li>She singled out Russia and Iran as threats to peace.</li><li>She said conflict with Russia is not inevitable.</li></ul></aside></details>
+        <a class="src" href="https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html" target="_blank" rel="noopener">rss.nytimes.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Aoun urges de-escalation after Hezbollah supporters&#x27; protests</h3><p class="dek">Supporters blocked the route to Beirut&#x27;s airport as Hezbollah vowed to keep protesting.</p>
+        <details><summary>Read</summary><div class="body"><p>Hezbollah supporters blocked the route to Beirut&#x27;s airport during protests against Lebanon&#x27;s government. Hezbollah has vowed to protest indefinitely, and violence has flared. After days of protests, Aoun urged de-escalation.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Hezbollah supporters blocked the route to Beirut&#x27;s airport.</li><li>Hezbollah vowed to protest indefinitely.</li><li>Aoun urged de-escalation after days of protests.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjJvd1VEaHFrTnFhVzg0NUJYYmtVQmtXSVJ4RTR2Ni11S2R0RFpQbExQSmhlQWdUWk1vTDEtQWJxS3laa2JTbXZwcnItbzNFVGIyc2trSTZYVHlNRk1DUGlQaURNQ3EzMHRvVHVpWUJoRVRLUUsxczQ0RmZuRWwzX3Mza1BEU3RRb2JvUkNsNUV6YXBXZmNmQnNSa2tyNlgtb3gyYXdPbjRQTllRVW15Rk9QV0FiMGU0TVdXWE9hcDBoNE1kbXlDTE5jOA?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Houthi drone strikes iconic Riyadh tower</h2>
+    <p class="dek accent">The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.</p>
+    <div class="body drop"><p>The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 4 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://cdn.theatlantic.com/thumbor/EA5dtXXlblMmxrIjlyNKXYWqcuo=/media/img/mt/2026/12/2026_11_30_Congress_Climate_Changes_Texas/original.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>NSA weighs restrictions on AI cryptography research</h3><p class="dek">Sources say the agency is considering security clearances and early access to findings.</p>
+        <details><summary>Read</summary><div class="body"><p>The NSA has asked Google, OpenAI and Anthropic to pause AI-powered cryptography research, according to a headline summarizing Reuters&#x27; reporting. Sources say the agency is weighing security clearances and a first look at the findings.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Reuters reports that the NSA is weighing restrictions on AI-powered cryptography work.</li><li>A headline summarizing Reuters says the NSA asked Google, OpenAI and Anthropic to pause such research.</li><li>Sources say the NSA is weighing security clearances and a first look at findings.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>AI researchers found old weaknesses in internet cryptography</h3><p class="dek">The findings add urgency to a shift already under way.</p>
+        <details><summary>Read</summary><div class="body"><p>The weaknesses were already in the math protecting parts of the internet. Researchers at OpenAI and Anthropic found them separately while testing unreleased models. The companies say there is no immediate public threat, but support a faster move to post-quantum standards, which use different math and do not share these weaknesses.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>OpenAI and Anthropic researchers made separate findings.</li><li>The weaknesses have always existed in the underlying mathematics.</li><li>The findings do not affect NIST’s post-quantum standards.</li><li>The companies say there is no immediate threat to the public.</li></ul></aside></details>
+        <a class="src" href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/" target="_blank" rel="noopener">simonwillison.net + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Apple considers apps with AI agents for Siri</h3><p class="dek">The iPhone&#x27;s next helper might live inside an app.</p>
+        <details><summary>Read</summary><div class="body"><p>An iPhone app could come with its own AI agent for Siri to call on. Bloomberg&#x27;s Mark Gurman says Apple is considering that setup: one app paired with its own helper, as Apple works to connect Siri with outside services. That could bring AI into the familiar App Store, though Gurman questions whether an approach built around apps goes far enough.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Apple is working to connect Siri with third-party services.</li><li>Gurman reports that Apple is considering apps bundled with their own AI agents.</li><li>Gurman calls the approach a &quot;legacy approach to software.&quot;</li></ul></aside></details>
+        <a class="src" href="https://www.techmeme.com/261206/p7#a261206p7" target="_blank" rel="noopener">techmeme.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Google and Mozilla move to ditch cryptographic standard after NSA warning</h3><p class="dek">The standard is widely used, but the available report does not identify it.</p>
+        <details><summary>Read</summary><div class="body"><p>Google and Mozilla are moving to ditch a widely used cryptographic standard after a warning from the NSA. What did the warning say? The available headline does not tell us, or name the standard the companies may leave behind.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Google and Mozilla are moving to ditch a cryptographic standard.</li><li>The standard is widely used.</li><li>The move follows an NSA warning.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>New tungsten belt could more than double China&#x27;s known reserves</h3><p class="dek">A new find could expand China&#x27;s already large share of a metal used in chips and weapons.</p>
+        <details><summary>Read</summary><div class="body"><p>China may have found more tungsten than it already knew it had. A newly identified belt across northern Jiangxi and southern Anhui could more than double its known reserves, which already make up over half the world&#x27;s total, according to a geological study. Tungsten has uses in AI chips and advanced weapons, so the size of this find matters far beyond the mines.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Researchers identified a tungsten belt across northern Jiangxi and southern Anhui.</li><li>China&#x27;s known reserves account for more than half the world&#x27;s total.</li><li>A geological study says the belt could more than double China&#x27;s known reserves.</li></ul></aside></details>
+        <a class="src" href="https://www.scmp.com/news/china/science/article/3376838/huge-new-tungsten-belt-could-double-chinas-reserves-vital-ai-chips-and-weapons" target="_blank" rel="noopener">scmp.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>America must not turn its chip controls on allies</h2>
+    <p class="dek accent">A push for more export restrictions could lead to another transatlantic rift unless Europe acts collectively to protect ASML</p>
+    <div class="body drop"><p>A push for more export restrictions could lead to another transatlantic rift unless Europe acts collectively to protect ASML</p></div><a class="src" href="https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c" target="_blank" rel="noopener">ft.com + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo"><img src="https://images.production.immediate.co.uk/volatile/sites/7/2026/12/Advent-calendar-2026-WL5-70e2c7c.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>The Fed is urged to hold firm on inflation</h3><p class="dek">That call comes with a warning about market turmoil.</p>
+        <details><summary>Read</summary><div class="body"><p>The US Fed is being urged to hold firm against inflation, even as markets face turmoil. Here&#x27;s the catch: its rate-setters need to watch whether their decisions make that turmoil worse.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The headline calls for the Fed to hold its nerve on inflation.</li><li>The summary warns rate-setters against aggravating market ructions.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>US stock futures edge higher after Wall Street selloff</h3><p class="dek">The move hints at a steadier start for stocks after Friday&#x27;s selloff.</p>
+        <details><summary>Read</summary><div class="body"><p>After Friday&#x27;s Wall Street selloff, US stock futures edged higher in early Asian trading. Renewed worries about the artificial intelligence trade had triggered the selloff, while Bitcoin fluctuated over the weekend.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>US stock futures edged higher in early Asian trading.</li><li>AI trade concerns triggered a Wall Street selloff Friday.</li><li>Bitcoin fluctuated over the weekend.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>The dollar makes a sharp comeback</h3><p class="dek">The AI boom and a reversal in US interest rate expectations are driving the turn.</p>
+        <details><summary>Read</summary><div class="body"><p>The dollar has made a sharp comeback. What changed? The AI boom and a reversal in expectations for US interest rates are driving the turn.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The dollar has turned around sharply.</li><li>The AI boom is one driver.</li><li>US interest rate expectations have reversed.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Advent Calendars Have Become a Holiday Gold Mine</h2>
+    <p class="dek accent">Bloomberg’s Felix Salmon joins hosts Christina Ruffini and Lisa Mateo on Bloomberg This Weekend to explore how advent calendars evolved from a German religious tradition into a lucrative holiday busin</p>
+    <div class="body drop"><p>Bloomberg’s Felix Salmon joins hosts Christina Ruffini and Lisa Mateo on Bloomberg This Weekend to explore how advent calendars evolved from a German religious tradition into a lucrative holiday busin</p></div><a class="src" href="https://www.bloomberg.com/news/videos/2026-12-06/advent-calendars-have-become-a-holiday-gold-mine-video" target="_blank" rel="noopener">feeds.bloomberg.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://www.sciencedaily.com/images/1920/blood-pressure-gauge-heart.webp" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>A Mars water clue may need no water</h3><p class="dek">A fresh look at gullies changes the question.</p>
+        <details><summary>Read</summary><div class="body"><p>A clue to recent water on Mars may not need water at all. In 2006, NASA released images of bright deposits in gullies across two Martian craters, suggesting water had flowed there as recently as seven years earlier. That possibility mattered to the search for microbial life, but later analysis found frozen carbon dioxide could also have made the marks.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>NASA released the images in December 2006.</li><li>The deposits appeared in gullies in two craters.</li><li>Later analysis raised frozen carbon dioxide as another possible cause.</li></ul></aside></details>
+        <a class="src" href="https://nautil.us/20-years-ago-nasa-announced-strong-evidence-of-water-on-mars-1287391/" target="_blank" rel="noopener">nautil.us ↗</a>
+      </article>
+      <article class="more">
+        <h3>Brain cells marked time after a stimulus</h3><p class="dek">An apparent prediction turned out to be a trace of the past.</p>
+        <details><summary>Read</summary><div class="body"><p>A brain cell that seems to await the next beat may still be recovering from the last one. Researchers tracked thousands of neurons in mice as sights and sounds arrived at regular or random intervals; each stimulus lasted a fifth of a second, so five fit into one second. The rising activity followed the previous stimulus, and the cells&#x27; different recovery speeds let researchers read how much time had passed.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Researchers monitored thousands of individual neurons in mice.</li><li>Stimuli arrived at regular or unpredictable intervals.</li><li>Neural activity patterns were similar under both conditions.</li><li>The combined activity of neurons carried information about elapsed time.</li></ul></aside></details>
+        <a class="src" href="https://nautil.us/brains-keep-time-with-thousands-of-cellular-clocks-1287384/" target="_blank" rel="noopener">nautil.us ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>A hidden and potentially curable cause of high blood pressure may affect millions</h2>
+    <p class="dek accent">Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device cou</p>
+    <div class="body drop"><p>Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device cou</p></div><a class="src" href="https://www.sciencedaily.com/releases/2026/12/261203012630.htm" target="_blank" rel="noopener">sciencedaily.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo"><img src="https://singularityhub.com/uploads/2026/12/nasa-international-space-station-earth.jpeg?auto=webp" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>Bain sees more AI profit in new products than productivity</h3><p class="dek">Its forecast points to a bigger change in what companies sell.</p>
+        <details><summary>Read</summary><div class="body"><p>Bain&#x27;s AI forecast has a twist: new products and services account for twice the profit tied to productivity. Its research puts $4.7 trillion in corporate profit in motion by 2035, with $2.2 trillion from new AI offerings and $1.1 trillion from faster work. If you watch AI only for speed, you could miss the bigger question: what will companies sell?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Bain forecasts $4.7 trillion in corporate profit shifting by 2035.</li><li>It attributes $2.2 trillion to new AI products and services.</li><li>It attributes $1.1 trillion to productivity.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/ev-613" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article>
+      <article class="more">
+        <h3>When polished writing hides a debt of understanding</h3><p class="dek">Generative AI can make expertise harder to spot.</p>
+        <details><summary>Read</summary><div class="body"><p>An essay can look like proof of understanding even when its writer remembers less of it. In a June 2025 preprint, researchers recorded brain activity as 54 people wrote essays; those using ChatGPT showed weaker recall of their work and a lower sense of ownership. James O&#x27;Sullivan calls the wider problem intellectual debt: finished work can suggest expertise without showing where the understanding lies.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The June 2025 preprint involved 54 participants writing essays.</li><li>Participants using ChatGPT showed weaker recall and a lower sense of ownership.</li><li>James O&#x27;Sullivan uses the term intellectual debt for the gap between signs of understanding and understanding itself.</li></ul></aside></details>
+        <a class="src" href="https://www.noemamag.com/intellectual-debt-after-generative-ai" target="_blank" rel="noopener">noemamag.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>China&#x27;s technology heads west through Kazakhstan</h3><p class="dek">A route to Europe carries more than goods.</p>
+        <details><summary>Read</summary><div class="body"><p>A Chinese-built metro in Kazakhstan points to a route much bigger than one city. The Middle Corridor stretches from China&#x27;s industrial cities, through Kazakhstan and across the Caspian Sea, to Europe, carrying technology westward. The question is what travels with it: China is offering a model of economic modernity that does not require political modernity.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The source describes a Chinese-built metro in Astana.</li><li>The Middle Corridor connects China to Europe through Kazakhstan and across the Caspian Sea.</li><li>The source says Chinese technology and goods flow outward along the route.</li></ul></aside></details>
+        <a class="src" href="https://www.noemamag.com/the-road-to-modernity-leads-west-from-china" target="_blank" rel="noopener">noemamag.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Mini Brains Took a Trip to Space. They Came Back Carrying Clues About Alzheimer’s.</h2>
+    <p class="dek accent">Forty days in space changed toxic protein buildup and cell metabolism. The effects varied wildly with each organoid&#x27;s genetics. The post Mini Brains Took a Trip to Space. They Came Back Carrying Clues</p>
+    <div class="body drop"><p>Forty days in space changed toxic protein buildup and cell metabolism. The effects varied wildly with each organoid&#x27;s genetics. The post Mini Brains Took a Trip to Space. They Came Back Carrying Clues</p></div><a class="src" href="https://singularityhub.com/2026/12/01/mini-brains-took-a-trip-to-space-they-came-back-carrying-clues-about-alzheimers/" target="_blank" rel="noopener">singularityhub.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/WilliamLyonMackenzie.jpeg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>Anbar campaign ended with a base handover</h3><p class="dek">Iraq&#x27;s government took over the last American base there in 2011.</p>
+        <details><summary>Read</summary><div class="body"><p>A campaign against insurgents ended when a base changed hands. In 2011, the last American base in Iraq&#x27;s Anbar province was handed to the Iraqi government, eight years after the US-led invasion began. US forces withdrew from Iraq that year, after fighting that had continued long after Saddam Hussein&#x27;s government fell.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The last American base in Anbar was transferred to Iraq&#x27;s government in 2011.</li><li>The handover ended the Anbar campaign against insurgents.</li><li>The US-led invasion began in 2003.</li><li>US forces withdrew from Iraq in 2011.</li></ul></aside></details>
+        <a class="src" href="https://en.wikipedia.org/wiki/Iraq_War" target="_blank" rel="noopener">Wikipedia ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>The rebel commander who returned to the legislature</h2>
+    <p class="dek accent">William Lyon Mackenzie lost the Upper Canada Rebellion, fled to the United States and later returned to elected office.</p>
+    <div class="body drop"><p>William Lyon Mackenzie was chosen to command a rebellion. His forces lost its only major confrontation. Years later, he returned to Canada and won a seat in a legislature. How did he get from defeat to another election?</p><p>Start with the newspaper. Mackenzie, a Scottish-born journalist, published papers critical of the Family Compact, the name used for Upper Canada&#x27;s establishment. He also represented York County in the province&#x27;s Legislative Assembly, where he aligned with Reformers.</p><p>Then he lost his bid for re-election in 1836. The loss convinced Mackenzie that changes to Upper Canada&#x27;s political system could happen only if citizens took up arms. That was his conclusion, and it moved his fight beyond newspapers and elections.</p><p>In 1837, he rallied farmers around Toronto and persuaded Reform leaders to support a rebellion. They chose him as their military commander. British troops defeated the rebels at the Battle of Montgomery&#x27;s Tavern, the uprising&#x27;s only major confrontation.</p><p>So what happens to a rebel commander after a defeat like that? Mackenzie briefly sheltered in a barn, then fled to the United States. He tried to gather American support for an invasion of Upper Canada to overthrow its government.</p><p>That effort brought another defeat, this time in court. The United States had a law against launching an invasion of a country it was not at war with from American territory. Mackenzie was arrested and sentenced to eighteen months in prison.</p><p>He spent more than ten months in jail before President Martin Van Buren pardoned him. Once free, Mackenzie tried publishing newspapers in New York State, without success. He also found documents about corrupt financial transactions and government appointments and published them in two books.</p><p>Here&#x27;s the turn: Canada later allowed him back. In 1849, the parliament of the newly formed Province of Canada granted Mackenzie amnesty. The province had been formed by merging Upper and Lower Canada.</p><p>Mackenzie returned and represented Haldimand County in its legislature from 1851 to 1858. The man who had come to believe armed conflict was the only way to change Upper Canada&#x27;s political system was again taking part in elections.</p><p>The seat at the end of this story was not in the legislature Mackenzie had left. It belonged to the Province of Canada, formed while he was away. His rebellion had failed; his political life had not ended with it.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Mackenzie led rebels defeated at the Battle of Montgomery&#x27;s Tavern.</li><li>He was jailed in the United States and later pardoned.</li><li>He received amnesty in 1849 and served in the Province of Canada&#x27;s legislature from 1851 to 1858.</li></ul></aside><a class="src" href="https://en.wikipedia.org/wiki/William_Lyon_Mackenzie" target="_blank" rel="noopener">Wikipedia + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&amp;quality=75&amp;format=auto" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>The Atlantic questions Kushner and Witkoff&#x27;s grasp of Ukraine war</h3><p class="dek">Its argument points to the often unseen work of diplomacy and treaties.</p>
+        <details><summary>Read</summary><div class="body"><p>The Atlantic argues that Kushner and Witkoff do not understand the Ukraine war, while Putin does. Why might that matter? Its summary says the diplomacy and treaties that have helped the United States and its friends prosper and avoid a third world war can be easy to overlook when they work.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The headline names Kushner, Witkoff and Putin.</li><li>The summary discusses diplomacy and treaties.</li><li>The full article is unavailable.</li></ul></aside></details>
+        <a class="src" href="https://www.theatlantic.com/ideas/2026/12/kushner-witkoff-ukraine-negotiations/689662/?utm_source=feed" target="_blank" rel="noopener">theatlantic.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Programming began before code</h2>
+    <p class="dek accent">AI can turn an idea into working software, but programming still means getting a computer to do what you meant.</p>
+    <div class="body drop"><p>Before programmers typed lines of code, some had to rewire the computer itself. That makes today&#x27;s AI-built software less strange than it first appears. The puzzle is this: if a machine writes the code, what is left for the human to do?</p><p>Samuel Arbesman found one answer in his 10-year-old son&#x27;s schoolwork. His son had sketched an idea for a game. They talked it through, put a description into an AI tool, and got something playable. His son later asked to play it regularly.</p><p>That sounds like a leap past programming. Arbesman argues that programming has always been bigger than typing in a particular language. It means getting an idea from a person&#x27;s mind into a computer, then checking how closely the result matches the idea.</p><p>To see why, go back to ENIAC, one of the first modern digital computers. Built in the 1940s, it had to be rewired for each task. A program was partly a physical arrangement of cables. There were no lines of code on a screen to type.</p><p>Later, people gave computers instructions through punched cards or paper tape. The holes had to be in the right places. The method changed, but the human still had to work out exactly what the machine should do.</p><p>Then came the kind of coding many of us picture: words and symbols typed into a file. Languages such as Python let programmers write instructions they can read, which can be converted into instructions a computer can run. A missing symbol can still make the result wrong.</p><p>Now some developers tell AI coding agents what they want. Those agents can write software, find errors and add features with minimal supervision. A survey published in October 2026 found that about two in every three technologists surveyed used AI coding assistants at work.</p><p>Here&#x27;s the catch. Giving an agent a request does not settle whether the result does what you meant. Arbesman&#x27;s definition of programming includes closing that gap. The work moves toward describing the goal clearly and examining what comes back.</p><p>His son&#x27;s game makes the point easy to see. A sketch became a description, and a description became something playable. The question that began with ENIAC&#x27;s cables is still there: did the computer build what its human had in mind?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Arbesman and his son used an AI tool to turn a game description into something playable.</li><li>ENIAC had to be rewired for each task.</li><li>About two-thirds of technologists in an October 2026 survey used AI coding assistants at work.</li><li>Arbesman defines programming as conveying an idea to a computer and reducing the gap between intent and result.</li></ul></aside><a class="src" href="https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too" target="_blank" rel="noopener">aeon.co ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">Physics from first principles, lesson 15: open problems</h2><p class="dek accent">Go deeper: Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium</p>
+  <div class="body drop"><p>Go deeper: Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium</p></div><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/watch?v=QuMcMALeG8I" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/QuMcMALeG8I?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>AI news video lists cryptography and model topics</h3><p>The feed provides a title but no description.</p><span>AI Search ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/vID3xrbDmik" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/vID3xrbDmik?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video title links military robots, Gaza and Lebanon</h3><p>The title points to military technology used in warfare. No description was provided.</p><span>KAY Rated ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/cwUZ5OxP_lY" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/cwUZ5OxP_lY?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>A Claude AI guide built around one project</h3><p>The title frames it as an eight-hour guide.</p><span>Jack Roberts ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=49y2ynQnPAM" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/49y2ynQnPAM?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Jet drones, mini-cruise missiles and Ukraine</h3><p>Perun&#x27;s title frames small missiles as a big threat.</p><span>Perun ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHBVR2UyczZkM1ZQaVdxYVdhcTZkN1Vma3VoMTJ5NGlzMTd1WmplNkhad1FPZk5TQ0JXUmVNUXduOU9yT3Z4Z1JndXpsUXdNa0ZyT3hlbDVEb0Q5ek0tUUdTSUNpcUVXV1pEb0RvQXRCZHdPSGNlT3VGV0E2cWZqMEw0ZkxSbHdLVmtVQ2tVaHdNcFdFWGVOamJrRVZGeG9DbnlIMWpCbTZuRC1oUVFVX0ppU0VmMWdsSlAw?oc=5" target="_blank" rel="noopener">South Africa v Bangladesh Third ODI Prediction, Tips and Bet Builder</a><span>news.bet365.com</span></li><li><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNelc1ZEg1LUtyTU5oWkhTVkZmaEVMcnVFSkNOa3l1UnE0cnRNSEhRRVJNY213SW1lelh0MlA5LTNPMlpmc2d0YlJHdjB1VFQtc2ptS19BT0R0V29TbGtIZEF1dnhXc3V2RFdmUVhFT0xkRlNmOWxfT3BKcUNfUThHOHBQRFNmZldHUHR2MUViMjFDNUs1SlV4UGFSMjV6djZ3Sm50Wnp3NG1JS0E?oc=5" target="_blank" rel="noopener">Verstappen passes Piastri on penultimate lap to seal Abu Dhabi thriller</a><span>Reuters</span></li><li><a href="https://www.bbc.co.uk/sport/rugby-union/articles/cqwy01x3edpeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Sale&#x27;s second-half comeback earns draw with Exeter</a><span>feeds.bbci.co.uk</span></li><li><a href="https://www.espn.com/college-football/story/_/id/50702058/cfp-2026-final-committee-ranking-bracket" target="_blank" rel="noopener">CFP committee releases its final ranking and bracket</a><span>espn.com</span></li><li><a href="https://www.espn.com/mlb/story/_/id/50677325/winners-losers-offseason-free-agent-frenzy" target="_blank" rel="noopener">Padres, Mets and ... Twins!? MLB offseason winners and losers so far</a><span>espn.com</span></li></ul></div>
+</section>
+<section class="page plain" id="p15" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">What holds after the announcement</h2><p class="dek accent">The loud moment in the news often rests on quieter work that came before it.</p>
+  <div class="body drop"><p>Barrow won a third term after his term-limit pledge never became law. There is a whole theory of power tucked inside that gap. A promise can change what people expect. A rule changes what is allowed. The news catches the moment of victory, but the missing law helps explain how that moment became possible.</p><p>The gap appears again when an announcement arrives before the process is finished. Eisenkot says he has formed an emergency government, with parliament&#x27;s approval still required. That step matters because authority depends on more than a declaration. Other people and institutions have to make it count. Until then, a headline can sound more settled than the situation it describes.</p><p>Trust also lives in systems most of us use without thinking. Standard Chartered restored digital banking in some countries, while the reach of the recovery remains unclear. AI researchers found old weaknesses in internet cryptography. These are different stories, but each leaves the same question hanging: how do you know something you depend on is sound? The announcement is quick. Checking the answer takes longer.</p><p>That is the shape of news right now. It shows you the event: a win, a declaration, a service coming back, a weakness found. Beneath each one are slower processes of making rules, granting approval, maintaining systems, and testing what people thought they knew. Those processes rarely fit in a headline, yet they decide how much the headline means. When the next one lands, ask: What had to be built, maintained, or believed for this to happen?</p></div></article>
+</section></main>
+<nav class="archive"><a href="../2026-12-06/index.html">← Yesterday</a><span>2026-12-07</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
