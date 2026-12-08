@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-12-08</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=217b6b7d1fba6969bee2edda04b41f26')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Tuesday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island</h2>
+      <p class="dek">Iran-backed militia also killed nine people in a later series of attacks, shattering Gulf kingdom’s image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital a</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>8 December 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li><li><a href="#p15">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=217b6b7d1fba6969bee2edda04b41f26" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island</h2>
+    <p class="dek accent">Iran-backed militia also killed nine people in a later series of attacks, shattering Gulf kingdom’s image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital a</p>
+    <div class="body drop"><p>Iran-backed militia also killed nine people in a later series of attacks, shattering Gulf kingdom’s image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital a</p></div><a class="src" href="https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia" target="_blank" rel="noopener">theguardian.com + 4 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>Prisoner escapes after swapping clothes with teenage daughter</h3><div class="body"><p>A prisoner serving 30 years, twice her daughter&#x27;s age, walked out of a Belgian prison while the 15-year-old stayed behind. Jessica Lancini swapped clothes with her daughter during a visit near Brussels on Sunday; she remains on the run, and a staff union says low staffing and automation made the escape possible.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 6 more ↗</a></li>
+    <li><h3>Eisenkot&#x27;s 47-lawmmaker coalition awaits a vote</h3><div class="body"><p>Gadi Eisenkot says he has formed a coalition of 47 lawmakers in Israel&#x27;s 120-seat parliament, fewer than half its members, and has told the president he is ready to form a government. A confidence vote expected within days could replace Benjamin Netanyahu, with support from parties outside Eisenkot&#x27;s coalition helping it survive.</p></div><a class="src" href="https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html" target="_blank" rel="noopener">rss.nytimes.com + 5 more ↗</a></li>
+    <li><h3>Tesla and SpaceX end merger talks over valuation</h3><div class="body"><p>Tesla and SpaceX are each worth more than $1 trillion, yet the companies led by Elon Musk called off merger talks because they could not agree on a valuation. That disagreement stopped a deal that would have brought Tesla&#x27;s cars and SpaceX&#x27;s rockets into one company.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 6 more ↗</a></li>
+    <li><h3>UK under-16s social media ban could cover 150 services</h3><div class="body"><p>Britain&#x27;s proposed ban could cover up to 150 online services, compared with the 10 apps Australia&#x27;s rule initially covered. From 26 May, under-16s would be blocked from platforms where users see each other&#x27;s content alongside endless feeds or recommendation algorithms, so moving to smaller sites would be harder.</p></div><a class="src" href="https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services" target="_blank" rel="noopener">theguardian.com + 4 more ↗</a></li>
+    <li><h3>Roman&#x27;s first images reveal its wide view of space</h3><div class="body"><p>NASA has released the Roman Space Telescope&#x27;s first images, from an instrument that sees more than 100 times as much sky at once as Hubble. That wide view could help scientists map the cosmos and study dark matter and dark energy, whose nature remains unknown.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQaU1MVjF1SkF0TVhsMVBVTEg2TUlEd09jX0JBbUxNRjVBOC1qY3MycVRIS2dVMTJteWpRQzZyMm5WQ0wwYU9UN3VsMV9kY2pnbExoY0xUdzRNbmgwN3k5YzJScVdCRE8zQTlTN2Q2WWJ5aXJUZ0hiWUdmdk9hTEk1VjZ6UnRiaTlZdk8xdFdwc1I2QkU4NUs0?oc=5" target="_blank" rel="noopener">AP News + 4 more ↗</a></li>
+    <li><h3>Britain pledges more missiles to Ukraine</h3><div class="body"><p>Britain has pledged more Storm Shadow missiles to Ukraine during President Volodymyr Zelenskyy&#x27;s London visit, but has not said how many. The UK is also seeking allied backing to direct €300bn in frozen Russian assets to Ukraine, enough to give €300 each to a billion people.</p></div><a class="src" href="https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates" target="_blank" rel="noopener">theguardian.com + 3 more ↗</a></li>
+    <li><h3>Suspicious items found at British Army bomb disposal barracks</h3><div class="body"><p>A British Army bomb disposal unit is the focus of a bomb scare: police found three suspicious items at its Oxfordshire barracks, one on Sunday and two more on Monday. Counterterrorism police are investigating and working with Northern Ireland police after reports that the first package resembled devices recently sent there.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 3 more ↗</a></li>
+    <li><h3>Vincent Bolloré slapped as corruption trial begins</h3><div class="body"><p>Vincent Bolloré was slapped as he entered a Paris court, eight years after being placed under formal investigation in a corruption case involving Togo and Guinea. The attacker invoked an old rail dispute, separate from a trial examining allegations that discounted campaign services were traded for support in securing Togo port contracts.</p></div><a class="src" href="https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com + 3 more ↗</a></li>
+    <li><h3>Tom Cruise plans Golden Globes return after surprise Digger nod</h3><div class="body"><p>Tom Cruise returned all three of his Golden Globes in 2021 over diversity and ethics concerns, yet he plans to attend January&#x27;s ceremony after a surprise best actor nomination for the box-office flop Digger. His return puts the protest and the changes that followed the backlash against the awards group back in view.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNM2xpaVRTcHZoMXVHUjJGdEVOUWh2aUozMXJuN3VILTdCejJVLU0tNm5PdUk0Vzh0MS1vOE5FSDBaVmg0dngyQ1cxcWk1QUQ3QkYzQjJod0ZpcGhPX3QzSG4xT1Z4U1BXYzZOX19ka0FRT2poa1RHYVd1T2J5dWRRQVUwQmhZeWczNXQ0bmZ3b0UwOWV1ZlEtVWtR?oc=5" target="_blank" rel="noopener">AP News + 3 more ↗</a></li>
+    <li><h3>Lebanese army fires tear gas after road blockade</h3><div class="body"><p>A government decision about an explosives shipment case led to a blocked road in Martyrs&#x27; Square, where the Lebanese army fired tear gas at Hezbollah supporters. The protesters opposed referring the case to the Judicial Council, showing how a decision about where a case goes can bring a dispute into the street.</p></div><a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 2 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/07/ganges-treaty.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>Bangladesh seeks Ganges deal as treaty nears expiry</h3><p class="dek">The treaty expires on 12 December.</p>
+        <details><summary>Read</summary><div class="body"><p>The Ganges water-sharing treaty is still days from expiry, but its last scheduled sharing period ended in May. The 30-year deal expires on 12 December, and Bangladesh says India&#x27;s reply to its letters gave no specific commitment to renew it. Adviser Rashed Al Mahmud Titumir hopes for an early agreement on water that Bangladesh says affects livelihoods and the environment across nearly one-third of its territory.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The treaty expires on 12 December 2026.</li><li>Its sharing rules apply from 1 January to 31 May.</li><li>Bangladesh says India&#x27;s reply gave no specific commitment on renewal.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/foreign-policy/bangladesh-hopes-early-ganges-water-sharing-deal-india-titumir-1626506" target="_blank" rel="noopener">tbsnews.net + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Karnataka ministers leave two proposals unresolved</h3><p class="dek">A public property permit bill and a religious law proposal may go before Congress legislators.</p>
+        <details><summary>Read</summary><div class="body"><p>A private group using a public playground in Karnataka could soon need permission. The proposed rule would also cover government land, buildings, parks and roads. Ministers could not agree on that bill or on a proposal to reverse the state&#x27;s 2022 anti-conversion law, so both are expected to go before Congress legislators. The open question is who gets to use shared space, and under what rules.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The proposed bill would require private users to seek permission for five types of government property.</li><li>The Cabinet did not reach a consensus on the bill or the proposal to reverse the 2022 anti-conversion law.</li><li>Sources said the proposals were expected to go before the Congress Legislature Party.</li></ul></aside></details>
+        <a class="src" href="https://www.thehindu.com/news/national/karnataka/bill-to-regulate-use-of-government-premises-proposal-on-reversing-anti-conversion-act-likely-to-be-brought-before-congress-legislature-party/article71788762.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Navy parade marks commissioning of 53 officers</h3><p class="dek">Two of the newly commissioned officers are women.</p>
+        <details><summary>Read</summary><div class="body"><p>Two women are among the 53 newly commissioned officers whose training is marked by the Bangladesh Navy&#x27;s Winter President Parade. Prime Minister Tarique Rahman attended the parade at the Bangladesh Naval Academy in Patenga, Chittagong. The group includes 48 midshipmen and five direct entry officers, making the ceremony a marker of their entry into the officer ranks.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The parade marks the commissioning of 53 officers.</li><li>The group includes 48 midshipmen and five direct entry officers.</li><li>Two of the officers are women.</li><li>Prime Minister Tarique Rahman attended the parade.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/426857/pm-attends-navy-s-winter-president-parade-in" target="_blank" rel="noopener">dhakatribune.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>JPMorgan Chase discusses letting AI agents use customers&#x27; cards</h3><p class="dek">The bank is in talks with AI firms about purchases made on customers&#x27; behalf.</p>
+        <details><summary>Read</summary><div class="body"><p>An AI agent using your Chase card to buy something for you? JPMorgan Chase is talking with several leading AI firms about direct integrations that would allow it, according to a source cited by The Information. The report describes talks about the setup; it does not say the integrations are available.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>JPMorgan Chase is in talks with AI firms.</li><li>The proposed integrations would let agents use customers&#x27; Chase cards for purchases on their behalf.</li></ul></aside></details>
+        <a class="src" href="https://www.techmeme.com/261207/p50#a261207p50" target="_blank" rel="noopener">techmeme.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Students to receive free textbooks on December 24</h3><p class="dek">The 2027 distribution will begin with a launch in Dhaka.</p>
+        <details><summary>Read</summary><div class="body"><p>One school year calls for around 320 million free textbooks. How do you start handing out that many? Education Minister ANM Ehsanul Hoque Milan says students will receive the 2027 books on December 24, with Prime Minister Tarique Rahman launching the program at Banani Bidyaniketan School in Dhaka as ministers and MPs distribute books across the country.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The minister announced December 24 as the distribution date.</li><li>Around 320 million textbooks are set to be handed out.</li><li>The prime minister is due to launch the program in Dhaka.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/education/426864/students-to-get-new-textbooks-on-dec-24" target="_blank" rel="noopener">dhakatribune.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Delhi&#x27;s letter on Ganges treaty: Dhaka not satisfied with response</h2>
+    <p class="dek accent">Delhi offers no specific commitment on extending the agreement.</p>
+    <div class="body drop"><p>Delhi offers no specific commitment on extending the agreement.</p></div><a class="src" href="https://www.tbsnews.net/bangladesh/delhis-letter-ganges-treaty-dhaka-not-satisfied-response-1626411" target="_blank" rel="noopener">tbsnews.net + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo"><img src="https://i.dawn.com/large/2026/12/0719131827e9680.webp" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>Bomb threat temporarily shuts Zagreb Airport</h3><p class="dek">One caller&#x27;s claim disrupted flights beyond the plane it targeted.</p>
+        <details><summary>Read</summary><div class="body"><p>The Turkish Airlines flight landed safely, yet a bomb threat temporarily shut Zagreb Airport. A caller claimed a bomb was aboard Flight TK1054 from Istanbul, and Croatian police searched the aircraft after it landed. The shutdown delayed several flights and diverted some others: one unverified claim disrupted travel well beyond the flight it targeted.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The threat targeted Turkish Airlines Flight TK1054 from Istanbul.</li><li>The aircraft landed safely at 9:18am.</li><li>Police searched the aircraft in a secure area.</li><li>The shutdown delayed several flights and diverted some others.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPcldmcGpZdzRIYUJ2UTBhOUdlS2k3N0RkS2h3WlpzUnBsT0NXVl9ZMko5alhLSVg4SVVqeEpDUUYxeEJTUHh3YkVLd0psTTRNYzJOVE9SVUlQQmZzUHZBa1B6VFVfbDlhTU5oRkxnTVRDSkZ6YjJaLVM0MDM2a3NjYWU4TkhhS2Y5a2Z3d1NoZHd1NnhrYWhSakRQQy16TzJxeUc3Rg?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Pakistan blames India for mine attack that killed eight</h3><p class="dek">A militant group claimed the attack. Pakistan alleges a foreign hand.</p>
+        <details><summary>Read</summary><div class="body"><p>A separatist group claimed a deadly attack on a Pakistani mine, yet Pakistan says India&#x27;s spy agency masterminded it. Eight people were killed, including three foreigners, and about two dozen were taken hostage at Reko Diq; authorities say the surviving hostages were rescued. Pakistan&#x27;s interior minister gave no details of his claimed evidence, while India called the accusation &quot;baseless&quot;, leaving the alleged link unproven in public.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Eight people were killed, including three foreigners.</li><li>About two dozen people were taken hostage.</li><li>The Balochistan Liberation Front claimed the attack.</li><li>India rejected Pakistan&#x27;s allegation as &quot;baseless&quot;.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Naqvi reiterates India&#x27;s &#x27;clear&#x27; involvement in Reko Diq attack, says world will have to join Pakistan in fight against terrorism</h2>
+    <p class="dek accent">ISLAMABAD: Interior Minister Mohsin Naqvi said on Monday that neighbouring India’s involvement in the terrorist attack on the Reko Diq mining camp was “clear”, adding that the world would have to join</p>
+    <div class="body drop"><p>ISLAMABAD: Interior Minister Mohsin Naqvi said on Monday that neighbouring India’s involvement in the terrorist attack on the Reko Diq mining camp was “clear”, adding that the world would have to join</p></div><a class="src" href="https://www.dawn.com/news/2049663/naqvi-reiterates-indias-clear-involvement-in-reko-diq-attack-says-world-will-have-to-join-pakistan-in-fight-against-terrorism" target="_blank" rel="noopener">dawn.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://s.france24.com/media/display/71742e50-f283-11f1-b177-bb901a9e300d/w:1024/p:16x9/EN-20261207-220348-220959-CS.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>Eisenkot announces government, but still needs votes to lead Israel</h3><p class="dek">His coalition faces a confidence vote by 14 December.</p>
+        <details><summary>Read</summary><div class="body"><p>Gadi Eisenkot says he has formed a government, but his bloc holds just 47 of Israel&#x27;s 120 parliamentary seats. That leaves him 14 seats short of a majority as he seeks support from Arab-led parties or former Netanyahu allies before a confidence vote due by 14 December. That vote will decide whether he replaces Benjamin Netanyahu as prime minister.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Eisenkot announced an emergency minority government.</li><li>His bloc controls 47 of 120 parliamentary seats.</li><li>A confidence vote must be held by 14 December.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 3 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Trump threatens Ukraine aid and overseas troops in budget fight</h3><p class="dek">A shutdown deadline brings the Iran war into a wider spending fight.</p>
+        <details><summary>Read</summary><div class="body"><p>Trump says a US government shutdown would force him to move troops from Asia, Europe and Africa, and stop foreign aid, including aid to Ukraine. Congress has until Friday to fund the government, while senators discuss a budget amendment that would cut off funding for military operations against Iran. The puzzle is how far a spending fight at home can reach: it is unclear whether Trump could stop Ukraine aid without Congress&#x27;s approval.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Congress has until Friday to pass federal funding or face a shutdown.</li><li>Trump threatened troop moves and an end to foreign aid if Democrats force a shutdown.</li><li>Senators are discussing an amendment to cut funding for military operations against Iran.</li><li>It is unclear whether Trump could withdraw Ukraine aid without Congress&#x27;s approval.</li></ul></aside></details>
+        <a class="src" href="https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Streeting urges G20 attendance despite Ukraine&#x27;s exclusion</h3><p class="dek">Britain faces a question about who speaks for Ukraine at the summit.</p>
+        <details><summary>Read</summary><div class="body"><p>Donald Trump has invited Vladimir Putin to next week&#x27;s G20, a gathering Putin has not attended since 2019, while Ukraine is excluded. Wes Streeting says Andy Burnham must go anyway because Britain needs a seat at the table. Liberal Democrats want no summit talks about Ukraine without Kyiv, leaving a question: how can Britain speak up for Ukraine while Ukraine is outside the room?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Trump invited Putin to the G20; Ukraine was excluded.</li><li>Putin has not attended the gathering since 2019.</li><li>Streeting said Burnham must attend.</li><li>Liberal Democrats urged Britain to avoid talks about Ukraine without Kyiv.</li></ul></aside></details>
+        <a class="src" href="https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy" target="_blank" rel="noopener">theguardian.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>US and Philippines condemn China&#x27;s water cannon use</h3><p class="dek">One coast guard ship drew a response from two governments.</p>
+        <details><summary>Read</summary><div class="body"><p>China used a water cannon against a Manila coast guard ship, drawing condemnation from the Philippines and the US. Why did one ship&#x27;s encounter bring a response from two governments? A confrontation at sea has become a public disagreement involving three countries. That is the part of this story to watch.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>China used a water cannon against a Manila coast guard ship.</li><li>The Philippines and the US condemned its use.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTJIeURwamdSM3NkeklMYkc1N2xUdk4ybnBzc3A0eHFrMFJ6UnBYUWxJRkZrVHAzdGdnMTJ2SnZqOHRjOWhncVcybWlOb3VOeDRFNkNGaHZDTUQzeFV5cmgtejY1WXFTdTBfMUxidzVyUVFIWGxseVBfQTkwSGNGZF9SUUdmQmhEaEpKRHV5SC1RazBlVmNTb1N6S3Z2RHc1ZWF5Mg?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Israeli strike kills Hamas military chief as disarmament plan advances</h3><p class="dek">The strike exposes a dispute over what must happen first.</p>
+        <details><summary>Read</summary><div class="body"><p>Israel killed Hamas&#x27;s military chief in Gaza while a U.S.-backed plan seeks to get Hamas to give up its weapons. The strike killed six Palestinians, including two children, according to Gaza&#x27;s Health Ministry. The puzzle is how the plan moves ahead: it pairs disarmament with Israeli withdrawal in stages, while Prime Minister Benjamin Netanyahu says Hamas must disarm completely before other steps can proceed.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Hamas confirmed the death of military chief Nafiz Subaih.</li><li>Gaza&#x27;s Health Ministry reported six Palestinians killed, including two children.</li><li>The U.S.-backed plan pairs Hamas&#x27;s disarmament with an Israeli withdrawal in stages.</li><li>Netanyahu says Hamas must fully disarm before other parts of the plan advance.</li></ul></aside></details>
+        <a class="src" href="https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza" target="_blank" rel="noopener">feeds.npr.org ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Zelensky calls Russia weakest in years as UK pledges missiles</h2>
+    <p class="dek accent">The Ukrainian president urged US pressure on Moscow during a visit to London.</p>
+    <div class="body drop"><p>Russia is &quot;now at its weakest on the battlefield in years,&quot; Ukrainian President Volodymyr Zelensky said during a visit to London. He urged the United States to pressure Moscow to end the war, while UK Prime Minister Andy Burnham pledged a new delivery of British-made Storm Shadow missiles to Ukraine from January.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Zelensky made the battlefield claim in London.</li><li>He urged the United States to pressure Moscow.</li><li>The UK pledged Storm Shadow missiles from January.</li></ul></aside><a class="src" href="https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles" target="_blank" rel="noopener">france24.com + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2025/09/07/dse.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>Four companies want AI agents to share what they know</h3><p class="dek">The aim is to make switching agents easier.</p>
+        <details><summary>Read</summary><div class="body"><p>What if a new AI agent could use what you taught your old one? OpenAI, Nvidia, Microsoft and Notion, four companies backing an effort called &quot;Interoperable Context,&quot; say they will support standards for sharing skills, plugins and instructions between agents. They plan to develop standards where needed, so you could eventually try another agent without teaching it everything again.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>OpenAI, Nvidia, Microsoft and Notion back the effort.</li><li>The plan covers sharing skills, plugins and instructions.</li><li>The companies say they will adopt existing standards and develop new ones where needed.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Altman says US wants closer oversight of AI cryptography work</h3><p class="dek">Unreleased models found security weaknesses, but the NSA says there is no immediate widespread threat.</p>
+        <details><summary>Read</summary><div class="body"><p>AI models still unreleased have found weaknesses in systems that protect sensitive data. OpenAI and Anthropic disclosed this, prompting the US National Security Agency to urge security updates, though it says there is no immediate, widespread threat. OpenAI boss Sam Altman says the US government wants closer oversight of AI firms&#x27; cryptography work, the maths used to keep payments and private messages secure.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>OpenAI and Anthropic said unreleased models found security weaknesses.</li><li>The NSA urged security updates.</li><li>The NSA said there was no immediate, widespread threat.</li><li>Altman said the US government wants to oversee AI firms&#x27; cryptography work.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>State officials consider training based on Singapore&#x27;s experience</h3><p class="dek">The plan begins by asking what government employees need to learn.</p>
+        <details><summary>Read</summary><div class="body"><p>Government employees could get study tours to learn from Singapore&#x27;s administrative experience, but officials must first work out what training they need. Four district collectors met Singapore representatives in Vijayawada to discuss workshops, digital services and ways to improve public services. Their suggestions, along with needs gathered across departments, will feed a report before the government considers programmes tailored to employees&#x27; duties.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Four district collectors took part in the consultation.</li><li>Workshops, training programmes and study tours were discussed.</li><li>Training needs across departments will be gathered for a report.</li></ul></aside></details>
+        <a class="src" href="https://www.thehindu.com/news/national/andhra-pradesh/collectors-singapore-officials-discuss-special-training-programmes-for-government-employees/article71788035.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Senator questions Nvidia&#x27;s $25 million ballroom donation</h3><p class="dek">The larger donation came weeks before a China chip decision.</p>
+        <details><summary>Read</summary><div class="body"><p>Nvidia&#x27;s contribution to Trump&#x27;s White House ballroom grew fivefold, from $5 million to $25 million, in about three weeks. Five weeks after the added $20 million payment, Trump agreed to let Nvidia sell advanced AI chips to China, with 25% of the proceeds going to the US Treasury. Senator Richard Blumenthal asks whether the donation won Nvidia favorable treatment.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Nvidia initially committed $5 million, then added $20 million about three weeks later.</li><li>Trump approved sales of Nvidia&#x27;s H200 chips to China five weeks after the second payment.</li><li>The approval required 25% of the proceeds to go to the US Treasury.</li></ul></aside></details>
+        <a class="src" href="https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates" target="_blank" rel="noopener">theguardian.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Anthropic chief backs AI pause if China joins</h3><p class="dek">The catch is getting everyone to stop together.</p>
+        <details><summary>Read</summary><div class="body"><p>An AI boss backs a worldwide pause in AI development, but says it is very unlikely. Dario Amodei of Anthropic said neither his company nor the US AI industry should stop alone; any pause would have to include China and be verifiable. The puzzle is how rivals could slow down together and show that each had kept its word.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Amodei backs a global, verifiable pause if China takes part.</li><li>He opposes a pause by Anthropic or the US AI industry alone.</li><li>He said the chances of a lasting pause are very low.</li></ul></aside></details>
+        <a class="src" href="https://www.dawn.com/news/2049638/anthropic-boss-backs-global-ai-pause-if-china-included" target="_blank" rel="noopener">dawn.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%</h2>
+    <p class="dek accent">Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10% AP News</p>
+    <div class="body drop"><p>Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10% AP News</p></div><a class="src" href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQSm9VQm5vVkFyMm5KbDVUOFBueUIxUDlRa2w0ZUpzZkRDaG96MEl4clpYTnJyWU16VV8wNW11czJaeVRtb0dzOXpjeTIxOVV2cEZHdWRydVhVZlM5X05pbHAyYk5HTEtmaC1Bak5tb0c4OXpKT0FmQWVOQ1FYbHQyX0RZOGtOaXJFVHhfVllxWmVNZw?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo nophoto"><span>Crypto firms speed up post-quantum security plans</span></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>Dutch minister heads to US over proposed ASML curbs</h3><p class="dek">A US bill would press allies to tighten chip equipment export checks.</p>
+        <details><summary>Read</summary><div class="body"><p>A US bill could force a Dutch company to restrict what it sells to China. Dutch trade minister Sjoerd Sjoerdsma is heading to Washington on Wednesday to urge the US to drop the proposed Match Act. It would press US allies, particularly in Europe, to tighten checks on chipmaking equipment exports or face US restrictions themselves. That is why a Dutch minister is making the trip.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Sjoerdsma plans to travel to Washington on Wednesday.</li><li>The proposed Match Act would pressure US allies to strengthen export checks.</li><li>The bill could force ASML to restrict chipmaking equipment sales to China.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJoUTVMZmhUckY0VnAyWGxGRUlBeE9Qb044NUI1eHYwczF0QWtvcXRhejE0X1A0ZVlxX3RhVWRYdVdFamp4RG42WnY1MmE5V0dicThKMnVFT1RWN2lKQy01OXk2S3lxSGRHZnZveWNEUUQwczNMMUNUUmlHZWw4QXZYNVJMQnFhdHFnelQ2dVFxd25EaE1HY084TG5YZlpyOVk3RU85M3J5NkxfS2NUTU9YdlV0bnN3WDNUMnhWbHJpV3BqemtrbEFYS1c?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Next ECB president vows action if bond markets turn turbulent</h3><p class="dek">Pablo Hernández de Cos draws a line between calming markets and fighting inflation.</p>
+        <details><summary>Read</summary><div class="body"><p>Pablo Hernández de Cos, the next ECB president, says he would act decisively if bond markets turn turbulent. But he says the central bank&#x27;s fight against inflation must not be compromised by the financing needs of heavily indebted governments.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Pablo Hernández de Cos is the next ECB president.</li><li>He vows to act decisively in bond market turmoil.</li><li>He says governments&#x27; financing needs must not compromise the inflation fight.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>De Cos backs measured ECB tightening</h3><p class="dek">The ECB&#x27;s next boss sees inflation being pulled in opposite directions.</p>
+        <details><summary>Read</summary><div class="body"><p>De Cos, described as the ECB&#x27;s next boss, backs &#x27;measured&#x27; tightening. He also sees inflation being pulled in opposite directions, which leaves a question: how much tightening is measured?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The headline identifies de Cos as the ECB&#x27;s next boss.</li><li>He backs &#x27;measured&#x27; tightening.</li><li>He sees inflation being pulled in opposite directions.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUYtYlFVNFJFSFJHamoyUVVWZVRKUXRoaDBLRGxyRmsxMGFBMUxnOGVuM3RWQTdJWTJLWV9nSkFYdlNXaXRYZWpqbDFMRjFMU3M1cFlsU2NIMU1pRWVXS1VDTTFBa3J2Um02WllWeVdDRmVNZlo4TGlyXzJzc09uTGVYZ3A0Z1Q2aWZxZDdqQ25TRXVUMkI2aGllZlJabXlPd1E?oc=5" target="_blank" rel="noopener">Reuters ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Crypto firms speed up post-quantum security plans</h2>
+    <p class="dek accent">Coinbase, Binance and OKX are moving after an NSA warning.</p>
+    <div class="body drop"><p>An NSA warning has Coinbase, Binance and OKX speeding up plans for post-quantum cryptography. The puzzle is in the headline: it calls this a response to an AI security threat, but the available summary does not explain how the two are connected.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Coinbase, Binance and OKX are stepping up their plans.</li><li>The plans involve post-quantum cryptography.</li><li>The move follows an NSA warning.</li></ul></aside><a class="src" href="https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://media.nature.com/lw1200/magazine-assets/d41586-026-03967-3/d41586-026-03967-3_54058714.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>Nature&#x27;s 10 includes a full-time research error hunter</h3><p class="dek">Sholto David&#x27;s work shows why checking research matters.</p>
+        <details><summary>Read</summary><div class="body"><p>One of Nature&#x27;s 10 people who shaped science in 2026 hunts for mistakes in research papers. Since 2021, Sholto David has commented publicly on nearly 8,000 papers, several a day on average, leading to hundreds of corrections and retractions. His place on the list shows how checking published work can help science move forward.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Nature&#x27;s editors compile the annual list.</li><li>Sholto David has commented publicly on nearly 8,000 papers since 2021.</li><li>His work has led to hundreds of corrections and retractions.</li><li>He began searching for errors full time.</li></ul></aside></details>
+        <a class="src" href="https://www.nature.com/articles/d41586-026-03739-z" target="_blank" rel="noopener">nature.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Quantum physics has more in common with classical physics than it seems</h3><p class="dek">A shared mathematical language reveals the overlap.</p>
+        <details><summary>Read</summary><div class="body"><p>Even entanglement, one of quantum physics&#x27;s strangest features, can have approximate counterparts in classical physics under specific circumstances. Researchers found this by translating both theories into the same mathematical language, then comparing their rules. The gap is still real: for quantum objects, measuring position before momentum can give a different result from reversing the order. That is where the two theories part ways.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Researchers translated classical and quantum theories into the same mathematical language.</li><li>Entanglement can have approximate classical counterparts under specific circumstances.</li><li>The order of measurements matters for quantum objects.</li></ul></aside></details>
+        <a class="src" href="https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener">newscientist.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Five joys and four frustrations of a life in science</h2>
+    <p class="dek accent">Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03967-3 From the thrill of discovery to being asked whether they ‘have a second’, scientists around the world explain what makes thei</p>
+    <div class="body drop"><p>Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03967-3 From the thrill of discovery to being asked whether they ‘have a second’, scientists around the world explain what makes thei</p></div><a class="src" href="https://www.nature.com/articles/d41586-026-03967-3" target="_blank" rel="noopener">nature.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo"><img src="https://substackcdn.com/image/fetch/$s_!ox4z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd6cd17c-df93-4ee6-ad64-8c648a74eaa7_726x1024.webp" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>A chatbot can know Arabic and miss the manners</h3><p class="dek">Gulf exams are testing what chatbots understand about everyday life.</p>
+        <details><summary>Read</summary><div class="body"><p>A chatbot may define a majlis, the room where Arab families receive guests, yet stumble over where a visitor should sit. Gulf researchers are now testing everyday Arabic and customs: on one Emirati exam, a small local chatbot answered 82 of every 100 questions correctly, compared with 75 for a much larger Alibaba model. The scores help show what future chatbots need to learn.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The UAE, Qatar and Saudi Arabia have begun testing chatbots on Arabic and local customs.</li><li>A small local chatbot scored 82% on an Emirati test; Alibaba’s model scored 75%.</li><li>The test results are shaping what researchers build next.</li></ul></aside></details>
+        <a class="src" href="https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds" target="_blank" rel="noopener">restofworld.org ↗</a>
+      </article>
+      <article class="more">
+        <h3>An essay can hide a debt of understanding</h3><p class="dek">What a finished page no longer proves.</p>
+        <details><summary>Read</summary><div class="body"><p>An essay can look like proof that someone understands a subject, even when ChatGPT helped write it. In a preprint studying 54 mostly student essay writers, researchers found weaker recall of their work and lower EEG connectivity among those using ChatGPT. The worry is intellectual debt: a finished piece can suggest understanding even when its writer missed the work of building it.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The preprint studied 54 participants, mostly students.</li><li>Participants using ChatGPT showed weaker recall and lower EEG connectivity.</li><li>The article calls the gap between apparent and actual understanding intellectual debt.</li></ul></aside></details>
+        <a class="src" href="https://www.noemamag.com/intellectual-debt-after-generative-ai" target="_blank" rel="noopener">noemamag.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>AI&#x27;s $372 billion figure is an annual pace</h3><p class="dek">Two revenue figures reveal how fast AI sales are growing.</p>
+        <details><summary>Read</summary><div class="body"><p>AI revenue reached a $372 billion annual pace in November, four times its level a year earlier. Wait, how does that fit with the $212 billion the AI economy earned over the past twelve months? The larger figure extends November&#x27;s pace across a full year; the smaller counts what was actually earned, so the gap shows how quickly sales have grown.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The AI economy earned $212 billion over the past twelve months.</li><li>Its annualized revenue pace reached $372 billion in November.</li><li>That pace was four times its level a year earlier.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/monday-data-7-dec-2026" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>The NSA wants a switch to post-quantum cryptography</h2>
+    <p class="dek accent">A security warning asks a question: what happens when the maths protecting digital information becomes easier to solve?</p>
+    <div class="body drop"><p>The NSA has asked labs to pause cryptography research. It also wants its partners and vendors to switch to post-quantum cryptography. Why push for new protection while asking researchers to stop?</p><p>Cryptography is the maths that helps keep digital information private. Post-quantum cryptography is designed to resist attacks from quantum computers. But the warning in Azeem Azhar&#x27;s Sunday briefing is about AI as well.</p><p>Here is the uneasy part. Azhar says an earlier wave of internet trouble came from bad code in widely used systems. Code can be fixed. The newer worry, in his telling, is about the mathematical problems that encryption depends on.</p><p>Think of a lock whose design rests on a hard puzzle. A faulty part can be repaired. If the puzzle becomes easy to solve, the lock needs a different design. That is why Azhar says replacing the maths matters, even though the replacement will also be maths.</p><p>He argues that AI models are now, or soon will be, better than the best human cryptanalysts, the people who study how to break codes. He also says those models are cheaper and easier to copy. This is Azhar&#x27;s assessment of the risk.</p><p>So what is happening now? Eight firms, including Apple and OpenAI, backed the NSA guidance, according to the briefing. OpenAI and Anthropic issued a joint statement saying the risks are real and that they are locking down their systems.</p><p>HSBC, a bank, has put all its tech staff on cyber resilience until January. That means work to keep systems working through attacks or failures. The briefing does not say exactly what those staff are changing.</p><p>There is also an unexplained move in Bitcoin. Some old coins sit behind exposed public keys. On Thursday, 300 coins that had not moved for 17 years went to newer addresses that hide the keys. The briefing gives no reason for the move and does not establish that any key was cracked.</p><p>The question opened by the NSA&#x27;s two requests is still there: how quickly can the people who run digital systems replace the maths those systems trust?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The NSA wants partners and vendors to switch to post-quantum cryptography.</li><li>The NSA asked labs to pause cryptography research.</li><li>Eight firms, including Apple and OpenAI, backed the guidance.</li><li>Three hundred Bitcoin moved to addresses that hide their keys after 17 years of inactivity.</li></ul></aside><a class="src" href="https://www.exponentialview.co/p/ev-613" target="_blank" rel="noopener">exponentialview.co ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://daily.jstor.org/wp-content/uploads/2026/11/how_the_phone_book_taught_america_to_ask_for_answers_1050x700.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>A 1504 ruling made room for hidden faith</h3><p class="dek">How could Muslims in Spain keep a faith they could not safely show?</p>
+        <details><summary>Read</summary><div class="body"><p>A Muslim legal ruling from 1504 allowed persecuted Muslims in Spain to publicly act as Christians, even doing things Islam normally forbids when survival required it. Scholar Ahmad ibn Abi Jum&#x27;ah told them how to practice Islam in secret; a translation survives from 1564, 60 years later. His answer to the puzzle was that public acts need not reveal private belief.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Ahmad ibn Abi Jum&#x27;ah authored the 1504 ruling known as the Oran fatwa.</li><li>It permitted public conformity to Christianity when necessary to survive.</li><li>A translation survives from 1564.</li></ul></aside></details>
+        <a class="src" href="https://en.wikipedia.org/wiki/Ahmad_ibn_Abi_Jum&#x27;ah" target="_blank" rel="noopener">Wikipedia + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Why American Schools Always Look Like Something Else</h2>
+    <p class="dek accent">A collection of photographs and architectural plans shows how American schools have borrowed the forms—and ambitions—of the institutions around them. The post Why American Schools Always Look Like Som</p>
+    <div class="body drop"><p>A collection of photographs and architectural plans shows how American schools have borrowed the forms—and ambitions—of the institutions around them. The post Why American Schools Always Look Like Som</p></div><a class="src" href="https://daily.jstor.org/why-american-schools-always-look-like-something-else/" target="_blank" rel="noopener">daily.jstor.org + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&amp;quality=75&amp;format=auto" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>The Ukraine war and the quiet work of peace</h3><p class="dek">A headline makes a sharp claim about who understands the war; the available summary points to the treaties and diplomacy behind lasting peace.</p>
+        <details><summary>Read</summary><div class="body"><p>A network of treaties and diplomacy has helped stave off a third world war for almost a century. When it works, you may barely notice it. The Atlantic&#x27;s headline argues that Kushner and Witkoff do not understand the Ukraine war, while Putin does, but the available summary does not explain that claim.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The headline names Kushner, Witkoff and Putin.</li><li>It concerns the Ukraine war.</li><li>The summary credits diplomacy and treaties with helping stave off a third world war for almost a century.</li></ul></aside></details>
+        <a class="src" href="https://www.theatlantic.com/ideas/2026/12/kushner-witkoff-ukraine-negotiations/689662/?utm_source=feed" target="_blank" rel="noopener">theatlantic.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Programming began before code on screens</h2>
+    <p class="dek accent">As AI writes more software, the history of programming offers a way to see what people still do.</p>
+    <div class="body drop"><p>What does a programmer do when a computer can write the code? Samuel Arbesman got a small answer from his 10-year-old son. The boy sketched an idea for a game, they described it to an AI tool, and it produced something playable.</p><p>His son kept asking to play it after school. The sketches and the description mattered because the tool needed an idea to work from. But did Arbesman and his son program the game if neither had to write its code?</p><p>That question reaches beyond one household. In a survey of more than 30,000 technologists published in October 2026, about two in every three said they used AI coding assistants at work. Some developers now direct AI agents that write software, fix bugs and add features.</p><p>To see why this still looks like programming, go back before typing code was the usual way to do it. ENIAC, a digital computer built in the 1940s, had to be rewired for each task. Its instructions lived partly in the arrangement of cables.</p><p>Later, people fed computers punched cards or paper tape. Even the Altair 8800, launched in 1974, could be programmed with switches on its front if you had no keyboard or screen. The way people gave instructions kept changing.</p><p>Writing text in languages such as Python came later in that story. Those languages let programmers work without spelling out every machine instruction, though their rules are exacting. A missing symbol can stop a program from working.</p><p>Now AI can take a description and generate the text. That changes the work a person does, sometimes dramatically. Arbesman&#x27;s point is that programming has always meant carrying an idea into a machine and closing the gap between the result you wanted and the result you got.</p><p>That gap matters in the game story. The tool made something playable from the boy&#x27;s idea, and the boy returned to it regularly. Those facts tell us the tool produced a game he wanted to play; they do not tell us whether every detail matched his sketches.</p><p>So what does a programmer do when the computer writes the code? They still have to say what they want and find out what the computer actually made. That question was there when instructions ran through cables. It was there when Arbesman&#x27;s son asked to play his game again.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Arbesman and his 10-year-old son used an AI tool to make a playable game from the son&#x27;s sketches and their description.</li><li>A survey of more than 30,000 technologists published in October 2026 found that about two-thirds used AI coding assistants at work.</li><li>ENIAC, built in the 1940s, required rewiring for each task.</li><li>Without a keyboard or screen, the 1974 Altair 8800 could be programmed through front-panel switches.</li></ul></aside><a class="src" href="https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too" target="_blank" rel="noopener">aeon.co ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">What physics still cannot explain</h2><p class="dek accent">An open problem is a gap between what we observe and what our theories can explain or test.</p>
+  <div class="body drop"><p>Drop a glass and it breaks. You never see the pieces leap back together. Why does time seem to run in one direction? Physicists call that the arrow of time, and it remains an open problem.</p><p>An open problem can take two forms. Sometimes a theory cannot explain an observation. Sometimes someone has proposed an explanation, but there is no experiment yet that can test it. Either way, the question tells physicists exactly where their knowledge runs out.</p><p>You can see how these questions change over time in one list. In 1984, Barry Simon set out 15 open problems about quantum operators. About 5 had been solved by 2000, leaving about 10. &quot;Open&quot; describes the state of a question, not a permanent label.</p><p>An older example shows what a solution can do. In 1900, Lord Kelvin named two problems in classical physics: missing evidence for the aether and a failed prediction about how solids hold heat. Within a decade, special relativity and quantum mechanics had resolved them.</p><p>Today&#x27;s questions include the mass of neutrinos and the nature of dark matter and dark energy. The arrow of time is another. Each asks for an explanation of something our current theories leave unsettled.</p><p>Then there is a deeper gap. The Standard Model, which describes particles, does not fit with general relativity, which describes gravity. Both break down under extreme conditions, including the Big Bang and the centers of black holes beyond their event horizons. So what would a theory need to explain to bring them together?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Open problems can be theoretical or experimental.</li><li>About 5 of Simon&#x27;s 15 problems from 1984 had been solved by 2000.</li><li>Kelvin&#x27;s two problems from 1900 were resolved within a decade.</li><li>The Standard Model and general relativity are incompatible under extreme conditions.</li></ul></aside><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/shorts/M4TIZYqHaPs" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/M4TIZYqHaPs?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video questions support for Israel over Gaza bombing claim</h3><p>The title makes a numerical claim that the supplied material does not verify.</p><span>KAY Rated ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=-nw0zXxzdNM" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/-nw0zXxzdNM?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Building an AI startup and trying to sell it</h3><p>A video about starting an AI business and attempting a sale.</p><span>Harkirat Singh ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=yH5FMMFDtOQ" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/yH5FMMFDtOQ?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>A video frames Zionism and Judaism as a threat to Israel</h3><p>The title contrasts a conflict over ideas with the threat from Iran.</p><span>KAY Rated ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/pMOV05c1_jo" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/pMOV05c1_jo?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Malaysia sends 1,450 people back to war-torn Myanmar</h3><p>The latest deportation brings the total returned under a bilateral agreement to 2,926.</p><span>South China Morning Post ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://www.bbc.co.uk/sport/football/articles/cw1mdk953ln9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Is this the end for Wales&#x27; &#x27;golden generation&#x27;?</a><span>feeds.bbci.co.uk</span></li><li><a href="https://www.espn.com/soccer/story/_/id/50714379/mls-conference-semifinals-final-four-mls-cup" target="_blank" rel="noopener">Conference semifinal talking points: Final four on the verge of first MLS Cup</a><span>espn.com</span></li><li><a href="https://www.espn.com/college-football/story/_/id/50702058/cfp-2026-final-committee-ranking-bracket" target="_blank" rel="noopener">CFP committee releases its final ranking and bracket</a><span>espn.com</span></li><li><a href="https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">VAR dominates narrative in cup final dress rehearsal</a><span>feeds.bbci.co.uk</span></li><li><a href="https://www.aljazeera.com/video/newsfeed/2026/12/7/whats-the-endgame-for-manchester-city-and-the-premier-league?traffic_source=rss" target="_blank" rel="noopener">What’s the endgame for Manchester City and the Premier League?</a><span>aljazeera.com</span></li></ul></div>
+</section>
+<section class="page plain" id="p15" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">The rules behind the headlines</h2><p class="dek accent">The loudest moments in the news often reveal arrangements that have been under strain for much longer.</p>
+  <div class="body drop"><p>A government can be announced before it has the votes to govern. Eisenkot&#x27;s coalition still faces a confidence vote. That gap between saying and doing runs through today&#x27;s news. Who gets to speak for a group, spend for a person, or promise that a system will keep working? The answer often lives in rules you only notice when they are tested.</p><p>Take trust. JPMorgan is discussing purchases by AI agents using customers&#x27; cards. A card works because it carries your permission to pay. Give some of that permission to software, and an old question comes back in a new form: how much choice did you hand over, and how would anyone know when it went too far?</p><p>Then there is time. Bangladesh is seeking a Ganges deal before its treaty expires on 12 December. The NSA is urging a move to post-quantum cryptography. These are different kinds of protection, but both make you ask how long a safeguard can last. An agreement has to be renewed. A security method has to keep working as the tools used against it change.</p><p>A headline gives you the instant when something becomes visible: an announcement, a warning, a deal being sought. The process began earlier and will keep going after the alert fades. That is why the world can feel as if it changes overnight, while the real action is the slow checking of permission, support, and durability. When you read a headline, which quiet arrangement made that event possible, and how long can it hold?</p></div></article>
+</section></main>
+<nav class="archive"><a href="../2026-12-07/index.html">← Yesterday</a><span>2026-12-08</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
