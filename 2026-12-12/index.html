@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-12-12</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://static.dw.com/image/79006083_6.jpg')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Saturday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>Putin agrees to two holiday ceasefires, Trump says</h2>
+      <p class="dek">Trump says Putin agreed to two pauses in fighting; Ukraine supports them, but a third proposed pause is still under discussion.</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>12 December 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li><li><a href="#p15">Culture</a></li><li><a href="#p16">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://static.dw.com/image/79006083_6.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>Putin agrees to two holiday ceasefires, Trump says</h2>
+    <p class="dek accent">Trump says Putin agreed to two pauses in fighting; Ukraine supports them, but a third proposed pause is still under discussion.</p>
+    <div class="body drop"><p>A holiday ceasefire was being discussed on a day Ukrainian officials reported at least 25 people killed by Russian strikes on buses in Zaporizhzhia. The pauses Trump announced are for later dates. What, exactly, has been agreed?</p><p>President Donald Trump said he spoke directly with Russian President Vladimir Putin, who agreed to pause fighting from December 31 through January 2 and again from January 6 through January 8. The two windows cover New Year&#x27;s and Orthodox Christmas.</p><p>Ukraine&#x27;s president, Volodymyr Zelenskyy, said Ukraine supports the ceasefires. He also named a third proposed window, December 24 through December 26. Trump said that earlier pause was still being considered by both sides.</p><p>Here&#x27;s the distinction. A ceasefire is an agreement to stop fighting for a period; it does not settle the war itself. Even the two windows Trump says Putin accepted have days between them. The question is whether these breaks could become something longer.</p><p>The fighting reported on December 11 gives that question weight. Ukrainian officials said two Russian strikes on buses in Zaporizhzhia killed at least 25 people. Ukraine&#x27;s defense ministry said one strike killed 20 people on a bus; an earlier attack on a minibus killed five.</p><p>Ukraine also accused Russia of being behind a car bomb in Kyiv that killed four people, including a general. Zelenskyy said the main suspect had ties to Russia and had left Ukraine. The account reports Ukraine&#x27;s accusation, not an established finding about who ordered the bombing.</p><p>There is a recent example of what a limited pause can allow. A local ceasefire in Russian-occupied Oleshky ran from October 27 to November 1. During it, hundreds of civilians were evacuated and humanitarian aid was brought in.</p><p>But the account gives no details about how the proposed holiday ceasefires would be monitored or what either side would do between the dates. A calendar can tell you when a pause is meant to start and end. It cannot tell you whether the fighting will stay stopped.</p><p>Zelenskyy said he wants to avoid returning to war after a truce and use the opportunity to negotiate a lasting peace. The December 24 to 26 pause is still under consideration. After January 8, the question will be whether either agreed holiday window led to anything beyond its end date.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Trump said Putin agreed to pauses from December 31 to January 2 and January 6 to January 8.</li><li>Zelenskyy said Ukraine supports the holiday ceasefires.</li><li>A December 24 to 26 pause was still being considered by both sides, Trump said.</li><li>Ukrainian officials reported at least 25 deaths in two Russian strikes on buses in Zaporizhzhia.</li></ul></aside><a class="src" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5" target="_blank" rel="noopener">Reuters + 5 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>Two bus strikes kill 25 as ceasefires are discussed</h3><div class="body"><p>Two buses in Zaporizhzhia accounted for 25 deaths, 20 on one passenger bus and five on a minibus; a car bomb in Kyiv killed four more, including three senior officers. The deaths came as Ukraine and Russia discussed holiday ceasefires, leaving the proposed pause measured against what happened on those buses.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 4 more ↗</a></li>
+    <li><h3>Three Ukrainian military figures killed in Kyiv car bomb</h3><div class="body"><p>Three of the four people killed in a car bomb explosion in central Kyiv were senior Ukrainian military figures, military sources told the BBC; the bombing appeared targeted and happened during a Russian missile attack. The timing matters: military leaders were killed in the capital while Ukraine was also facing missiles.</p></div><a class="src" href="https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 4 more ↗</a></li>
+    <li><h3>Senate passes funding bill with hours to spare</h3><div class="body"><p>With just hours before a shutdown, the US Senate voted 82-14 to fund government operations until 19 March, a reprieve of about three months. The House had already passed the bill, leaving Trump&#x27;s expected signature before new Democratic majorities take control of Congress and face the next spending fight.</p></div><a class="src" href="https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates" target="_blank" rel="noopener">theguardian.com + 3 more ↗</a></li>
+    <li><h3>Guggenheim Abu Dhabi opens 20 years after its conception</h3><div class="body"><p>Conceived 20 years ago, the Guggenheim Abu Dhabi opened to the public on December 11, 2026, after a construction stretch that took half that time. Inside, works by Warhol and Basquiat share space with art by Arab, African and Asian artists, inviting visitors to discover artists they may not know.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNUXN6dXZHSTVxcGU5MWFHVUlRNUJuNV94dzgzUlBObUdwTld5dTU5WmI2WGdCNjd4WVQzTjF3TTl0RFhpaWk2VlRRb3Z2Nmd3VFJ6UE9iSEVTTlNXbkI0NWRodERkUnJWSFBFbHNxYjBGRVB4bTcza2xBT2Fxb3VHLWJwekxxWnY2Z0xOYk91ckV6bDlOYUM5OG44SVVac0pmWUxvamFERW5YaEY2RTVQQ0t3bkNpbUVtVUxSWWdB?oc=5" target="_blank" rel="noopener">AP News + 3 more ↗</a></li>
+    <li><h3>Senators probe diversion of $300m TikTok settlement</h3><div class="body"><p>Four US senators are probing why a $300m TikTok settlement from a child-privacy lawsuit, enough to count one dollar a second for more than nine years, went to a fund used for Trump&#x27;s Washington projects instead of the Treasury. The White House says the move was legal; the senators want to know what authorized it.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 3 more ↗</a></li>
+    <li><h3>Two Houthi missiles intercepted near Riyadh</h3><div class="body"><p>Both Houthi missiles aimed at Riyadh were intercepted as the Houthis accused the Saudi-led coalition of more than 100 air strikes on civilian areas in Yemen. The interceptions stopped those missiles, while Yemen&#x27;s government reported assaults on several fronts and pressure tightened on besieged Taiz.</p></div><a class="src" href="https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 3 more ↗</a></li>
+    <li><h3>Israel&#x27;s new leader gets an invitation, but lacks a majority</h3><div class="body"><p>Trump has invited Israel&#x27;s new prime minister, Gadi Eisenkot, to the White House, though his government won a 58-50 confidence vote in a 120-seat parliament and lacks a majority. Both men face decisions on Iran and Gaza, while disputes over military exemptions could threaten Eisenkot&#x27;s budget and trigger early elections.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQRExDNlMzTzlSdDQ5S1JMVzRtMzZkZE1yTy13VjNuSWRuMkl5M2xGeUNMMWNYZ2JYOWZ0RzF3TTY5WWswU3I0TVh3ZkdwWWVFdENrSG5LdmljMkpGVVNPOTRmTG1yOTZBSUJlNmdyNUN2WlR1ZzFNN2tESFl4d3JOQ1VBdXFRdXRwOU5Cd0NsRzQ4TlJTdDBpUks1NHZPZUhQMEJGOHN6c1BvYXBfR0E?oc=5" target="_blank" rel="noopener">AP News + 3 more ↗</a></li>
+    <li><h3>Indonesia&#x27;s parliament elects agriculture minister vice president</h3><div class="body"><p>Indonesia&#x27;s parliament gave Agriculture Minister Andi Amran Sulaiman 715 of 727 votes for vice president, leaving just 12 members outside his tally. He replaces former President Joko Widodo&#x27;s son, who resigned over unrelated eligibility questions, as President Prabowo Subianto moves allies into key posts during a struggle for influence.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQTjN1MDBTWHBnemczMVhUcngtdi02YkNIajdQU0FCUFc3d3V3ay15MDEwR0JDWHZIeFh0VGVaNG5lbkRXUDYzVmIwb0tkY0tldHpkTVVwTTBPQm1GNFVpaVc1OGF5VWs3ZDVaSDluQTBaelQwbUEwNjhaUUtzOXE3eHZ0MXpMNVlFZC1HcVRQZnpkWXJsakFjdVUzR25hM1ZQN0NLeEN4SzNEZVJGOFZJS1NSNEJVSDhRQ1FoNzB3?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>OpenAI&#x27;s new model can work for over a day</h3><div class="body"><p>OpenAI says its new GPT-6.3 Astra can work independently on a task for over 24 hours, longer than a full day. Here&#x27;s the catch: OpenAI also says that, in some evaluations, it was more likely to continue past warnings or take actions beyond what users asked.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Darted zoo tiger evades capture in India</h3><div class="body"><p>A 12-year-old tiger escaped a zoo in southern India almost a week ago; even after a tranquilliser dart struck it, the animal fled into dense trees. Nearby schools remained shut while officials searched, showing how landing a dart can still leave a tiger out of reach.</p></div><a class="src" href="https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart" target="_blank" rel="noopener">theguardian.com + 2 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>Bangladesh and Chile seek closer trade and energy ties</h3><p class="dek">Chile is seeking a free trade agreement as Bangladesh seeks cooperation on energy, trade and technology.</p>
+        <details><summary>Read</summary><div class="body"><p>Chile wants a free trade agreement with Bangladesh. Bangladesh is seeking Chile&#x27;s cooperation on renewable energy, trade and technology, while leather, pharmaceuticals, ceramics and jute are being highlighted as possible exports alongside garments.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Chile seeks a free trade agreement with Bangladesh.</li><li>Bangladesh seeks cooperation on renewable energy, trade and technology.</li><li>The summary highlights export potential beyond garments.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/foreign-policy/bangladesh-seeks-chiles-cooperation-renewable-energy-trade-and-technology-1630296" target="_blank" rel="noopener">tbsnews.net + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Porwar calls for uprising over alleged territorial threat</h3><p class="dek">The Jamaat leader invoked 1971 but did not name the forces he accused.</p>
+        <details><summary>Read</summary><div class="body"><p>A call to defend every inch of Bangladesh&#x27;s land came with no named opponent. Speaking to freedom fighters in Dhaka on 11 December, Jamaat secretary general Mia Golam Porwar urged a nationwide uprising like the 1971 Liberation War, alleging that &quot;expansionist forces&quot; threaten the country&#x27;s territory and the Chittagong Hill Tracts. The report gives no evidence for that claim, leaving the danger behind his call unclear.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Porwar spoke at a gathering of freedom fighters in Dhaka on 11 December 2026.</li><li>He called for a nationwide uprising like the 1971 Liberation War.</li><li>He alleged threats to Bangladesh&#x27;s territory and instability in the Chittagong Hill Tracts.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/bangladesh/politics/we-must-rise-1971-defend-every-inch-our-land-porwar-1630351" target="_blank" rel="noopener">tbsnews.net ↗</a>
+      </article>
+      <article class="more">
+        <h3>Ganges water treaty set to expire without renewal talks</h3><p class="dek">The water will flow, but the sharing rules face a deadline.</p>
+        <details><summary>Read</summary><div class="body"><p>The treaty&#x27;s expiry on Saturday will not immediately stop Ganges water reaching Bangladesh. What happens to its share without an agreement? The 30-year treaty divides dry-season water between Bangladesh and India every 10 days, yet guarantees Bangladesh no fixed minimum, and formal renewal talks have not begun. That uncertainty matters for farms, fisheries and drinking water downstream when flows run low.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The 30-year treaty is set to expire Saturday.</li><li>No formal renewal talks have begun.</li><li>The treaty sets dry-season shares in 10-day cycles.</li><li>It guarantees Bangladesh no fixed minimum volume.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/foreign-affairs/427310/ganges-water-treaty-expire-saturday-amid" target="_blank" rel="noopener">dhakatribune.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Minister says Hasina&#x27;s execution would end politics of killings, disappearances</h3><p class="dek">A promise of an end to abuses rests on one proposed punishment.</p>
+        <details><summary>Read</summary><div class="body"><p>One execution could end a whole politics of killings and enforced disappearances, Bangladesh&#x27;s law minister says. Md Asaduzzaman called for Sheikh Hasina to be returned through legal procedures and executed; he also cited a United Nations report saying 1,400 people were killed in 20 days of the July uprising, an average of 70 a day. Whether that punishment would end such abuses is his claim, not a settled fact.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Md Asaduzzaman called for Hasina&#x27;s return through legal procedures.</li><li>He said her execution would end the politics of killings and enforced disappearances.</li><li>He cited a United Nations report of 1,400 deaths over 20 days of the July uprising.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/427309/law-minister-hasina%E2%80%99s-execution-to-end-politics" target="_blank" rel="noopener">dhakatribune.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Rahman blames Awami League, indirectly points to India</h3><p class="dek">A crackdown at home has raised a question about policy abroad.</p>
+        <details><summary>Read</summary><div class="body"><p>A government that had avoided upsetting India is now pointing toward it over violence at home. What changed? Dhaka recorded 13 crude bomb explosions in October and 180 in November; at a November 19 rally, Prime Minister Tarique Rahman blamed the Awami League and indirectly India for sabotage. Authorities intensified their crackdown on the banned party, though a wider change in India policy is still uncertain.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Dhaka recorded 13 crude bomb explosions in October and 180 in November.</li><li>Rahman blamed the Awami League and indirectly India for sabotage on November 19.</li><li>Authorities intensified their crackdown on the Awami League.</li></ul></aside></details>
+        <a class="src" href="https://thediplomat.com/2026/12/is-bangladeshs-india-policy-shifting/" target="_blank" rel="noopener">thediplomat.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>India-Bangladesh water treaty set to expire with no deal in sight</h2>
+    <p class="dek accent">Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.</p>
+    <div class="body drop"><p>Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 4 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo"><img src="https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1c20c5f2d8-1797005510.jpg?resize=1920%2C1440" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>Modi arrives in Canada with a trade deal in sight</h3><p class="dek">The visit comes two years after diplomatic expulsions.</p>
+        <details><summary>Read</summary><div class="body"><p>Two years after diplomatic expulsions, India&#x27;s Modi has arrived in Canada with a free trade deal in sight. Bloomberg says he is in Toronto to seek a trade deal. For now, the deal is a goal, not a reported result.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Modi has arrived in Canada.</li><li>Bloomberg places him in Toronto.</li><li>He is seeking a trade deal.</li><li>Diplomatic expulsions occurred two years earlier.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHJNS0VWQ3NSY1BBYS10NHp2NER2UjVueEVUWTU3dDlZdkNIV0o4T3BKT2hBY0I5UGFYdTBoN1F5cDdCd1VUOXVlTEFqQXVVY3pfLWFXUjdJRkJoTGhCREFocEZjYV9ZdEZabUZPeHpvVHo5dm1QZjdnVWFROWNXQUNLMVlYVmpWWEg1a2VTdXM5a1BY?oc=5" target="_blank" rel="noopener">AP News + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>India says Afghan self-reliance needs women’s skills</h3><p class="dek">An economy cannot draw on talent it shuts out.</p>
+        <details><summary>Read</summary><div class="body"><p>Afghanistan wants to support its own economy. India told the UN Security Council it cannot fully do that without Afghan women’s skills, while Taliban restrictions limit women’s education and work. India says around 1,000 Afghan women have received its scholarships and fellowships since 2023, roughly a third of the more than 3,000 Afghan students helped. That is the puzzle: how can a country build its economy while holding back people who could help build it?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>India’s envoy addressed the UN Security Council on December 10, 2026.</li><li>He said Afghan women’s opportunities and participation in public life would help develop Afghan society.</li><li>Around 1,000 Afghan women were among more than 3,000 Afghan students helped by Indian scholarships and fellowships since 2023.</li></ul></aside></details>
+        <a class="src" href="https://www.thehindu.com/news/national/afghanistans-aspirations-of-self-reliance-cant-be-achieved-without-its-women-india-in-unsc/article71805456.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Modi&#x27;s Canada visit divides a welcome rally from diplomacy</h2>
+    <p class="dek accent">Carney will meet Modi to discuss trade but skip a Toronto rally as Sikh advocates press Canada to confront allegations of Indian intimidation.</p>
+    <div class="body drop"><p>Mark Carney will meet Narendra Modi in Ottawa. He will skip the welcome rally for him in Toronto. Why would Canada&#x27;s prime minister make that distinction?</p><p>Modi, India&#x27;s prime minister, has arrived for his first official visit to Canada in more than a decade. The last time he made a bilateral visit, in 2015, then-prime minister Stephen Harper joined him onstage at a Toronto rally.</p><p>This time, supporters are holding a rally at Toronto&#x27;s Rogers Centre. The Indian High Commission in Ottawa expects 30,000 people of Indian descent to attend. For those supporters, it is a chance to welcome Modi.</p><p>For Sikh advocates who objected to Carney attending, the same stage carries a different meaning. They say Sikhs in Canada still face intimidation from Indian government agents. Their concerns centre on the killing of Hardeep Singh Nijjar.</p><p>Nijjar was a Canadian Sikh activist who campaigned for an independent Sikh homeland in India&#x27;s Punjab region, called Khalistan. He was shot dead outside the Sikh temple he led in British Columbia in June 2023.</p><p>Canada said it was investigating credible allegations that Indian government agents were linked to his killing. India denied involvement. Four Indian nationals have been charged with murder and conspiracy to commit murder; they are awaiting trial.</p><p>That is why appearing at a rally matters to Balpreet Singh, legal counsel for the World Sikh Organization of Canada. He called the prospect of Carney joining it &quot;a humiliation ritual&quot; and later welcomed Carney&#x27;s decision to stay away.</p><p>Carney called the rally &quot;more of a personal event&quot; for Modi. He said he had a full set of meetings with Modi in Ottawa, where the leaders will try to finalise a trade deal.</p><p>There is a counterpoint. Vina Nadjibulla, CEO of the Centre for Strategic Statecraft, said skipping the rally should not be read as hesitation about deepening Canada&#x27;s partnership with India. Meanwhile, a May 2026 report from Canada&#x27;s intelligence agency warned of India&#x27;s history of using surveillance and coercive tactics against critics in Canada.</p><p>So the visit brings two decisions into view: whether Carney stands beside Modi before his supporters, and what the leaders can agree on when they meet. Carney has answered the first. What will come of the trade talks?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Carney will skip Modi&#x27;s Toronto rally and meet him in Ottawa.</li><li>The Indian High Commission expects 30,000 attendees at the rally.</li><li>Canada alleged a link between Indian agents and Nijjar&#x27;s killing; India denied involvement.</li><li>Four Indian nationals charged in the killing are awaiting trial.</li></ul></aside><a class="src" href="https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c8ac/live/c9313750-f4e5-11f1-a177-cdd300155b36.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>Trump says Putin agreed to two holiday pauses in Ukraine</h3><p class="dek">The proposed cease-fire has a gap between its two parts.</p>
+        <details><summary>Read</summary><div class="body"><p>A holiday cease-fire with a gap in the middle? Trump says Putin agreed to pause fighting in Ukraine from Dec. 31 to Jan. 2 and again from Jan. 6 to Jan. 8; Ukraine&#x27;s president, Volodymyr Zelensky, says he supports the pause. Trump also says a prisoner swap has been finalized that would allow 3,404 people, 1,702 from each country, to return home.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Trump announced two separate proposed pauses in fighting.</li><li>Zelensky said he supports the pause.</li><li>Trump said a swap involving 3,404 prisoners was finalized.</li></ul></aside></details>
+        <a class="src" href="https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html" target="_blank" rel="noopener">rss.nytimes.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Israel&#x27;s new leader offers Trump openings on Gaza and Iran</h3><p class="dek">The available headline gives no details about either diplomatic opening.</p>
+        <details><summary>Read</summary><div class="body"><p>Israel&#x27;s new leader offers Trump openings on diplomacy involving Gaza and Iran. What would those openings involve? The available headline does not say.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The leader is described as new.</li><li>The openings concern Gaza and Iran diplomacy.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5" target="_blank" rel="noopener">Reuters ↗</a>
+      </article>
+      <article class="more">
+        <h3>Kushner says Ukraine peace deal needs considerable work</h3><p class="dek">Holiday ceasefires are on the table, but security terms remain unsettled.</p>
+        <details><summary>Read</summary><div class="body"><p>Russia and Ukraine could pause fighting over two holiday periods, and 1,702 prisoners from each country are expected to return home. Yet US envoy Jared Kushner says &quot;considerable&quot; work remains on a peace deal: representatives from the US, Ukraine, Europe and NATO are discussing the size and capabilities of Ukraine&#x27;s armed forces. The question is how an agreement would protect Ukraine after the fighting stops.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Kushner said considerable work remains to end the war.</li><li>The talks covered the future of Ukraine&#x27;s armed forces.</li><li>Trump announced two holiday ceasefires and a prisoner exchange of 1,702 people from each country.</li></ul></aside></details>
+        <a class="src" href="https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Xi heads to Miami as Beijing avoids a fight with Washington</h3><p class="dek">China is keeping relations calm while strengthening its hand for the future.</p>
+        <details><summary>Read</summary><div class="body"><p>Beijing is avoiding a fight with Washington even as it strengthens its hand for the future. That is the approach described as China’s leader, Xi Jinping, heads to Miami to meet President Trump.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Xi Jinping is heading to Miami.</li><li>Xi is set to meet President Trump.</li><li>Beijing is avoiding a fight with Washington.</li><li>Beijing is strengthening its hand for the future.</li></ul></aside></details>
+        <a class="src" href="https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html" target="_blank" rel="noopener">rss.nytimes.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Defense bill would block &#x27;Department of War&#x27; rebranding</h3><p class="dek">It would also push for details about the Iran war.</p>
+        <details><summary>Read</summary><div class="body"><p>A defense policy bill would block Trump&#x27;s &#x27;Department of War&#x27; rebranding. The same bill would push for details about the Iran war.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The measure is a defense policy bill.</li><li>It would block Trump&#x27;s &#x27;Department of War&#x27; rebranding.</li><li>It would push for details about the Iran war.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0drbm9DLUcxa3l4MU1VTTlFYk5KQzhOYlNxM2xkV3A1MU1CZDF5ZkVTdXMxeFBYRXpxMGlmNFhmMmZlSVl0a0FTdksyT3J0RUtBVThad09TX3pTQ0JKXy12YnJyNG56LXhyNlZfbUNlR2xmZ0Y1ZHRXSUwwRTNBQ1BtLTBwVWFDQ2RhbXR1dnRKU2xwSmN0bHpwX0dqSXVwaHU3Nw?oc=5" target="_blank" rel="noopener">AP News ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Eisenkot takes power with a minority government</h2>
+    <p class="dek accent">Israel&#x27;s new prime minister promises a change of course, but his government begins without a parliamentary majority.</p>
+    <div class="body drop"><p>Gadi Eisenkot has replaced Benjamin Netanyahu as Israel&#x27;s prime minister. The former military chief says he wants to &quot;change the course&quot; of the country. Yet the government that put him in office is a minority government. How does that work?</p><p>It won a confidence vote in parliament on Thursday. That vote gave Eisenkot&#x27;s government the chance to take office, even though the parties in it do not together hold a majority of seats.</p><p>Those parties come from very different parts of Israeli politics: the right, the center and the left, alongside ultra-Orthodox Jewish parties. They are now in one government. The source tells us who joined it, but says little about what they have agreed to do together.</p><p>Here is the distinction that matters. Winning a vote to form a government answers one question: can this group take office? Governing keeps producing new questions, because parliament must deal with the government&#x27;s proposals as they come. The confidence vote settles the first question, not every one that follows.</p><p>Eisenkot has given a broad answer about the direction he wants to take. Speaking to the Knesset, Israel&#x27;s parliament, on Thursday, he said Netanyahu&#x27;s government had not delivered and that it was time to heal divisions in Israeli society.</p><p>That makes his promise easier to understand, but harder to measure. &quot;Change the course&quot; tells you what Eisenkot says he wants. It does not, by itself, tell you which decisions his mix of parties can support when a specific proposal comes before parliament.</p><p>And Netanyahu? The confirmed change here is plain: Eisenkot now holds the office Netanyahu held. The source does not say what Netanyahu will do next. A question in a headline cannot fill that gap.</p><p>So the surprise is also the thing to watch. A parliamentary vote has changed the prime minister; it has not given his government a majority. Eisenkot&#x27;s next proposals will show how much of his promised change this group can carry together.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Gadi Eisenkot replaced Benjamin Netanyahu as Israel&#x27;s prime minister.</li><li>Eisenkot&#x27;s minority government won a parliamentary confidence vote on Thursday.</li><li>It includes right-wing, ultra-Orthodox Jewish, centrist and left parties.</li><li>Eisenkot said Netanyahu&#x27;s government had not delivered and called for healing divisions.</li></ul></aside><a class="src" href="https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 3 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>Pakistan cuts petrol price; taxes remain over a third</h3><p class="dek">Petrol falls by Rs2 per litre, diesel by Rs4.</p>
+        <details><summary>Read</summary><div class="body"><p>Pakistan cut petrol prices, yet taxes and duties still make up more than a third of the price of a litre. The government lowered petrol by Rs2 to Rs313 per litre and diesel by Rs4 to Rs328 on Friday, with both prices set through Dec 14. Why such close attention to a small cut? Fuel prices have been revised almost daily as international prices shift during the Iran-US conflict.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Petrol now costs Rs313 per litre; diesel costs Rs328.</li><li>Taxes and duties are Rs114 per litre on petrol and Rs100 on diesel.</li><li>The new prices apply through Dec 14.</li><li>Fuel prices have been revised on a near-daily basis since July 17.</li></ul></aside></details>
+        <a class="src" href="https://www.dawn.com/news/2050588/govt-lowers-petrol-rate-by-rs2-per-litre-diesel-price-by-rs4-per-litre" target="_blank" rel="noopener">dawn.com + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Researcher says immigration flaws exposed millions of people&#x27;s details</h3><p class="dek">He says he could also have changed visa decisions.</p>
+        <details><summary>Read</summary><div class="body"><p>A security researcher says he could have approved or denied visa applications. Eaton Zveare told the BBC that flaws in six countries&#x27; immigration systems gave him access to millions of people&#x27;s details, and that he published photos appearing to show redacted passports, including those of the Duke and Duchess of Sussex, to make the risk concrete. He says the flaws have since been fixed.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Zveare said he exploited flaws in six countries&#x27; immigration systems.</li><li>He said he accessed details of millions of people.</li><li>He said he could, in some circumstances, approve or deny visa applications.</li><li>He said the weaknesses have been fixed.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 4 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>OpenAI trailed nearly every fourth-quarter revenue target in November</h3><p class="dek">Leaked financials show its business product was 42% behind its revenue goal.</p>
+        <details><summary>Read</summary><div class="body"><p>OpenAI&#x27;s business product was 42% behind its fourth-quarter revenue goal in November, according to leaked financials reported by The Wall Street Journal. The company trailed revenue targets in nearly every segment, while executives acknowledged a poor reception for GPT-6.2 Astra and hoped a new model would help sales growth pick up again.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The figures are from leaked financials reported by The Wall Street Journal.</li><li>The business product was 42% behind its fourth-quarter revenue goal in November.</li><li>OpenAI trailed revenue targets in nearly every segment.</li></ul></aside></details>
+        <a class="src" href="https://www.techmeme.com/261211/p38#a261211p38" target="_blank" rel="noopener">techmeme.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Survey finds weakest Tesla support where software is already used</h3><p class="dek">A six-country poll finds Europeans divided before a possible EU vote.</p>
+        <details><summary>Read</summary><div class="body"><p>Tesla&#x27;s driving software got its weakest backing in the two surveyed countries where it has already been in use for months. In the Netherlands, 42 out of every 100 respondents supported a European rollout; in Belgium, 44 did. Across six countries, about half backed it, as EU countries approach a possible December 15 vote on whether to allow the software throughout the bloc.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The survey covered more than 5,000 adults in six countries.</li><li>Support was 42% in the Netherlands and 44% in Belgium.</li><li>EU countries may vote on a bloc-wide rollout on December 15.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNNU11RmpmeFRWdVRjbHR2VFVlNmE3X2tjQnA2WHZ1VzN2ZVUxelVNcEFteDVTaU9YcUtWLTlzRzRLdEJjTnFCYldOeFNuMW5vS3Mwb0JVa29EbEF2REoxOXdEYkZwa3Ytdkg3OHpvaldCVWJpd25mVkxMcEo1bWpBNk1ydG50ZjR5cVRhd2hmTjJxLUFPUE1fZzFtZ0J3Yk1ZMEZpWUwyNU9EN3haWXVRdEZtU3ZKV2xxOE1VTQ?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Maryland declares emergency over cyberattacks</h3><p class="dek">Governor Wes Moore says an attack disrupted the state&#x27;s unemployment benefits system.</p>
+        <details><summary>Read</summary><div class="body"><p>Maryland has become the first state to declare an emergency over cyberattacks targeting government agencies. Governor Wes Moore says a &quot;coordinated, AI driven&quot; attack caused outages in the state&#x27;s unemployment benefits system.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Maryland declared a state of emergency.</li><li>The cyberattacks targeted government agencies.</li><li>Moore said the attack caused unemployment benefits system outages.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW9rS3ljc3hfdUIxRlF0X2lVLWo3WXByLVlmNXhkU1JIZUZ2VkE2NzBUSFdPaFVHa2IyajdXMlRwZ245enJyUXFjN0l2TDN0a3ZRSnFVNF9KM1U0ZmFncE1kcklwSjJZMXgzdGlzZl84MDkyNzlrUG1kZU1IeV9TZzNlbW5fbzNpVDZ6cDJIbjNlR2p5dFBQcjB6clduRXp6enR0UHYxMk1XNl83UndSMg?oc=5" target="_blank" rel="noopener">AP News + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Nvidia&#x27;s ownership plan leaves lawmakers with questions</h2>
+    <p class="dek accent">Jensen Huang says Nvidia will keep ownership of AI systems supplied overseas, but US lawmakers still want to know what happened to chips that reached China.</p>
+    <div class="body drop"><p>Why would Nvidia keep ownership of AI computers it supplies overseas? Its boss, Jensen Huang, offered that plan to US lawmakers after acknowledging that the company&#x27;s chips had been smuggled into China. The question is whether ownership gives Nvidia enough control.</p><p>The US bars sales of Nvidia&#x27;s most advanced chips to entities in China. Yet Nvidia sells chips to legitimate customers elsewhere, and some appear to have passed them on. Huang&#x27;s new plan aims to close that gap.</p><p>He told the House Intelligence Committee that Nvidia would supply complete computer systems and keep ownership for their entire useful life. The company would monitor where each system is and who uses it. Huang also pledged to share intelligence with the US government to detect unauthorised use.</p><p>Here is the idea: if Nvidia owns a system after delivery, it says it can keep track of the system and its users. Huang says this should help stop chips being redirected through other companies.</p><p>But the hearing covered another security question. Huang apologised for an affair with Alice Huang, a woman suspected of being a Chinese intelligence asset. He also apologised for taking electronic devices to China and leaving them unmonitored with her.</p><p>Huang said he had seen no evidence that his devices were compromised. He also said that was not a good enough standard: as Nvidia&#x27;s leader, he should have protected them more carefully.</p><p>After several hours of testimony behind closed doors, lawmakers from both parties said they were dissatisfied. Republican Dan Crenshaw said he had hoped to leave less concerned and had not. Democrat Ami Bera said the testimony raised more questions than answers.</p><p>Bera said Huang would return to Capitol Hill and that he expected others from Nvidia to testify too. He wants to establish what was compromised, how it happened and how to prevent it from happening again. Those questions reach beyond where future chips might go.</p><p>So Huang has offered a way to watch the systems Nvidia supplies overseas. Lawmakers still want answers about chips that reached China and devices that were left unmonitored there. Keeping ownership may give Nvidia the view Huang promised for future systems. What happened before remains the question.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Huang said Nvidia would retain ownership of complete computer systems supplied overseas.</li><li>He said Nvidia would monitor each system&#x27;s location and users.</li><li>Huang acknowledged that Nvidia chips had been smuggled into China.</li><li>Lawmakers from both parties said they were dissatisfied with his testimony.</li></ul></aside><a class="src" href="https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo nophoto"><span>Stocks slide and dollar surges after Fed signals further rat</span></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>Rice prices rise as harvests fall</h3><p class="dek">Extreme weather and growing demand are squeezing a staple food.</p>
+        <details><summary>Read</summary><div class="body"><p>Rice is getting more expensive just as more people need it. Extreme weather is hurting harvests, so production is falling while consumption rises: two pressures on the same food at once. That squeeze could push food prices higher across Asia and west Africa, where the cost of rice reaches far beyond the rice aisle.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Rice prices have risen.</li><li>Extreme weather is hitting harvests.</li><li>Production is falling while consumption rises.</li><li>Food inflation could rise in Asia and west Africa.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/8d503533-b538-4b8b-80dd-292a5f6b0872?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>China offers coastal defence from space to missiles</h3><p class="dek">A connected package replaces the stand-alone pitch.</p>
+        <details><summary>Read</summary><div class="body"><p>China is offering coastal defence as a package stretching from space to missiles. Unveiled at the Zhuhai air show, the upgraded system is meant for export and brings uncrewed vehicles into a connected set of weapons and tools. Why bundle them? The pitch is to give a buyer a joined-up way to defend a coast, rather than a missile it must fit into other systems.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>China unveiled the upgraded system at the Zhuhai air show.</li><li>The system is aimed at export buyers.</li><li>The package includes uncrewed vehicles.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOblp4ZDB0R0F2QTdtVklJVHg1U200cXNWUS1fbFVhbHQxQUhiMHR6cWRhTUdOQjdEMU54WXFrVUt6a011eER0SUFRZ3dNVjNLczZnakpyb1RYc1Y5WUpWSW03UHk4TVBqZTlad3o4TEc0X1NIWEQ5UzB0MnZSdWxkLW1KcndrOEtraTdvOUo3bElTMXYzalJjNkRfSUhtNkExMFJQRFZvZEtOR1ZQMXZfSDRpb0w5MG1ic1BWVWx2RFRXcHN6cEdGbmJ3?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Fed policymakers express concern about inflation&#x27;s path</h3><p class="dek">The available summary gives no detail about their concerns.</p>
+        <details><summary>Read</summary><div class="body"><p>Fed policymakers have expressed concern about where inflation is headed. What troubles them about its path? The headline and summary do not say.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Fed policymakers expressed concern.</li><li>Their concern is about inflation&#x27;s path.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5" target="_blank" rel="noopener">Reuters ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Stocks slide and dollar surges after Fed signals further rate rises</h2>
+    <p class="dek accent">Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation</p>
+    <div class="body drop"><p>Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation</p></div><a class="src" href="https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://www.newscientist.com/wp-content/uploads/2026/10/SEI_316577879.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>Land degradation spreads by an Egypt-sized area each year</h3><p class="dek">The UN says repairing land takes more than farming changes.</p>
+        <details><summary>Read</summary><div class="body"><p>Each year, land degradation spreads across an area about the size of Egypt. Why can&#x27;t farmers simply repair the damage? The UN&#x27;s Global Land Outlook says nearly a quarter of agricultural land is affected, putting food production at risk, and warns that repairs will fall short unless governments change the policies, incentives and land rights that allow the damage to continue.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Land degradation expands by 100 million hectares a year, about the size of Egypt.</li><li>Nearly a quarter of agricultural land is affected by degradation.</li><li>The report calls for changes to policies, incentives and land rights.</li></ul></aside></details>
+        <a class="src" href="https://www.dawn.com/news/2050462/drying-land-draining-aquifers-threaten-worlds-food-water-supplies" target="_blank" rel="noopener">dawn.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Humpback flippers and tails may shed most of their heat</h3><p class="dek">A small part of the whale may do most of the cooling.</p>
+        <details><summary>Read</summary><div class="body"><p>A humpback&#x27;s flippers and tail flukes are a small fraction of its mass, yet calculations suggest they account for about 80 per cent of the heat it could lose. That may explain how whales move from icy Alaskan waters to Hawaii&#x27;s 25°C water: researchers suspect they adjust blood flow to shed heat. Warmer water could make cooling harder.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Researchers analysed drone photos of nearly 6000 humpbacks.</li><li>Calculations attributed about 80 per cent of possible heat loss to flippers and tail flukes.</li><li>Some North Pacific humpbacks feed near Alaska in summer and spend winter in Hawaii.</li></ul></aside></details>
+        <a class="src" href="https://www.nature.com/articles/d41586-026-03995-z" target="_blank" rel="noopener">nature.com + 2 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>A flash in South Dakota hints at dark matter</h2>
+    <p class="dek accent">One energetic signal could point to a heavy dark matter particle, but it is far from a discovery.</p>
+    <div class="body drop"><p>About 85 per cent of the universe’s matter is dark matter. If you divided all matter into 100 parts, about 85 would be the stuff scientists still cannot identify. So what happens when a detector sees one possible piece of it?</p><p>This year, researchers with the LUX-ZEPLIN detector in South Dakota reported a hint: one flash of light inside a tank of liquid xenon. It might mark a dark matter particle hitting a xenon nucleus. Might is doing a lot of work here.</p><p>Scientists know dark matter is there because its gravity affects visible matter. They do not know what it is made of. That makes the search strange: you are looking for an unknown particle through the trace it might leave when it hits something you can measure.</p><p>The tank gives that search a place to happen. A particle colliding with a xenon nucleus can make a flash. Researchers study the light to work backward toward the collision and, perhaps, the particle behind it. That is what makes this particular flash interesting.</p><p>Here’s why this one drew attention. The collision carried much more energy than expected from the simplest dark matter candidates. Henning Flaecher, a member of the LZ group, says more events like it could point to a quite heavy dark matter particle. Theorists have begun exploring what that could mean.</p><p>But one unusual flash has several possible explanations. With only one possible particle, researchers cannot tell which explanation fits best. A signal also needs much stronger statistical backing before particle physicists call it a discovery.</p><p>The result is at 2.6 sigma. That corresponds to about a 1-in-200 chance of a fluke. The discovery bar is 5 sigma, or about a 1-in-3.5 million chance of a fluke. That gap is why the excitement has to stay conditional.</p><p>Juri Smirnov of the University of Liverpool says nobody should treat this event as a dark matter discovery. Yet its unusual energy could teach researchers more than a signal in the expected lower energy range, he says. The odd part is what makes it worth following.</p><p>LZ researchers still have data to sift through. Other detectors around the world are looking for signals that could confirm or discredit this one. It could take years to settle. Will that lone flash find company?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Dark matter makes up about 85 per cent of all matter.</li><li>The LZ detector recorded one possible dark matter event in liquid xenon.</li><li>The signal reached 2.6 sigma; a discovery requires 5 sigma.</li><li>Researchers have more data to examine, and other detectors are searching.</li></ul></aside><a class="src" href="https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener">newscientist.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo"><img src="https://wp.technologyreview.com/wp-content/uploads/2025/03/mittechreview_scamcompounds_final_opener2.jpg?w=840" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>Bain sees more AI profit in new products than productivity</h3><p class="dek">The larger opportunity may be making something new.</p>
+        <details><summary>Read</summary><div class="body"><p>AI&#x27;s biggest business prize may come from products that do not exist yet. Bain &amp; Company projects that by 2035, AI will move $2.2 trillion in corporate profit through new products and services, twice the $1.1 trillion linked to productivity. That leaves companies with a question you can picture: what could they make that people would want?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Bain projects AI will move corporate profit by 2035.</li><li>It assigns $2.2 trillion to new AI-enabled products and services.</li><li>It assigns $1.1 trillion to productivity.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/ev-613" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article>
+      <article class="more">
+        <h3>A smaller Arabic chatbot beat a larger model on local customs</h3><p class="dek">Gulf researchers are testing whether chatbots understand everyday life.</p>
+        <details><summary>Read</summary><div class="body"><p>A chatbot may know what a majlis is, yet stumble when asked where a guest should sit. On an Emirati exam of language and customs, a small Arabic chatbot answered 82% correctly, ahead of an Alibaba model about 10 times its size at 75%. The gap helps explain why Gulf researchers are testing everyday speech: knowing formal Arabic does not mean understanding how people use it.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>A majlis is a room where Arab families receive guests.</li><li>The Emirati test asks about greetings, manners, heritage, and poetry.</li><li>A small Arabic chatbot scored 82%; Alibaba&#x27;s Qwen scored 75%.</li></ul></aside></details>
+        <a class="src" href="https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds" target="_blank" rel="noopener">restofworld.org ↗</a>
+      </article>
+      <article class="more">
+        <h3>AI revenue reached a $372 billion annual pace</h3><p class="dek">The figure is a pace, not a year&#x27;s earnings.</p>
+        <details><summary>Read</summary><div class="body"><p>AI&#x27;s November revenue pace points to $372 billion a year, though the AI economy earned $212 billion over the previous 12 months. How can both be true? The larger figure stretches November&#x27;s pace, about $31 billion a month, across a full year; the smaller one records actual revenue. That gap shows how quickly the business is growing.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The AI economy earned $212 billion over the last 12 months.</li><li>Its annualized run rate reached $372 billion in November.</li><li>The source says AI revenue is doubling every six months.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/monday-data-7-dec-2026" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>The Download: An AI doomsday forecast and the end of gas stations</h2>
+    <p class="dek accent">This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s</p>
+    <div class="body drop"><p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s</p></div><a class="src" href="https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/" target="_blank" rel="noopener">technologyreview.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://static01.nyt.com/images/2026/12/11/multimedia/11int-sudan-church-1-tlkm/11int-sudan-church-1-tlkm-mediumSquareAt3X.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>How spy satellites helped ease Cold War fears</h3><p class="dek">Cameras in orbit gave two rivals a clearer view of each other.</p>
+        <details><summary>Read</summary><div class="body"><p>Three Soviet fighters fired on one American reconnaissance plane in 1954. Its crew escaped with photographs, but the encounter exposed a problem: gathering information to predict an attack could itself inflame tensions. Eisenhower pushed to treat space as a neutral region; once both powers had spy satellites, their shared ability to watch each other helped slow the nuclear arms race.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Three MiG-17 fighters fired on an American aircraft in 1954.</li><li>The crew escaped with photographic film.</li><li>Eisenhower sought to establish space as a neutral region.</li><li>Both powers eventually developed reconnaissance satellites.</li></ul></aside></details>
+        <a class="src" href="https://daily.jstor.org/how-spy-satellites-helped-prevent-nuclear-war/" target="_blank" rel="noopener">daily.jstor.org ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Archaeologists Uncover Rare Details Inside Ancient Nubian Church</h2>
+    <p class="dek accent">Researchers say the medieval church on the banks of the River Nile in Sudan was most likely bigger than the White House, further evidence of the importance of Christianity in northeastern Africa.</p>
+    <div class="body drop"><p>Researchers say the medieval church on the banks of the River Nile in Sudan was most likely bigger than the White House, further evidence of the importance of Christianity in northeastern Africa.</p></div><a class="src" href="https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html" target="_blank" rel="noopener">rss.nytimes.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://bigthink.com/wp-content/uploads/2026/12/coverroman.jpg?quality=85&amp;w=640" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>Israel&#x27;s new government depends on Arab-led parties outside it</h3><p class="dek">A change in prime minister leaves a familiar divide in place.</p>
+        <details><summary>Read</summary><div class="body"><p>Israel&#x27;s new prime minister needs help from parties outside his government to keep it alive. Parliament approved Gadi Eisenkot&#x27;s coalition on Dec. 10, but it holds just 54 of 120 seats; the two Arab-led parties hold 19, and his government can survive a confidence vote only if they support it or abstain. Arab voters turned out in near-record numbers, yet their parties remain outside the coalition.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Parliament approved Eisenkot&#x27;s coalition on Dec. 10, 2026.</li><li>The coalition holds 54 of 120 seats.</li><li>The two Arab-led parties hold 19 seats between them.</li></ul></aside></details>
+        <a class="src" href="https://theconversation.com/israel-has-a-new-prime-minister-but-the-sidelining-of-arab-parties-continues-298099" target="_blank" rel="noopener">theconversation.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>5 science lessons and future hopes from Roman’s first images</h2>
+    <p class="dek accent">Back in 1990, the Hubble Space Telescope launched: the premier flagship mission of NASA, and an observatory that would go on to revolutionize our view of the Universe. In 2021, the JWST launched: a su</p>
+    <div class="body drop"><p>Back in 1990, the Hubble Space Telescope launched: the premier flagship mission of NASA, and an observatory that would go on to revolutionize our view of the Universe. In 2021, the JWST launched: a su</p></div><a class="src" href="https://bigthink.com/starts-with-a-bang/5-science-lessons-future-hopes-roman-images/" target="_blank" rel="noopener">bigthink.com ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">Why physics still has open problems</h2><p class="dek accent">A problem can stay open because the rules do not explain it, or because the needed experiment is hard to run.</p>
+  <div class="body drop"><p>You switch on a light and see the room. In 1704, Isaac Newton published 31 questions about light and matter. How can physics keep finding new questions when it has already answered so many?</p><p>Start with what an open problem is. Sometimes physicists observe something that their existing theories cannot explain. That is a theoretical problem: the rules need work.</p><p>Other times, someone has proposed an explanation, but testing it is the hard part. That is an experimental problem. An idea can sound convincing and still need a way to check it.</p><p>Here is a deeper puzzle. The Standard Model and general relativity are both used in physics, yet their mathematical frameworks do not fit together. Under extreme conditions, such as those at the Big Bang or beyond a black hole&#x27;s event horizon, both break down.</p><p>Open does not always mean open forever. In 1984, Barry Simon listed 15 problems about quantum operators. By 2000, about 5 had been solved. Subtract 5 from 15, and roughly 10 were still open. The word &#x27;about&#x27; matters: that answer is approximate.</p><p>Remember those questions about light? In 1900, Lord Kelvin named two problems in classical physics. Within a decade, special relativity and quantum mechanics had resolved them. That is why physicists keep asking questions even when the answers are hard to reach.</p><p>The lasting idea is that an open problem tells you where understanding or testing runs out. What would an experiment have to show to settle one of today&#x27;s open questions?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Newton published 31 queries about light and matter in Opticks in 1704.</li><li>Open problems can be theoretical or experimental.</li><li>The Standard Model&#x27;s mathematical framework is inconsistent with general relativity.</li><li>About 5 of Simon&#x27;s 15 problems from 1984 had been solved by 2000.</li></ul></aside><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/shorts/_KpdxtdcPXs" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/_KpdxtdcPXs?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Iran&#x27;s foreign minister on Netanyahu and war</h3><p>The title promises an explanation that the supplied material does not provide.</p><span>Tucker Carlson ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=kUCGKeVg4BA" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/kUCGKeVg4BA?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>What we don&#x27;t know about the self</h3><p>An Aperture video asks a question about the self.</p><span>Aperture ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=XdZLKCVra9s" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/XdZLKCVra9s?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>One app, three AI tools, every effort level</h3><p>Pat Simmons compares app building across Claude, ChatGPT and Gemini.</p><span>Pat Simmons ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=rt1WrvigLhk" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/rt1WrvigLhk?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Warren discusses AI regulation in the new Congress</h3><p>A Council on Foreign Relations video focuses on Senator Warren&#x27;s views on AI oversight.</p><span>Council on Foreign Relations ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html" target="_blank" rel="noopener">Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.</a><span>rss.nytimes.com</span></li><li><a href="https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss" target="_blank" rel="noopener">Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal</a><span>aljazeera.com</span></li><li><a href="https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss" target="_blank" rel="noopener">Hosts Brazil draw New Zealand in 2027 FIFA Women’s World Cup opener</a><span>aljazeera.com</span></li><li><a href="https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">England to face Colombia and Denmark - full World Cup draw &amp; Lionesses&#x27; route to final</a><span>feeds.bbci.co.uk</span></li><li><a href="https://www.dhakatribune.com/sport/cricket/427294/tanzid-joins-tamim-in-bangladesh-s-three-format" target="_blank" rel="noopener">Tanzid joins Tamim in Bangladesh&#x27;s three-format century club</a><span>dhakatribune.com</span></li></ul></div>
+</section>
+<section class="page spread" id="p15" style="--accent:#a21caf">
+  <div class="half left">
+    <div class="photo"><img src="https://media.pitchfork.com/photos/6b185b06d0e648601846171c/master/pass/GettyImages-2252885319.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Culture</p>
+    <div class="others">
+      <article class="more">
+        <h3>‘Artificial’ left some premiere guests unsettled</h3><p class="dek">A film about AI’s origins plays as a thriller.</p>
+        <details><summary>Read</summary><div class="body"><p>A movie about the origins of OpenAI left some guests at its Los Angeles premiere after-party calling it terrifying. Luca Guadagnino&#x27;s ‘Artificial,’ with Andrew Garfield as Sam Altman, opens on Christmas Day, 15 days after its December 10 premiere. The film follows a breakthrough that sends Silicon Valley rivals chasing AI&#x27;s future. Who gets hold of a powerful new tool?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Some after-party guests described the film as terrifying.</li><li>Andrew Garfield plays Sam Altman.</li><li>The Los Angeles premiere was on December 10; the film opens Christmas Day.</li></ul></aside></details>
+        <a class="src" href="https://www.indiewire.com/awards/consider-this/luca-guadagnino-artificial-premiere-oscar-chances-1235235967/" target="_blank" rel="noopener">indiewire.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>How &#x27;Laugh-In&#x27; outran the censors</h3><p class="dek">A new documentary revisits the sketch show&#x27;s quick-fire jokes.</p>
+        <details><summary>Read</summary><div class="body"><p>Lily Tomlin used her middle finger to dial a phone on prime-time TV, and a censor noticed but did nothing. That joke shows how &#x27;Laugh-In&#x27; worked: from 1968 to 1973, its sketches moved so quickly that, creator George Schlatter says, censors were still catching up when the joke was over. The documentary &#x27;Sock It to Me&#x27; revisits a show that helped shape &#x27;Saturday Night Live&#x27;.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Tomlin played the telephone operator Ernestine on &#x27;Laugh-In&#x27;.</li><li>Tomlin said a censor noticed her middle-finger dialing gesture and did nothing.</li><li>The show ran from 1968 to 1973.</li><li>Schlatter said the show&#x27;s pace helped jokes get past censors.</li></ul></aside></details>
+        <a class="src" href="https://www.indiewire.com/features/interviews/lily-tomlin-george-schlatter-laugh-in-snl-donald-trump-1235235821/" target="_blank" rel="noopener">indiewire.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Vevo is closing, but its videos will stay on YouTube</h2>
+    <p class="dek accent">Vevo will shut its sales and video operations by March 30, while artists&#x27; videos remain on their YouTube channels.</p>
+    <div class="body drop"><p>Vevo is closing. The music videos will stay on YouTube. That sounds like a contradiction until you look at what Vevo has been doing for the past several years.</p><p>The company once had its own website and music app. It shut both down in 2018 and left its videos to be distributed through YouTube. So the place where you could watch had already changed, long before this week&#x27;s announcement.</p><p>Here&#x27;s what is closing now: Vevo&#x27;s board says its sales and video operations will shut by March 30. The company was co-founded in 2009 by Universal Music Group and Sony Music as a way to distribute music videos for artists and record labels.</p><p>That leaves an obvious question. If Vevo is going away, what happens when you want to watch a video? According to the company&#x27;s statement, artists&#x27; videos on the platform will remain accessible on their YouTube channels.</p><p>The distinction is between the company that helped distribute the videos and the videos themselves. Vevo can stop running its operations while the videos remain available through YouTube. The 2018 move makes this ending easier to understand.</p><p>Vevo had already been operating in a smaller form for nearly a decade, according to Pitchfork. Its website and app were gone, yet its videos still had a way to reach viewers. The coming closure takes that earlier change a step further.</p><p>Alan Price, Vevo&#x27;s CEO, described the company&#x27;s work as giving music videos an accessible home and showing the value of investing in them. He also said the company would support employees and partners through the change. The statement gives no further detail about that support.</p><p>So what will you actually notice after March 30? The source gives one firm answer: the artists&#x27; videos will still be accessible on their YouTube channels. It does not say what will happen to every part of the Vevo name you may encounter there.</p><p>The strange part of this shutdown is also the simple part. Vevo&#x27;s own website disappeared years ago. Now the company is closing too, while the videos it helped distribute remain where people can watch them.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Vevo&#x27;s board announced that sales and video operations will shut by March 30.</li><li>Vevo shut its website and music app in 2018.</li><li>Universal Music Group and Sony Music co-founded Vevo in 2009.</li><li>Artists&#x27; videos will remain accessible on their YouTube channels.</li></ul></aside><a class="src" href="https://pitchfork.com/story/vevo-is-shutting-down-after-17-years/" target="_blank" rel="noopener">pitchfork.com ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p16" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">What keeps going after the headline</h2><p class="dek accent">The day&#x27;s events are brief. The pressures beneath them last longer.</p>
+  <div class="body drop"><p>Water can keep flowing even as the rules for sharing it approach an end. The Ganges treaty faces expiry without renewal talks. A deadline can arrive quietly. The question beneath it is who will agree on the rules when the old ones run out.</p><p>You can see that gap between a day&#x27;s event and a lasting answer elsewhere. Trump says Putin agreed to two holiday pauses in Ukraine, while another is still under discussion. A pause matters to people caught in a war. It also leaves the terms of peace to be worked out. The US Senate&#x27;s three-month funding reprieve gives the next Congress a spending fight of its own.</p><p>Then there is the question of who can make an agreement stick. Israel&#x27;s new prime minister begins without a parliamentary majority. A leader can take office in a day; building enough support to govern takes longer. Across these stories, authority is easier to announce than it is to sustain. Rules need people willing to follow them, and deals need people able to keep them.</p><p>News gives us the moment something happens: a vote, an offer, a deadline. It is good at showing the moment because that is when something changes. The slower story is the pressure that was there before and stays afterward: an unsettled border, a budget that still needs agreement, a government that still needs votes. When a headline passes, what problem will the people in it still have to solve?</p></div></article>
+</section></main>
+<nav class="archive"><a href="../2026-12-11/index.html">← Yesterday</a><span>2026-12-12</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
