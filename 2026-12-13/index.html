@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-12-13</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7892x5261+0+0/resize/7892x5261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Ff3%2F545cf03b433cba69004895810640%2Fgettyimages-2308807486.jpg')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Sunday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>The Women&#x27;s World Cup draw is in, but equal pay questions simmer</h2>
+      <p class="dek">The Women&#x27;s World Cup draw is in, but equal pay questions simmer Reuters</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>13 December 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li><li><a href="#p15">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7892x5261+0+0/resize/7892x5261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Ff3%2F545cf03b433cba69004895810640%2Fgettyimages-2308807486.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>The Women&#x27;s World Cup draw is in, but equal pay questions simmer</h2>
+    <p class="dek accent">The Women&#x27;s World Cup draw is in, but equal pay questions simmer Reuters</p>
+    <div class="body drop"><p>The Women&#x27;s World Cup draw is in, but equal pay questions simmer Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EZnZqQkRwRkpLRmhuejNlMWlKaXVtbnljLXZmWlpBVlB3S215Z21xOWVLNEhvOWlMa2drd3hXWEtFQ0RjMHNqb3pGdkx3TElhcFZlYXJPcDgwUGJxcThqQ1V3bzVPZ1k?oc=5" target="_blank" rel="noopener">Reuters + 4 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>Serbia factory blasts kill at least 11, injure 1,772</h3><div class="body"><p>More than 10 detonations shook the area around a Serbian explosives factory in 15 minutes, with seismic activity equivalent to a magnitude 2.8 earthquake. At least 11 people died and 1,772 were injured, while about 95% of Barič&#x27;s residents were evacuated as authorities investigated the cause.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a></li>
+    <li><h3>Gaza baby delivered alive after strike kills parents</h3><div class="body"><p>Doctors in Gaza delivered a baby alive after an Israeli air strike killed his mother, Rawya Abu Musa, a mother of eight, and her husband; shrapnel injured the baby too, leaving him in critical condition. Their deaths came as fresh strikes under Israel&#x27;s new prime minister shattered Palestinians&#x27; cautious hopes for a change.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a></li>
+    <li><h3>India and Canada agree on trade pact</h3><div class="body"><p>India says its new trade pact with Canada would give duty-free access to 97.7% of its exports, covering nearly all the value of goods it sells there. Both countries still need legal checks and approvals, so the wider access Indian exporters have been promised has yet to begin.</p></div><a class="src" href="https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html" target="_blank" rel="noopener">rss.nytimes.com + 4 more ↗</a></li>
+    <li><h3>Houthi agency says at least 55 killed in Yemen strike</h3><div class="body"><p>Saudi air strikes killed at least 55 people at a detention facility in northern Yemen, more than twice the 27 reported injured, a Houthi-run agency says. The deaths show the human cost of an escalating exchange: Houthi attacks on Saudi territory and Saudi air strikes in Yemen.</p></div><a class="src" href="https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html" target="_blank" rel="noopener">rss.nytimes.com + 4 more ↗</a></li>
+    <li><h3>Gunman wearing swastika armor kills one outside Milwaukee mosque</h3><div class="body"><p>A gunman wearing body armor marked with a swastika killed one person and injured another outside a Milwaukee mosque. An armed bystander shot the 19-year-old suspect, who later died in hospital, and police say the attack targeted the Muslim community on the day people gather for Friday prayers.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5" target="_blank" rel="noopener">Reuters + 4 more ↗</a></li>
+    <li><h3>Germans protest election of far-right state premier</h3><div class="body"><p>A far-right politician became a German state premier for the first time since the Nazi era, after the AfD&#x27;s Ulrich Siegmund won a vote in Saxony-Anhalt&#x27;s state assembly. Campact counted 130,000 protesters across more than 40 cities, showing how one state&#x27;s decision has drawn a nationwide response.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 4 more ↗</a></li>
+    <li><h3>More than 10 blasts hit a Serbian town in 15 minutes</h3><div class="body"><p>More than 10 detonations hit Barič in 15 minutes after an explosives factory blast, killing at least 11 people and injuring more than 1,770. The factory director said the first blast apparently struck stored explosives and set off a chain reaction; officials ordered the town evacuated while they investigate the cause.</p></div><a class="src" href="https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates" target="_blank" rel="noopener">theguardian.com + 3 more ↗</a></li>
+    <li><h3>Trump signs bill that funds government for three months</h3><div class="body"><p>The Senate approved the bill 82 to 14, nearly six yes votes for each no, yet it keeps most of the US government funded for only three months. Trump signed it before federal funding expired, averting a partial shutdown and moving the next major budget deadline to March.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 3 more ↗</a></li>
+    <li><h3>Judge rejects juror bias claim in Boston bombing case</h3><div class="body"><p>Posts by two jurors raised questions about Dzhokhar Tsarnaev&#x27;s death sentence for the 2013 Boston Marathon bombing, which killed three people and injured hundreds. A federal judge found neither juror had disqualifying bias, so the sentence stands; disqualifying them would have required a new penalty trial.</p></div><a class="src" href="https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors" target="_blank" rel="noopener">theguardian.com + 3 more ↗</a></li>
+    <li><h3>Bangladesh Air Force shoots down unidentified object</h3><div class="body"><p>ISPR said Bangladesh&#x27;s Air Force shot down an unidentified object at 22,000 feet, roughly four miles up, without disclosing where it came from or where it was shot down. The unknown origin matters after Bangladesh protested to India over nine earlier objects it called drones, a claim India denied.</p></div><a class="src" href="https://www.dhakatribune.com/bangladesh/427375/ispr-air-force-shoots-down-unidentified-object-at" target="_blank" rel="noopener">dhakatribune.com + 8 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2025/05/13/tbs_0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>Ganges treaty expires, leaving dry-season water shares unsettled</h3><p class="dek">The river keeps flowing, but the sharing formula is gone.</p>
+        <details><summary>Read</summary><div class="body"><p>The Ganges will keep flowing into Bangladesh even though its 30-year water-sharing treaty with India expired on 12 December. What disappears is the agreed formula for dividing water at Farakka from January to May, a five-month stretch that includes April, when flows are historically lowest. The next sharing period begins on 1 January 2027, with no replacement agreement in place.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The Bangladesh–India treaty expired on 12 December without a replacement.</li><li>It set a formula for sharing available water at Farakka.</li><li>The next annual sharing period would normally begin on 1 January 2027.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/explainer/ganges-treaty-expires-what-happens-now-1631191" target="_blank" rel="noopener">tbsnews.net + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>RadNet says cyber incidents may have exposed patient data, disrupted some services</h3><p class="dek">RadNet says cyber incidents may have exposed patient data, disrupted some services Reuters</p>
+        <details><summary>Read</summary><div class="body"><p>RadNet says cyber incidents may have exposed patient data, disrupted some services Reuters</p></div></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMUc4RWhYT1E2enpENmVfc1YxV2RjbTJXaUltdkx0Zml0MWtHX0JnMS1rVkZOTUxFaENxZkJ6d2ExazV5ZE1ZTkVZemw2NVhKVHBnMEEtT3doODd5V2VhaWpMNmVwanVNa1FCR0F5Q1dlWFk4Y05uMEJPaGhSNDFQbFBuRnRwQk9lNXN1M194Vk1xak5ndXJXSHN4dEo5M1BqUEZIN2IxRW1CR2M4eWJhdjhFWXFCSURPUjJpVnUzM2tINlk?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Police sent 63 home after Comilla drive detained 243</h3><p class="dek">The 48-hour sweep ended differently for those detained.</p>
+        <details><summary>Read</summary><div class="body"><p>Sixty-three people detained in a 48-hour police drive across Comilla were sent home after officers found no evidence of criminal involvement, according to police. The drive involved all 18 district stations and detained 243 people, including 41 Awami League members; police said legal action was taken against 180 after checking their alleged involvement in crimes. Being detained in a sweep did not mean everyone faced legal action.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Police detained 243 people during a 48-hour drive across Comilla.</li><li>The detainees included 41 Awami League members.</li><li>Police said legal action was taken against 180 people.</li><li>Police said 63 were returned to their families after no evidence of criminal involvement was found.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/nation/427306/41-al-men-among-243-detained-in-48-hour-crackdown" target="_blank" rel="noopener">dhakatribune.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Bangladeshi inventor fined after homemade plane crash</h3><p class="dek">The aircraft crashed into power lines, according to the available headlines.</p>
+        <details><summary>Read</summary><div class="body"><p>A homemade plane crashed into power lines. A Bangladeshi inventor was fined 14,000 taka afterward, but the available headlines do not say what caused the crash.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>A homemade plane crashed into power lines.</li><li>A Bangladeshi inventor was fined.</li><li>Moneycontrol reported the fine as 14,000 taka.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUWZZUlY3WGxxaE9zc2RFZEtuclp2cHZrT0o4SXJVeGt3angtdTdnVjRhbWVVMnI0RmgwTUhEdGhjQnp2ZU9YRUY1aGU0UlpYTTFUd1p3QjlnVHBSZzVCcldEV0FVS19mdkRzRHB5WWNMa1VGTjBSaTdXN2pQM2JLYzhIczJOSGJIaWZHd0V6OUNOV1gwUG5meWJMQ1RNMEM4YW5jU0RsVjllckJ0aDZYSFBhTFBnbm1nYm9GMV94Ni1PVC1QVGVSckhrcHZ3YUlPSGtXRG02YWlpQW50emtyUTBuR2_SAeoBQVVfeXFMT0JXU0I1cU1KTkQ4QXVlVUxvdERvVm1BMTkyZjJLbnAzcHlNcUd0Z3B1ZEpkdUxGRWlPbjl5V1ZQUkc5dmNlbXd0QWRkYU50cUoxQ2hsellDOE5zYzBMcUNPMWF1c2l2a3VOUDcyUTNBMVJ6QWdMNUhyNUdSZExGQkpJckIzVnhSSGhoQUU4WFh0b0tweGt0M0NQUlBYLU9sbDN0aWRjUlh5OXdGaVBOclY3aGtCRW1zVkg4RG9Yak9jc0R0VjBpM0ZtUmx1Z2pGcG1Td2pkVmVYU2lERHVYN19uamtPZUZjSXRB?oc=5" target="_blank" rel="noopener">The Times of India + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Ferreira scores maiden century before Bangladesh T20 rainout</h3><p class="dek">South Africa reached 215, but rain denied Bangladesh a chase.</p>
+        <details><summary>Read</summary><div class="body"><p>Donovan Ferreira reached his first T20 international hundred in 49 balls. South Africa made 215, but rain washed out the match before Bangladesh could chase it.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Ferreira scored his maiden T20 international century.</li><li>He reached the century in 49 balls.</li><li>South Africa made 215.</li><li>Rain denied Bangladesh a chase.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTJNRk9kNkc4Ul90NTlYTDJnaWJEZzg1V291bktXZl9Kck5ucUV6b1R6cEQ0czZNVGRjU1VPVDBmQ2g3c1BXa25PN1F5TnA4WE4wek1aRTAwYVU2ckRYek5LN2htLTVGQzd6WVVRbVFsY1J0cmVFT3hnMlVuY1U1SjBIM19lRE9XUklocEp6a2w1ekVfanVndEVtSG7SAaIBQVVfeXFMUGNJUmZ0ektaNEZSbjA4QUFHZ0ZLTjYyTHgzV0VoYl80ZWFNRDdWVUY3SmIxVUlNN3dHYzJVWUJKZmlSdzA1UFBMcHB2ZGxSUlZ6Y1NvUVVzbGJMdzZMNGtzQzVaUkE2WVpDb3RmdGMtRnZ4aEo2TkNHYWVsVU5kNjh3Z1lhbFdQdFl2djVkcTFGU3IwX2hoeG43OVduU0J4M0tB?oc=5" target="_blank" rel="noopener">ABC News - Breaking News, Latest News and Videos + 4 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Jamaat plans rallies at six border land ports</h2>
+    <p class="dek accent">Jamaat says it will rally at six land ports from 15 to 24 December over alleged illegal border crossings by Awami League members.</p>
+    <div class="body drop"><p>Why is Jamaat taking its protest to land ports? The party says Awami League leaders and activists are trying to enter Bangladesh illegally through the borders. That is Jamaat&#x27;s allegation. Its response is a series of rallies at six land ports.</p><p>A land port is a crossing point on a land border. Jamaat&#x27;s choice of venues puts its protest at the kind of place named in its claim. The party announced the rallies in a press release on 12 December, with events scheduled from 15 to 24 December.</p><p>The first is set for Benapole in Jashore on 15 December. Jamaat Secretary General Mia Golam Porwar and Central Executive Council member Mobarak Hossain are due to attend. The party has named leaders for each stop, giving the programme a presence across six border districts.</p><p>The route then moves to Sonamasjid in Chapainawabganj on 17 December. Assistant Secretary General Maulana Rafiqul Islam Khan MP and Central Executive Council member Nurul Islam Bulbul MP are listed for that rally.</p><p>Next comes Akhaura in Brahmanbaria on 20 December, where Jamaat Nayeb-e-Ameer Syed Abdullah Mohammad Taher MP and Assistant Secretary General Maulana Abdul Halim are scheduled to attend. Tamabil in Sylhet follows on 22 December.</p><p>Jamaat named Assistant Secretary General and former MP AHM Hamidur Rahman Azad and Assistant Secretary General Advocate Ehsanul Mahbub Zubair for Tamabil. On 23 December, the programme reaches Bhomra in Satkhira, with Porwar and Central Executive Council member Principal Izzat Ullah MP due there.</p><p>The final rally is scheduled for Hili in Dinajpur on 24 December. Jamaat leader ATM Azharul Islam MP and Central Working Committee member Mahbubur Rahman Belal MP are listed to attend. Six ports, six districts, and a named set of party figures: that is how Jamaat has laid out its protest.</p><p>The rallies follow nationwide programmes Jamaat announced at an emergency press briefing on 10 December. There, it spoke of resisting what it called hegemonic conspiracies and attempts to revive fascist activities. Those are the party&#x27;s descriptions, just as the alleged illegal entries are its claim.</p><p>Jamaat has asked people living near the ports to join the rallies, saying they would help protect peace, stability, independence and sovereignty. The first chance to see what its border protest looks like comes at Benapole on 15 December.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Jamaat announced rallies at six land ports in six border districts.</li><li>The rallies are scheduled from 15 to 24 December.</li><li>The party says it is protesting alleged attempts by Awami League leaders and activists to enter Bangladesh illegally.</li></ul></aside><a class="src" href="https://www.tbsnews.net/bangladesh/politics/jamaat-hold-rallies-6-border-land-ports-15-24-december-1631181" target="_blank" rel="noopener">tbsnews.net ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo"><img src="https://i.dawn.com/large/2026/12/1211541748120dd.webp" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>How Canada&#x27;s Carney and India&#x27;s Modi are mending ruptured ties</h3><p class="dek">The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.</p>
+        <details><summary>Read</summary><div class="body"><p>The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.</p></div></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Modi visits Canada and the U.S. seeking calmer ties</h3><p class="dek">India&#x27;s prime minister aims to ease sometimes turbulent relationships with two Western allies.</p>
+        <details><summary>Read</summary><div class="body"><p>Narendra Modi is visiting Canada and the U.S., two big Western allies with which India&#x27;s relationships have sometimes been turbulent. The prime minister aims to calm those ties.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Narendra Modi is India&#x27;s prime minister.</li><li>He is visiting Canada and the U.S.</li><li>He aims to calm India&#x27;s relationships with both countries.</li></ul></aside></details>
+        <a class="src" href="https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html" target="_blank" rel="noopener">rss.nytimes.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Modi opens Canada trip with Toronto rally as Sikhs protest</h2>
+    <p class="dek accent">The trip aims to repair ties with Canada and boost trade.</p>
+    <div class="body drop"><p>Sikhs protested Modi&#x27;s visit as he began a trip aimed at repairing ties with Canada and boosting trade. He opened the trip with a large rally in Toronto.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Modi began a trip to Canada.</li><li>The trip aims to repair ties and boost trade.</li><li>A large rally took place in Toronto.</li><li>Sikhs protested his visit.</li></ul></aside><a class="src" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa1o0ZVRCUTF2eEZHZ0VwRzJnWmpEbWFOWExDZUVzbVNOdzNFbWd2ZU9rUjY3NzYwSkFQSWl0Nk9NcjV6amlnYUdwLWhtWXlKQ2dmT3dwZ0U3N1BzcWJ0T3dBNU5feGU4azk2RkhKNFNIVkFaTENxb1hpMnN1aE1kTnM4M3l2SnNCbHBTb0w2RFppN0VDaG84TGRkWlpVS0w3cXZDRVg2cmN4V09QU0txUWdKdjFJN3JJ?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://s.france24.com/media/display/2c392ae4-f60b-11f1-b760-79671445f994/w:1024/p:16x9/EN-20261212-090603-090746-CS.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>US ties final Saudi nuclear deal to Israel recognition</h3><p class="dek">A Saudi source describes the deal differently.</p>
+        <details><summary>Read</summary><div class="body"><p>The US says there will be no final nuclear power deal with Saudi Arabia until Riyadh recognizes Israel. But a Saudi source says normalizing relations with Israel is not part of the deal, leaving a basic question unresolved: what conditions would a final agreement require?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The US says a final deal depends on Saudi recognition of Israel.</li><li>A Saudi source says normalization with Israel is not part of the deal.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2dMMmNTcTAwNXlSQUNVaU9Kdk9ZQl85d3NSWGF0dEdNSnUwSzV2eTh0c2RlcXVwcDR1ZEFFNjd5SU5ZQ3lTWnQ2VUVzczUzX3A2a1lvNzh6NTVuMGgtTVR2MVA5S0hyalhTUGNxeHNrYk91WlJwS2RmbEl1Y19zN0FFMUZkVzFPbHVVMVJzdkhCVzk3dG80TFREZ0QtZXVDc2FIVWxRc0dYc3d6MVpBWFlNVjRfYzVrWnRmSWtHZlgwUGJm?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Trump says he will visit Ukraine after peace</h3><p class="dek">He urged Zelenskyy to reach a deal with Russia.</p>
+        <details><summary>Read</summary><div class="body"><p>Donald Trump says he will visit Ukraine, but only once peace is achieved. The US president urged Ukrainian President Volodymyr Zelenskyy to reach a deal with Russia to end the war. That puts one presidential visit on the far side of the difficult question: can a call for peace become an agreement?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Trump urged Zelenskyy to reach a peace deal with Russia.</li><li>Trump said the war must end.</li><li>Trump said he would visit Ukraine once peace is achieved.</li></ul></aside></details>
+        <a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM</h3><p class="dek">Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team playe</p>
+        <details><summary>Read</summary><div class="body"><p>Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team playe</p></div></details>
+        <a class="src" href="https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm" target="_blank" rel="noopener">theguardian.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Zelenskyy renews invitation for Trump to visit Ukraine</h3><p class="dek">Two planned holiday pauses offer a chance to discuss lasting peace.</p>
+        <details><summary>Read</summary><div class="body"><p>Donald Trump has never visited Ukraine as president. Now Volodymyr Zelenskyy has invited him again, as Trump says Vladimir Putin agreed to two holiday ceasefires lasting three days each, which Ukraine supports. Zelenskyy wants Trump to hear Ukrainians for himself, and hopes the pauses can lead to talks about ending the war.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Zelenskyy renewed his invitation to Trump.</li><li>Trump has not visited Ukraine during either presidential term.</li><li>Trump said Putin agreed to ceasefires from December 31 to January 2 and January 6 to January 8.</li><li>Zelenskyy said Ukraine supports the pauses.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0wxY1BnN093ZURtSGhqY2RKZEFMRVlyWFhmS3JOa3VJcXZLU3hTRE0tOXpPbnZERWNONnk0d01CLVVzaFpZYW5pN29PRE9Zczc1NTQ0a3VqOElpeWp4NGlDZi1VVDBHSkVKdFhiODBWcGN4TG1YTGFnRXItNklwbzV5MUt3RVduYlIxNkxnZnAyNlYxVi1zME4zZ3IzZ2RUUHc?oc=5" target="_blank" rel="noopener">AP News + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Trump says Putin agreed to two holiday pauses in Ukraine</h3><p class="dek">The announced cease-fire has a gap, and a prisoner swap is planned.</p>
+        <details><summary>Read</summary><div class="body"><p>The holiday cease-fire Trump announced for Ukraine has a gap in the middle. He said Putin agreed to pause fighting from Dec. 31 to Jan. 2 and again from Jan. 6 to Jan. 8, while a planned exchange would bring 1,702 prisoners home from each country. Ukraine&#x27;s president, Volodymyr Zelensky, said he supports the pause.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Trump said Putin agreed to two pauses in fighting.</li><li>Trump said the planned exchange covers 3,404 prisoners, 1,702 from each country.</li><li>Zelensky said he supports the pause.</li></ul></aside></details>
+        <a class="src" href="https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html" target="_blank" rel="noopener">rss.nytimes.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Putin agrees to holiday ceasefire in Ukraine</h2>
+    <p class="dek accent">Another headline names Trump and Zelenskyy, but gives no timing.</p>
+    <div class="body drop"><p>Trump, Putin and Zelenskyy have agreed to a holiday ceasefire in Ukraine, according to the Financial Times headline. The available headlines do not say when it begins or how long it will last.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Reuters says Putin agreed to a holiday ceasefire in Ukraine.</li><li>The Financial Times headline also names Trump and Zelenskyy.</li><li>The supplied headlines give no start date or duration.</li></ul></aside><a class="src" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>AI draws investors toward some software loans</h3><p class="dek">One sector, two possible outcomes.</p>
+        <details><summary>Read</summary><div class="body"><p>AI may hurt some software companies while making others more attractive to lenders. Credit investors are growing more willing to buy or hold software company loans because they expect AI to create winners even as it hits others. That is the puzzle: the same technology could make one company&#x27;s loan look safer and another&#x27;s riskier.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Credit investors are growing more willing to buy or hold software company loans.</li><li>Investors expect AI to create winners in software while hurting others.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly" target="_blank" rel="noopener">feeds.bloomberg.com + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Alice &#x27;Boss Huang&#x27; ran a Megaspeed-linked Chinese firm for months after her official departure. It didn&#x27;t end well.</h3><p class="dek">Alice &#x27;Boss Huang&#x27; ran a Megaspeed-linked Chinese firm for months after her official departure. It didn&#x27;t end well. Reuters</p>
+        <details><summary>Read</summary><div class="body"><p>Alice &#x27;Boss Huang&#x27; ran a Megaspeed-linked Chinese firm for months after her official departure. It didn&#x27;t end well. Reuters</p></div></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Ritholtz sees cybersecurity as a major market risk</h3><p class="dek">He discussed AI-related threats to Bitcoin during a wider conversation about markets.</p>
+        <details><summary>Read</summary><div class="body"><p>Bitcoin&#x27;s security came up in a conversation about how markets are holding up. Barry Ritholtz sees cybersecurity as a major market risk and examined AI-related threats to Bitcoin alongside Nvidia-related volatility, interest rates and falling oil prices.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Ritholtz sees cybersecurity as a major market risk.</li><li>He examined AI-related cybersecurity threats to Bitcoin.</li><li>The discussion also covered Nvidia-related volatility, interest rates and falling oil prices.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/videos/2026-12-12/ritholtz-sees-cybersecurity-as-a-major-market-risk-video" target="_blank" rel="noopener">feeds.bloomberg.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues</h3><p class="dek">‘Humans must remain in control of artificial intelligence’, Anthony Albanese says as he lands in Miami for the G20 and prepares to meet AI companies Get our breaking news email , free app or daily new</p>
+        <details><summary>Read</summary><div class="body"><p>‘Humans must remain in control of artificial intelligence’, Anthony Albanese says as he lands in Miami for the G20 and prepares to meet AI companies Get our breaking news email , free app or daily new</p></div></details>
+        <a class="src" href="https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues" target="_blank" rel="noopener">theguardian.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Zoomlogi raises $28 million for biopharma logistics AI</h3><p class="dek">The funding covers a seed round and a Series A.</p>
+        <details><summary>Read</summary><div class="body"><p>Zoomlogi is building AI agents to manage biopharma logistics, and it has raised $28 million to scale its platform. That total comes from a $23 million Series A led by Flare Capital Partners and a $5 million seed round led by General Catalyst.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Zoomlogi develops AI agents for biopharma logistics.</li><li>Flare Capital Partners led its $23 million Series A.</li><li>General Catalyst led its $5 million seed round.</li></ul></aside></details>
+        <a class="src" href="https://www.techmeme.com/261212/p16#a261212p16" target="_blank" rel="noopener">techmeme.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic</h2>
+    <p class="dek accent">OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic Reuters</p>
+    <div class="body drop"><p>OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo nophoto"><span>Plunging US bank stocks worry wider markets</span></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>Hargreaves Lansdown&#x27;s &#x27;high-value&#x27; customers face scam risk</h3><p class="dek">Warnings followed a cyber attack on the investment platform this week.</p>
+        <details><summary>Read</summary><div class="body"><p>A cyber attack on Hargreaves Lansdown this week was followed by warnings that its &#x27;high-value&#x27; customers could face scams. The available details do not say whether any customer has been scammed.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Hargreaves Lansdown is an investment platform.</li><li>It faced a cyber attack this week.</li><li>Warnings concern scam risk for &#x27;high-value&#x27; customers.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Nasdaq CEO calls for fraud strategy that could go global</h3><p class="dek">Adena Friedman points to AI and data sharing across 2,800 banks.</p>
+        <details><summary>Read</summary><div class="body"><p>Data sharing across 2,800 banks is helping fight financial crime, Nasdaq Chair and CEO Adena Friedman told Bloomberg. She says artificial intelligence is helping too, and is calling for a national fraud strategy that could expand globally.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Friedman is Nasdaq&#x27;s chair and CEO.</li><li>She cited data sharing across 2,800 banks.</li><li>She called for a national fraud strategy that could expand globally.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/videos/2026-12-12/nasdaq-ceo-pushes-for-global-effort-to-fight-fraud-video" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>The Fed is hurting markets more than AI worries</h3><p class="dek">A question about the Santa rally leads to a more ordinary market worry.</p>
+        <details><summary>Read</summary><div class="body"><p>Where is the Santa rally? The headline asks the question, and the summary points to the Fed. It says the Fed is doing the real damage to markets now, despite worries about AI.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The headline questions the Santa rally.</li><li>The summary mentions AI worries.</li><li>The summary identifies the Fed as the main source of market damage now.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Plunging US bank stocks worry wider markets</h2>
+    <p class="dek accent">Banks&#x27; reach makes a falling share price a wider warning.</p>
+    <div class="body drop"><p>A plunge in US bank stocks can point to trouble beyond the banks themselves. Banks connect consumers, businesses and Washington&#x27;s policy machinery, so falling shares are often a worrying sign for markets and the broader economy.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>US bank stocks are plunging.</li><li>Banks reach consumers and businesses.</li><li>Banks connect to Washington&#x27;s policy apparatus.</li><li>Falling bank stocks are often a worrying sign for markets and the economy.</li></ul></aside><a class="src" href="https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://static01.nyt.com/images/2026/12/11/science/11sci-pigeon-drones/11sci-pigeon-drones-mediumSquareAt3X.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>Kremer warns Bangladesh&#x27;s growth could slow without reforms</h3><p class="dek">The jobs challenge grows as banks, energy and revenue need attention.</p>
+        <details><summary>Read</summary><div class="body"><p>Around 2 million people in Bangladesh enter working age each year. That is roughly 5,500 a day, raising a hard question: where will enough jobs come from? Nobel laureate Michael Kremer warned Saturday that troubled banks, unreliable energy supply and weak revenue collection could slow growth; reforms could help businesses invest and give the government more room to spend.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Around 2 million people enter working age each year.</li><li>Kremer called for reforms in banking, energy and revenue collection.</li><li>He said reforms could help revive private investment and create jobs.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/business/427365/nobel-laureate-michael-kremer-warns-bangladesh" target="_blank" rel="noopener">dhakatribune.com + 3 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Roman telescope captures clues to a galaxy collision</h3><p class="dek">One image lets astronomers trace a merger still underway.</p>
+        <details><summary>Read</summary><div class="body"><p>Nine hours were enough for NASA&#x27;s Roman telescope to capture the wreckage of a galaxy collision still underway. Its single image of Fornax A shows streams and shells of displaced stars; comparable coverage would previously have required more than 100 images. Those scattered stars let astronomers trace which galaxies came together.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Roman captured Fornax A in nine hours.</li><li>Comparable coverage and detail would previously have required more than 100 images.</li><li>The image reveals streams and shells of displaced stars.</li></ul></aside></details>
+        <a class="src" href="https://www.sciencedaily.com/releases/2026/12/261212012815.htm" target="_blank" rel="noopener">sciencedaily.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>A firm claims it can turn pigeons into drones</h2>
+    <p class="dek accent">Scientists are skeptical of Neiry&#x27;s claim about neural implants.</p>
+    <div class="body drop"><p>A Moscow firm says it has turned pigeons into remote-controlled photography drones. Neiry says neural implants make this possible, but scientists are skeptical that the technology is real.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Neiry is a Moscow neuroscience firm.</li><li>Neiry claims its implants turn pigeons into remote-controlled photography drones.</li><li>Scientists are skeptical that the technology is real.</li></ul></aside><a class="src" href="https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html" target="_blank" rel="noopener">rss.nytimes.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo"><img src="https://singularityhub.com/uploads/2026/12/Fu-brain-cells-device.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>Why AI&#x27;s bad news may come first</h3><p class="dek">A model shows how long the wait for benefits could be.</p>
+        <details><summary>Read</summary><div class="body"><p>AI&#x27;s bad news could arrive first, and fear can make the wait hurt twice. In Azeem Azhar&#x27;s most pessimistic scenario, a typical household waits 29 years, nearly three decades, for gains to outweigh harms. His explanation: people can misuse AI as soon as it ships, while institutions take longer to turn it into benefits you feel.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Azhar argues that AI&#x27;s harms arrive faster than its benefits.</li><li>His model explores six scenarios.</li><li>In the most pessimistic scenario, household gains outweigh harms after 29 years.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article>
+      <article class="more">
+        <h3>New products lead AI profit forecast</h3><p class="dek">Bain expects new offerings to move more profit than productivity gains.</p>
+        <details><summary>Read</summary><div class="body"><p>The largest piece of AI&#x27;s predicted profit shift comes from selling something new. Bain &amp; Company says AI will move $4.7 trillion in corporate profit by 2035, with $2.2 trillion tied to new products and services. That is twice the $1.1 trillion tied to productivity. For companies, the question becomes: what can AI help them sell?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Bain projects AI will move $4.7 trillion in corporate profit by 2035.</li><li>It attributes $2.2 trillion to new AI-enabled products and services.</li><li>It attributes $1.1 trillion to productivity.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/ev-613" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article>
+      <article class="more">
+        <h3>Small Arabic chatbot beats larger models on Emirati culture test</h3><p class="dek">The questions go beyond formal Arabic.</p>
+        <details><summary>Read</summary><div class="body"><p>On an Emirati culture test, a small Arabic chatbot beat models about 10 times its size. It answered 82% of questions correctly, against 75% for Alibaba&#x27;s model. Those scores are helping Gulf researchers decide what to build next: a chatbot may define a majlis, a room for receiving guests, yet stumble over where a visitor should sit.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The Alyah test covers Emirati greetings, manners, heritage and poetry.</li><li>A small Arabic chatbot scored 82%; Alibaba&#x27;s model scored 75%.</li><li>The larger models were each about 10 times its size.</li></ul></aside></details>
+        <a class="src" href="https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds" target="_blank" rel="noopener">restofworld.org ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Brain cells grew through a folded electronic scaffold</h2>
+    <p class="dek accent">A network of rat neurons grew around electrodes, giving researchers a way to record its activity and test whether it could recognize electrical patterns.</p>
+    <div class="body drop"><p>The electrodes were there before the brain cells. A Princeton University team grew rat neurons through a soft, folded scaffold already fitted with tiny sensors. Why build the electronics first? Because pushing electrodes into a grown network can damage the cells you want to study.</p><p>Researchers often grow isolated neurons on flat dishes, where the cells cannot branch and connect as they do in a brain. Brain organoids, which contain several kinds of cells, offer a richer model. But electrodes on their surface miss activity deeper inside.</p><p>So the team made room for the cells to grow around the electronics. They placed microelectrodes along a soft strip, folded it into a three-dimensional stack and kept its layers apart with spacers. The electrodes could both record signals and deliver electrical pulses.</p><p>Then they added neurons from a rat hippocampus and supplied nutrients. The scaffold&#x27;s pores let the cells extend branches between layers and connect with one another. Glia, another kind of brain cell, supported those connections.</p><p>Here&#x27;s the unusual part: nearly 75 percent of the neurons&#x27; long output branches followed the scaffold&#x27;s shape. That brought many of them into contact with the electronics. The device used dozens of electrodes to record and stimulate a network of around 70,000 neurons.</p><p>The team recorded activity for over six months without obvious signal loss. Sensors at different depths picked up patterns that flat cultures usually miss. When the researchers gave the network drugs, its activity changed as expected; one chemical stopped it until they washed the chemical away.</p><p>Could the network do more than produce signals? In a proof-of-concept test, the team sent electrical pulses into different layers and recorded the responses. A simple algorithm learned to identify where each pulse had entered.</p><p>The researchers also used targeted pulses to change established connections so the network could recognize electrical patterns across time and space. That is the computer part of the story, though this is a stripped-down model of neural computation, not a full brain.</p><p>The opening puzzle now has its answer. By letting cells grow through the electrodes, the team could listen inside a living network and send signals back into it. The same arrangement that made the cells accessible also let researchers test what those connections could learn.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The Princeton team grew rat brain cells on a folded, electrode-bearing scaffold.</li><li>The device recorded and stimulated around 70,000 neurons.</li><li>Researchers recorded activity for over six months.</li><li>Electrical stimulation and an algorithm were used to test pattern recognition.</li></ul></aside><a class="src" href="https://singularityhub.com/2026/12/08/scientists-fuse-living-brain-cells-with-electronics-to-build-a-new-kind-of-computer/" target="_blank" rel="noopener">singularityhub.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://static01.nyt.com/images/2026/12/11/multimedia/11int-sudan-church-1-tlkm/11int-sudan-church-1-tlkm-mediumSquareAt3X.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>Nanjing saw massacre and surrender eight years apart</h3><p class="dek">The same city holds two moments from a devastating war.</p>
+        <details><summary>Read</summary><div class="body"><p>The city where Japanese forces carried out a massacre in 1937 later hosted Japan&#x27;s surrender ceremony. After capturing Nanjing, China&#x27;s capital, Japanese troops looted, raped and executed prisoners of war and civilians over the following weeks. Eight years later, a 15-minute ceremony there marked Japan&#x27;s surrender in China, closing a war that killed around 20 million people, mostly Chinese civilians.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Japanese forces captured Nanjing in 1937.</li><li>The capture was followed by looting, rape and executions.</li><li>Japan&#x27;s surrender ceremony in China took place in Nanjing in 1945.</li><li>The war killed around 20 million people, mostly Chinese civilians.</li></ul></aside></details>
+        <a class="src" href="https://en.wikipedia.org/wiki/Second_Sino-Japanese_War" target="_blank" rel="noopener">Wikipedia ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Medieval Sudanese church may have dwarfed the White House</h2>
+    <p class="dek accent">Researchers say its size points to Christianity&#x27;s importance in northeastern Africa.</p>
+    <div class="body drop"><p>A medieval church beside the Nile in Sudan was most likely bigger than the White House, researchers say. Its size offers another clue to how important Christianity was in northeastern Africa.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The church was medieval.</li><li>It stood on the banks of the River Nile in Sudan.</li><li>Researchers say it was most likely bigger than the White House.</li></ul></aside><a class="src" href="https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html" target="_blank" rel="noopener">rss.nytimes.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8066x5377+0+0/resize/8066x5377!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F70%2Fe4%2F11db280343ecbc5933637d148bb5%2Fap26345480003586.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>Roman&#x27;s first images reveal the power of a wider view</h3><p class="dek">A wide view can turn estimates into counts.</p>
+        <details><summary>Read</summary><div class="body"><p>The &quot;Cosmic Cliffs&quot; occupy just 0.6% of Roman&#x27;s first image, less than one square in a grid of 100. Why so small? NASA&#x27;s new space telescope captures broad views, including one of the Orion Nebula that lets astronomers count stars across the region directly. Roman&#x27;s first images show how seeing more sky at once can change what scientists can measure.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>NASA released seven first images from Roman.</li><li>The Cosmic Cliffs occupy 0.6% of Roman&#x27;s first image.</li><li>Roman&#x27;s Orion Nebula view allows direct star counts across the region.</li></ul></aside></details>
+        <a class="src" href="https://bigthink.com/starts-with-a-bang/5-science-lessons-future-hopes-roman-images/" target="_blank" rel="noopener">bigthink.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Guggenheim Abu Dhabi opens, casting a light on global pop art</h2>
+    <p class="dek accent">Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.</p>
+    <div class="body drop"><p>Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.</p></div><a class="src" href="https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art" target="_blank" rel="noopener">feeds.npr.org + 2 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">Open problems in physics</h2><p class="dek accent">The last lesson begins with questions physics has yet to answer.</p>
+  <div class="body drop"><p>You can ask a clear question and still have no answer. Physics has questions like that too. They are called open problems, and this final lesson leaves you with one useful distinction: understanding a question is different from knowing its answer. Which question would you want to explore next?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>This is lesson 15 of 15.</li><li>The lesson&#x27;s topic is open problems.</li><li>The summary points readers to Welch Labs, 3Blue1Brown, PBS Space Time and Veritasium.</li></ul></aside><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/watch?v=QXf11Kx5mjo" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/QXf11Kx5mjo?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Eisenkot replaces Netanyahu as Israel&#x27;s prime minister</h3><p>Akash Banerjee asks what the change in leadership might mean.</p><span>The Deshbhakt ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/BEPGw_IvIh0" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/BEPGw_IvIh0?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Tucker Carlson video title links Israel&#x27;s survival to more war</h3><p>The title presents a claim about Israel and war, but no description is available.</p><span>Tucker Carlson ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=RdLRVYlm0lE" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/RdLRVYlm0lE?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Wes Moore on Iran and strength through peace</h3><p>A conversation about Iran and America&#x27;s approach to war</p><span>Council on Foreign Relations ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=XdZLKCVra9s" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/XdZLKCVra9s?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Claude, ChatGPT and Gemini build one app at every effort level</h3><p>Pat Simmons gives three AI tools the same app-building task across effort levels.</p><span>Pat Simmons ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea" target="_blank" rel="noopener">Premier League recap: Frantic finish to Man City-Chelsea ends with honors even</a><span>espn.com</span></li><li><a href="https://www.bloomberg.com/news/videos/2026-12-12/netflix-s-greek-hit-highlights-global-streaming-appeal-video" target="_blank" rel="noopener">Netflix’s Greek Hit Highlights Global Streaming Appeal</a><span>feeds.bloomberg.com</span></li><li><a href="https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">England to face Colombia and Denmark - full World Cup draw &amp; Lionesses&#x27; route to final</a><span>feeds.bbci.co.uk</span></li><li><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVFkQXhnR1JIc2pkdG1mQ1l6V1Bib3VUVTRNczJKdzlUVmFvWE11UDhuM2J2QVJ6Q0hmdnctcEtOeUFIQUp6cEd6VFZOd2xrd0ZnZTFIdlpFLUxzNG5aOXlURlkzOFZBeVR6V1Foczl2T2ZzVzY5cUNldTZQMHpUMDFCakw2alZlSERzZTIyZ1NSeTBWX3pqWDVRRVAxWHlfWWNYRVRaVDl0bmtJN2tFT2NTbjBTSlk?oc=5" target="_blank" rel="noopener">South Africa Bangladesh Cricket</a><span>timesdaily.com</span></li><li><a href="https://www.aljazeera.com/sports/2026/12/12/manchester-city-and-chelsea-share-6-goals-as-haaland-misses-late-sitter?traffic_source=rss" target="_blank" rel="noopener">Manchester City and Chelsea share 6-goals as Haaland misses late sitter</a><span>aljazeera.com</span></li></ul></div>
+</section>
+<section class="page plain" id="p15" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">What lasts beyond the headline</h2><p class="dek accent">Today&#x27;s events bring deadlines, promises and warnings into view. The longer story is what happens after attention moves on.</p>
+  <div class="body drop"><p>Some mornings the world looks like a row of sudden breaks. Each event arrives with its own clock and demands your attention. But what was under strain before it became news? That question stays with me longer than any single announcement.</p><p>One pattern is that rules do a lot of quiet work until they run out. The Ganges sharing formula has expired; the US government has funding for another three months. These are very different agreements. Still, each shows how a date on paper can bring an old pressure back into the room.</p><p>Then there is trust. It sounds soft until you see how much depends on people knowing what others will actually do. India and Canada&#x27;s tariff cuts still need approval; the Nasdaq chief has called for banks to share data against fraud. An agreement or a call to act can start something. The slower work is turning it into a way people can rely on.</p><p>News catches the moment something becomes visible. Underneath are negotiations, weak points, decisions deferred and habits built over time. That is true even when an event needs our full attention right now, especially when people are hurt. The moment matters. So does the pressure that will still be there after the headline fades.</p><p>What slow pressure produced this headline, and who can change its course?</p></div></article>
+</section></main>
+<nav class="archive"><a href="../2026-12-12/index.html">← Yesterday</a><span>2026-12-13</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
