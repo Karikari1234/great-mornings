@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-12-14</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://s.france24.com/media/display/592c6c62-f6f3-11f1-b935-af8654021c81/w:1024/p:16x9/5ced86acdde3613af584cc83dd4899aac394f9c4.jpg')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Monday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>Israel&#x27;s new foreign minister says relations with the Palestinians not a &#x27;zero-sum game&#x27;</h2>
+      <p class="dek">Israel&#x27;s new foreign minister says relations with the Palestinians not a &#x27;zero-sum game&#x27; Reuters</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>14 December 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://s.france24.com/media/display/592c6c62-f6f3-11f1-b935-af8654021c81/w:1024/p:16x9/5ced86acdde3613af584cc83dd4899aac394f9c4.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>Israel&#x27;s new foreign minister says relations with the Palestinians not a &#x27;zero-sum game&#x27;</h2>
+    <p class="dek accent">Israel&#x27;s new foreign minister says relations with the Palestinians not a &#x27;zero-sum game&#x27; Reuters</p>
+    <div class="body drop"><p>Israel&#x27;s new foreign minister says relations with the Palestinians not a &#x27;zero-sum game&#x27; Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>Judge halts Trump&#x27;s Washington golf course project</h3><div class="body"><p>Nearly 400 trees had been felled in East Potomac Park when a US judge indefinitely halted construction on President Donald Trump&#x27;s planned championship golf course and ordered the public site kept open. The ruling preserves access while the court decides whether the government followed federal law before changing the park.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 6 more ↗</a></li>
+    <li><h3>Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal</h3><div class="body"><p>Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.</p></div><a class="src" href="https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html" target="_blank" rel="noopener">rss.nytimes.com + 5 more ↗</a></li>
+    <li><h3>&#x27;Era of globalism is over,&#x27; Vance tells CEOs as he warns of rising worker discontent</h3><div class="body"><p>&#x27;Era of globalism is over,&#x27; Vance tells CEOs as he warns of rising worker discontent Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5" target="_blank" rel="noopener">Reuters + 4 more ↗</a></li>
+    <li><h3>Republicans win final House races; Democrats keep control</h3><div class="body"><p>CBS News projected Republicans as winners of the final two US House races in Louisiana, yet Democrats still hold 260 seats to Republicans&#x27; 175, an 85-seat lead. Saturday&#x27;s runoffs were needed because no candidate won a majority in November, and their result leaves control of the House with Democrats.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 4 more ↗</a></li>
+    <li><h3>Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened</h3><div class="body"><p>Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minist</p></div><a class="src" href="https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates" target="_blank" rel="noopener">theguardian.com + 4 more ↗</a></li>
+    <li><h3>Agitators disrupt memorial for Milwaukee mosque volunteer</h3><div class="body"><p>Anti-Islam agitators disrupted a memorial for David Alston, the 21-year-old volunteer security guard shot dead in an attack on a Milwaukee mosque. His death drew grief and solidarity, while the disruption meant mourners faced anti-Islam hostility even as they gathered to remember him.</p></div><a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 4 more ↗</a></li>
+    <li><h3>Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds</h3><div class="body"><p>It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.</p></div><a class="src" href="https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html" target="_blank" rel="noopener">rss.nytimes.com + 3 more ↗</a></li>
+    <li><h3>Lindsey Vonn says eyelid surgery removed cancerous cells</h3><div class="body"><p>A mole on Lindsey Vonn&#x27;s eyelid contained cancerous cells, leading to surgery just a month after her ninth operation for injuries from a 2026 Winter Olympics crash. Vonn says the eyelid surgery went well and urges regular dermatologist check-ups after a test revealed what was in the mole.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2ZiT1hQYzJNQ29NVExpeEZkSHFHNXJIdnpxUUxGbURyZV9HTjE1bVp0TzlsTHV1dUZBSlZFRE03UUllV3FiREhKT25GYmVwLU9adUdPazFjaXFVRkdBLWtVOXFyOEo2d01CckZwdERlRm5SQzZhbllKYThGTGxxb0piTDUwZmNrV0JNZGRPVVhpOHY1eUR3?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Gaza baby delivered after strike killed his mother</h3><div class="body"><p>Doctors in Gaza delivered a baby after an Israeli strike killed his mother, a mother of eight, and her husband; the newborn was injured by shrapnel and is in critical condition. Rescuers report at least 15 deaths in strikes during Gadi Eisenkot&#x27;s first two full days as Israeli prime minister, despite Palestinian hopes for change.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 2 more ↗</a></li>
+    <li><h3>Burnham wants to confront Putin at G20 summit</h3><div class="body"><p>Putin may join the G20 by video, and UK prime minister Andy Burnham says he will stay to confront him over thousands of people killed in Ukrainian cities. He wants an immediate ceasefire, but British officials do not yet know whether the call will happen or Burnham can speak to Putin directly.</p></div><a class="src" href="https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit" target="_blank" rel="noopener">theguardian.com + 2 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://ecdn.dhakatribune.net/contents/cache/images/300x300x1/uploads/media/2026/12/13/b8fbaa927a4dbfaecfacb6b04fa02b76-6b1e2ae0e1f73.jpg?jadewits_media_id=79558" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>Youth detained with locally made sharp weapon near PM&#x27;s rally venue in Ctg</h3><p class="dek">Police say the man was carrying a locally made knife and appeared to be mentally unstable; his identity has not yet been disclosed.</p>
+        <details><summary>Read</summary><div class="body"><p>Police say the man was carrying a locally made knife and appeared to be mentally unstable; his identity has not yet been disclosed.</p></div></details>
+        <a class="src" href="https://www.tbsnews.net/bangladesh/crime/youth-detained-locally-made-sharp-weapon-near-pms-rally-venue-ctg-1632366" target="_blank" rel="noopener">tbsnews.net ↗</a>
+      </article>
+      <article class="more">
+        <h3>Tarique calls for revolt at Chittagong card event</h3><p class="dek">A call for democracy shared the stage with government aid.</p>
+        <details><summary>Read</summary><div class="body"><p>A program to hand out Family Cards and Farmers&#x27; Cards became a call to revolt. Speaking in Chittagong, Prime Minister Tarique Rahman urged people to say &quot;We Revolt&quot; against fascism, echoing Ziaur Rahman&#x27;s declaration from the same city. Tarique said five BNP leaders and activists had been killed in the past month and a half, and called for democratic politics that changes people&#x27;s lives.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Tarique spoke at a public program in Chittagong.</li><li>He handed out Family Cards and Farmers&#x27; Cards.</li><li>He invoked Ziaur Rahman&#x27;s &quot;We Revolt&quot; declaration.</li><li>He said five BNP leaders and activists had been killed in the past one and a half months.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/427457/we-revolt-against-fascism-says-pm-tarique-in" target="_blank" rel="noopener">dhakatribune.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Nation pays homage to 1971 martyred intellectuals today</h3><p class="dek">The killings targeted the country’s leading intellectuals and professionals, whose bodies were later found at Rayerbazar, Mirpur and other sites in Dhaka.</p>
+        <details><summary>Read</summary><div class="body"><p>The killings targeted the country’s leading intellectuals and professionals, whose bodies were later found at Rayerbazar, Mirpur and other sites in Dhaka.</p></div></details>
+        <a class="src" href="https://www.tbsnews.net/bangladesh/nation-pays-homage-1971-martyred-intellectuals-today-1632331" target="_blank" rel="noopener">tbsnews.net + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Credit card rate cap could change borrowing costs and rewards</h3><p class="dek">A possible cap puts interest bills and card perks in the same conversation.</p>
+        <details><summary>Read</summary><div class="body"><p>A cap on credit card rates could make carrying a balance cheaper and change the rewards that come with some cards. Banks are scrambling to block the cap as Washington considers a crackdown. For a borrower, the question is simple: how much would a lower interest bill help, and what might happen to the perks?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Washington is considering a credit card rate cap.</li><li>Banks are trying to block it.</li><li>The story concerns borrowers and rewards programs.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQRHhORTIzaUQwd18zR2xoWFNRSWEteDRUZHBzRHFCcERNd2U5RjFjUi1fcWdxRzNIS3BEUE5QWWVIOVpwMk1xWnpMaHlRLTNONlNkaEN4NDROdXpmTnpRb05DamREMHBuMmloYWs3M0hkWklTYnEtckRhOFhZeFhsVDhjN0xKZEVod2pndkZYdFk?oc=5" target="_blank" rel="noopener">AP News + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Minister says BNP needs no police help to &#x27;rein in&#x27; Awami League</h3><p class="dek">A Bangladesh minister&#x27;s warning to Hasina&#x27;s party comes amid fresh unrest.</p>
+        <details><summary>Read</summary><div class="body"><p>A Bangladesh minister says the BNP will not need police help to &quot;rein in&quot; the Awami League, Hasina&#x27;s party. Another outlet describes the statement as a warning amid fresh unrest.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>A Bangladesh minister made the statement.</li><li>The statement concerned the BNP and police help.</li><li>Awami League is Hasina&#x27;s party.</li><li>Another outlet described fresh unrest.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQXRVMlkxbTVvUlFRa2JCVjRpOW5xRXJjZWRuNWF6SzByQXZoN2dxRU9WTFczQUJBMU5XV2tmOThrLUxiTnctV1ZMcjN2Z3ZfdC1IVW1OVVBjVWczSGQzcndSd3M3dVQtRHdpNmxKRTExRFJTY0dUajNySC1SdmJhTVNESW1QMHphVV9TR2ZTZnZacnFER3laOXBLN0IweE0xdUdDS1dheDh2YlU2d1g5OWlJMjd2Zk1KMnRsdEhOakpzdWNtYXpCaTNKRUsyTFoz0gHWAUFVX3lxTFAxRVJqQnJjeHUxNkN5VkRaUkdMLVJ4NmFzbFAtSWVfUnJDM08xLTVvMmNkN25TTXpWcHp4Z2Z4T0l5MzVYNTdRb3hWdGdnSGUzM2xGb294SjJJaHgzZS0tTnA1TjBORTdNakZjZURodGtNR2tpcXNVWlFsYV9abFQzTE5tdjVabWNJR1lCRUJ5VWw5QU83cS1JNjBKMkZIOTNPQzh6WF81UXhfMzhWc0plbERNNjJvcFg5M1pDYWlUcG1XUWNjd1ktQlY0ZEhDN25oTGZqZXc?oc=5" target="_blank" rel="noopener">Business Standard + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Sheikh Hasina’s return: Will she or will she not?</h2>
+    <p class="dek accent">This is the question in the mind of people who constantly obsess about ousted leader Sheikh Hasina’s announcement last month that she intended to return to Bangladesh, to stand by her “people.” And wh</p>
+    <div class="body drop"><p>This is the question in the mind of people who constantly obsess about ousted leader Sheikh Hasina’s announcement last month that she intended to return to Bangladesh, to stand by her “people.” And wh</p></div><a class="src" href="https://www.dhakatribune.com/opinion/op-ed/427406/sheikh-hasina%E2%80%99s-return-will-she-or-will-she-not" target="_blank" rel="noopener">dhakatribune.com + 4 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>‘Price of Modi’s Canadian welcome’: Congress raises questions over PM’s diaspora event</h3><p class="dek">Congress&#x27; media and publicity department head Pawan Khera asked what the ‘price of Modi&#x27;s Canadian welcome’ and said it was ‘India&#x27;s family jewels’</p>
+        <details><summary>Read</summary><div class="body"><p>Congress&#x27; media and publicity department head Pawan Khera asked what the ‘price of Modi&#x27;s Canadian welcome’ and said it was ‘India&#x27;s family jewels’</p></div></details>
+        <a class="src" href="https://www.thehindu.com/news/national/price-of-modis-canadian-welcome-congress-raises-questions-over-pms-diaspora-event/article71811755.ece" target="_blank" rel="noopener">thehindu.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>About 4 kg of gold found with 14 passengers in Bengaluru</h3><p class="dek">The passengers arrived on three flights from Dubai and Abu Dhabi.</p>
+        <details><summary>Read</summary><div class="body"><p>Fourteen passengers on three flights were found carrying about 4 kg of gold at Bengaluru airport, according to the CISF. That is about the weight of four one-litre bottles of water, with an estimated value of ₹5.5 crore. The unanswered question is how they concealed it; details of any action by Customs are also awaited.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The CISF found gold with 14 passengers at Bengaluru airport.</li><li>The passengers arrived on three flights from Dubai and Abu Dhabi.</li><li>About 4 kg of gold was recovered, valued at an estimated ₹5.5 crore.</li><li>Details of concealment and Customs action are awaited.</li></ul></aside></details>
+        <a class="src" href="https://www.thehindu.com/news/national/karnataka/cisf-foils-gold-smuggling-bid-at-bengaluru-airport-14-passengers-held/article71811653.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Canada and India will cut or eliminate most bilateral tariffs, Carney says</h2>
+    <p class="dek accent">Leaders for the two countries say they have successfully concluded negotiations on a trade deal.</p>
+    <div class="body drop"><p>Leaders for the two countries say they have successfully concluded negotiations on a trade deal.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://s.france24.com/media/display/af032f90-f586-11f1-bab9-efe0e62d6892/w:1024/p:16x9/AP26344572725178.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>Trump seeks a win at Florida G20</h3><p class="dek">A meeting he is set to host comes with a political question.</p>
+        <details><summary>Read</summary><div class="body"><p>Trump is set to host the G20 in Florida on Monday. Reuters describes him as weakened and going to the meeting in search of a win, but the available headlines do not say what would count as one.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Trump is set to host the G20 in Florida on Monday.</li><li>Reuters describes Trump as weakened.</li><li>Reuters says he is in search of a win.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxCbWNpWmljVHZ4dnNWNS1CeVk4N2hsbV9PUzR3RnpQTExRcGNsYTlYeERhbkV1cGw1WXYzaTZtZzMtd2FsWDZoSF8tS3RlTGFWSFhWc3czZjhoQk5OSVI2UVdKanZ5LWpFcVpBMlJuLWU4dVZuTl9pZlFHcThlSGNuWWMzT0QxMkVUTlNTZkw?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Zelenskyy warns partners against welcoming Russia back as Trump presses him to &#x27;make a deal&#x27;</h3><p class="dek">Zelenskyy warns partners against welcoming Russia back as Trump presses him to &#x27;make a deal&#x27; AP News</p>
+        <details><summary>Read</summary><div class="body"><p>Zelenskyy warns partners against welcoming Russia back as Trump presses him to &#x27;make a deal&#x27; AP News</p></div></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPSjRpYk9HX3lBaVJPWnpYTzg5aEc4ZV9WVnVqcUw3a0JfWFYzclVPQ1Y1MXd1djVrOW5RSExKa0QzWlJocEFrYXF3VE5qUHl1RENMLU1EdEh5MzI2NV9HbUhyQkVNRHlRVWo4d3JYdjh4ZVZlRFhTMkFIWnlkdkxnLTRLVWhxMzBpSllCMzNONldmRG5FRzIzcDkybkphSlF5R3c?oc=5" target="_blank" rel="noopener">AP News + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Merz expects little from Trump&#x27;s Miami G20 summit</h3><p class="dek">The guest list is already causing friction.</p>
+        <details><summary>Read</summary><div class="body"><p>South Africa belongs to the G20, yet it will have no delegation at the Miami summit. That leaves the group&#x27;s only African member unrepresented. German Chancellor Friedrich Merz also faces a guest list he dislikes: Donald Trump invited Russia&#x27;s Vladimir Putin, who declined, while Ukraine&#x27;s Volodymyr Zelenskyy was not invited. The meeting is meant to focus on economics, but the invitations have already made politics hard to set aside.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>South Africa is a G20 member and will have no delegation in Miami.</li><li>Trump invited Putin, who declined.</li><li>Zelenskyy was not invited.</li><li>The summit agenda focuses on economic issues.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>U.K. defense chief to warn of more Russian sabotage in Europe</h3><p class="dek">British intelligence expects continued pressure on NATO support for Ukraine.</p>
+        <details><summary>Read</summary><div class="body"><p>Europe&#x27;s support for Ukraine is itself a target. A U.K. defense chief is set to warn that Russia aims to intensify sabotage attacks in Europe, while a declassified British intelligence assessment says the Kremlin will keep trying to weaken NATO support for Ukraine through the coming year. The warning shows how pressure on Ukraine&#x27;s allies can be part of the war, too.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>A U.K. defense chief is set to warn about Russian sabotage in Europe.</li><li>A declassified British assessment expects continued efforts to undermine NATO support for Ukraine.</li><li>The assessment covers the coming year.</li></ul></aside></details>
+        <a class="src" href="https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html" target="_blank" rel="noopener">rss.nytimes.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Hondurans burn sculptures of a Palestinian girl and Earth</h3><p class="dek">Two burning figures carried two messages.</p>
+        <details><summary>Read</summary><div class="body"><p>Why would an anti-war protest burn a sculpture of a Palestinian girl? Hondurans did so during the Giant Chimneys Festival, which runs for three days, and burned a sculpture of the Earth alongside it to raise awareness of climate change. The pairing gave people two concrete images for concerns as large as war and the planet.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Hondurans burned a sculpture of a Palestinian girl in an anti-war protest.</li><li>The burning took place during the three-day Giant Chimneys Festival.</li><li>They also burned a sculpture of the Earth to raise awareness of climate change.</li></ul></aside></details>
+        <a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/13/hondurans-burn-sculpture-of-a-palestinian-girl-in-anti-war-protest?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Eisenkot expected to meet Trump in Florida this month</h2>
+    <p class="dek accent">Officials say the new Israeli prime minister is expected to hold talks with the US president.</p>
+    <div class="body drop"><p>Israel&#x27;s new prime minister, Gadi Eisenkot, is expected to meet President Donald Trump in Florida later this month, officials say. Trump will host the talks, according to AP, but the supplied headlines do not say what the two will discuss.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Gadi Eisenkot is Israel&#x27;s new prime minister.</li><li>Officials expect him to meet Trump in Florida this month.</li><li>AP says Trump will host the talks.</li></ul></aside><a class="src" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://www.thehindu.com/theme/images/og-image.png" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>US-China AI dialogue stalls ahead of Xi-Trump meeting</h3><p class="dek">Washington&#x27;s chip access rules and an Nvidia scandal complicate the talks.</p>
+        <details><summary>Read</summary><div class="body"><p>The US-China AI dialogue has stalled ahead of a Xi-Trump meeting in Miami. Why? Washington&#x27;s rules on access to chips and an Nvidia scandal are complicating the talks.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The US-China AI dialogue has stalled.</li><li>A Xi-Trump meeting is planned in Miami.</li><li>Chip access rules and an Nvidia scandal are complicating talks.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Burns warns chip curbs could prompt Chinese retaliation</h3><p class="dek">Proposed US export restrictions could strain relations with China ahead of the G20 summit.</p>
+        <details><summary>Read</summary><div class="body"><p>Could a rule about advanced chips lead to a wider dispute with China? Former US ambassador to China and NATO Nicholas Burns warned that proposed congressional restrictions on semiconductor exports could strain US-China relations ahead of the G20 summit. He also discussed the Nvidia controversy, the possibility of extending the trade truce and the risk of Chinese retaliation.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Burns is a former US ambassador to China and NATO.</li><li>Congressional restrictions on advanced semiconductor exports have been proposed.</li><li>Burns discussed the risk of Chinese retaliation.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/videos/2026-12-13/burns-warns-chip-curbs-could-trigger-china-retaliation-video" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine)</h3><p class="dek">Rachel Brazil / Knowable Magazine : A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running — Fully automate</p>
+        <details><summary>Read</summary><div class="body"><p>Rachel Brazil / Knowable Magazine : A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running — Fully automate</p></div></details>
+        <a class="src" href="https://www.techmeme.com/261213/p10#a261213p10" target="_blank" rel="noopener">techmeme.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Some Serbian residents return to devastated town to find only the walls standing</h3><p class="dek">Some Serbian residents return to devastated town to find only the walls standing AP News</p>
+        <details><summary>Read</summary><div class="body"><p>Some Serbian residents return to devastated town to find only the walls standing AP News</p></div></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOa0d6UzhtN180ZWdNdnJGMDA1RHRlSHRZc2VWY2o5ajRlQjdJVnV0T3ZXNDV5RFZjQmtxMFN4enhZNmVBQlVBbDhzNGowdEhiWkpKeXk3ZkdMUG9JRHRtcXptUW02TXk5MVJWMWpiZXZtTW9JckZSbmtmeEhXbzRjdGhqQzdxeHpTaVJGZmNYTE1FNkZaa2RVWERuTURXNzZVMVJr?oc=5" target="_blank" rel="noopener">AP News + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Planned US-China AI talks in Miami stall</h3><p class="dek">Beijing questions the talks&#x27; value after Washington gave it no notice of new remote chip access rules.</p>
+        <details><summary>Read</summary><div class="body"><p>Planned US-China AI talks for the G20 in Miami have stalled, according to sources cited by the Financial Times. Beijing questions their value after Washington gave it no notice of new rules on remote access to chips.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The talks were planned for the G20 in Miami.</li><li>The talks have stalled.</li><li>Beijing questions their value.</li><li>Washington gave Beijing no notice of new remote chip access rules.</li></ul></aside></details>
+        <a class="src" href="https://www.techmeme.com/261213/p16#a261213p16" target="_blank" rel="noopener">techmeme.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Dindi&#x27;s water route is settled, but land is still missing</h2>
+    <p class="dek accent">Engineers want Telangana to acquire land for Dindi&#x27;s head works while the choice of where to draw its water is still being discussed.</p>
+    <div class="body drop"><p>Dindi&#x27;s water route has a Cabinet decision behind it and contracts for four work packages. Yet land acquisition for the head works has not begun. How did a project get this far without the land it needs?</p><p>The Telangana Retired Engineers Association wants the State government to act on its decision to draw water from Yedula reservoir in Nagarkurnool district. It has asked the government to acquire land and start the head works, the structures that bring water into the scheme.</p><p>Dindi Lift Irrigation Scheme is meant to move water from the Srisailam reservoir area to Dindi reservoir. The approved project aims to supply drinking water to areas badly affected by fluorosis and water for irrigation in drought-prone areas. Fluorosis can result from drinking water with too much fluoride.</p><p>Here is where the route matters. The original proposal did not name a point where water would enter the scheme. A Cabinet decision in January 2024 fixed that point at Yedula, and a government memo followed in March.</p><p>The planned flow is 0.5 tmc ft a day for 60 days, making 30 tmc ft in a water year. A tmc ft is a billion cubic feet. In other words, each day of pumping would account for one-sixtieth of the planned annual amount.</p><p>The government then approved ₹1,800 crore for head works along the route from Yedula to Pothireddypally check-dam. Tenders were called, and agreements for four packages were concluded in August 2025. But the engineers say acquiring the land would need at least ₹400 crore, and the process has yet to start.</p><p>So why is the route still being discussed? There was talk of drawing water directly from Srisailam and bypassing Yedula. At an October 23 review meeting, Chief Minister A. Revanth Reddy said Dindi would receive water from Yedula, with the same amount lifted from Srisailam into Yedula.</p><p>The association says it understands that another proposal is being examined: lifting water from Narlapur reservoir to a tunnel entry point on the Yedula-to-Pothireddypally route. The source does not say whether the government will adopt that proposal.</p><p>For now, the engineers&#x27; request is concrete. The government has named Yedula and contracted work on that route. The land acquisition needed to build its head works is still waiting to begin.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>A 2024 Cabinet decision fixed Yedula reservoir as Dindi&#x27;s water drawal point.</li><li>Agreements for four head works packages were concluded in August 2025.</li><li>Land acquisition for the head works has not begun and would need at least ₹400 crore.</li><li>The engineers say an alternative route from Narlapur is under examination.</li></ul></aside><a class="src" href="https://www.thehindu.com/news/national/telangana/trea-urges-govt-to-keep-yedula-as-source-for-dindi-lift-irrigation-scheme-to-take-up-land-acquisition-for-head-works/article71811427.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo"><img src="https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797199120.jpg?resize=1920%2C1080&amp;quality=80" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound</h3><p class="dek">For months, investors have looked in vain to a series of pivotal events that they hoped would revive Wall Street’s animal spirits and trigger a year-end rebound in stocks.</p>
+        <details><summary>Read</summary><div class="body"><p>For months, investors have looked in vain to a series of pivotal events that they hoped would revive Wall Street’s animal spirits and trigger a year-end rebound in stocks.</p></div></details>
+        <a class="src" href="https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound" target="_blank" rel="noopener">feeds.bloomberg.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar</h3><p class="dek">One year after the “Sell America” trade coursed through global markets and sparked dire warnings of the end of dollar hegemony, the greenback is soaring into a new year.</p>
+        <details><summary>Read</summary><div class="body"><p>One year after the “Sell America” trade coursed through global markets and sparked dire warnings of the end of dollar hegemony, the greenback is soaring into a new year.</p></div></details>
+        <a class="src" href="https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Kremlin-backed fintech laundered $10bn using Tether</h3><p class="dek">A7 used USDT to help Russian businesses pay for imports despite western sanctions.</p>
+        <details><summary>Read</summary><div class="body"><p>A Kremlin-backed fintech laundered $10bn using Tether, according to the Financial Times headline. Moscow&#x27;s A7 scheme leaned heavily on the stablecoin USDT to help Russian businesses pay for imports despite western sanctions.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The headline reports $10bn in laundering.</li><li>The fintech was Kremlin-backed.</li><li>A7 used USDT to help Russian businesses pay for imports despite western sanctions.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Somalia relaunches its national airline after a 35-year hiatus</h2>
+    <p class="dek accent">Three Somali aircraft have landed at Mogadishu’s international airport to mark the relaunch of the national airline.</p>
+    <div class="body drop"><p>Three Somali aircraft have landed at Mogadishu’s international airport to mark the relaunch of the national airline.</p></div><a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/0a5ca457-4ba1-429a-8b80-cb728337d9a5_9141980e.jpg?itok=StV2fiN8&amp;v=1796867934" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>Sega wants players to vote on what franchise to bring back in 2027</h3><p class="dek">Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote</p>
+        <details><summary>Read</summary><div class="body"><p>Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote</p></div></details>
+        <a class="src" href="https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027" target="_blank" rel="noopener">theverge.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Fossilized vomit reveals the secret lives of Jurassic sea monsters</h3><p class="dek">Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimp</p>
+        <details><summary>Read</summary><div class="body"><p>Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimp</p></div></details>
+        <a class="src" href="https://www.sciencedaily.com/releases/2026/12/261213004704.htm" target="_blank" rel="noopener">sciencedaily.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Scientist urges China to build western water transfer route</h2>
+    <p class="dek accent">The planned route would carry water from the Yangtze River basin to dry areas in north and northwest China.</p>
+    <div class="body drop"><p>Rain is not reaching China&#x27;s arable regions, according to a scientist calling for the planned western section of the South-to-North Water Diversion Project to be built. The route would move water from the Yangtze River basin to dry areas in north and northwest China; Zhang Qiang told a climate symposium it should go ahead to limit losses from extreme weather.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Zhang Qiang called for the project&#x27;s western route to be built.</li><li>The planned route would transfer water from the Yangtze River basin to north and northwest China.</li><li>He linked the proposal to losses from extreme weather.</li></ul></aside><a class="src" href="https://www.scmp.com/news/china/science/article/3377502/china-must-divert-water-tibetan-plateau-northwest-lead-scientist" target="_blank" rel="noopener">scmp.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo"><img src="https://substackcdn.com/image/fetch/$s_!HPwg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc900044-c9cb-4616-a4d6-9468f2d3f644_800x476.png" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>A smaller chatbot beats a bigger one on Emirati customs</h3><p class="dek">Gulf researchers are testing whether chatbots understand everyday speech and manners.</p>
+        <details><summary>Read</summary><div class="body"><p>A chatbot can define a majlis, the room where Arab families receive guests, yet stumble over where a visitor should sit. In an Emirati customs test, a small local chatbot answered 82% of questions correctly, beating an Alibaba model about 10 times its size, which scored 75%. That gap is steering Gulf researchers toward chatbots that understand how people actually speak and behave.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>A majlis is a room where Arab families receive guests.</li><li>A small Arabic chatbot scored 82% on the Emirati test.</li><li>An Alibaba model about 10 times its size scored 75%.</li></ul></aside></details>
+        <a class="src" href="https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds" target="_blank" rel="noopener">restofworld.org ↗</a>
+      </article>
+      <article class="more">
+        <h3>General AI models show a knack for proteins</h3><p class="dek">Claude read protein sequences; GPT-6 helped design new ones.</p>
+        <details><summary>Read</summary><div class="body"><p>Claude correctly guessed the next building block of obscure proteins 54 percent of the time. How did a general AI manage that? It scored just 9 percent on scrambled sequences, suggesting it had learned patterns in real proteins; separately, an OpenAI test found that nearly 11 percent of small proteins designed with GPT-6 bound to their intended targets in the lab. These early results suggest general AI could help scientists read and design proteins.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Claude predicted the next building block in obscure protein sequences with 54 percent accuracy.</li><li>Its accuracy fell to 9 percent on scrambled sequences.</li><li>Nearly 11 percent of minibinders designed with GPT-6 bound to their intended targets in lab tests.</li></ul></aside></details>
+        <a class="src" href="https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/" target="_blank" rel="noopener">singularityhub.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Living brain cells grew around a recording chip</h3><p class="dek">A folded mesh let researchers follow a living network for months.</p>
+        <details><summary>Read</summary><div class="body"><p>Living rat brain cells grew through a folded electronic mesh, and researchers recorded their signals for over six months. Why grow cells around the electronics? The mesh gave around 70,000 neurons room to connect in three dimensions while electrodes recorded and stimulated them, offering a way to study how brain networks compute and possibly guide more energy-efficient AI chips.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The researchers used rat brain cells and a folded mesh with electrodes.</li><li>The device held around 70,000 neurons.</li><li>Researchers recorded activity for over six months.</li></ul></aside></details>
+        <a class="src" href="https://singularityhub.com/2026/12/08/scientists-fuse-living-brain-cells-with-electronics-to-build-a-new-kind-of-computer/" target="_blank" rel="noopener">singularityhub.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>🔥 The bad news years of artificial intelligence</h2>
+    <p class="dek accent">AI&#x27;s harms move at machine speed, its gains at the pace of institutions. That makes for some turbulence.</p>
+    <div class="body drop"><p>AI&#x27;s harms move at machine speed, its gains at the pace of institutions. That makes for some turbulence.</p></div><a class="src" href="https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes" target="_blank" rel="noopener">exponentialview.co ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/8/80/UStanks_baghdad_2003.JPEG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>On this day in 1998: Kosovo War: Yugoslav forces ambushed a group of Kosovo Liberation Army militants attempting to smuggle weapons into Yugoslavia from Albania.</h3><p class="dek">The Kosovo War was an armed conflict in Kosovo that lasted from 28 February 1998 until 11 June 1999. It was fought between the forces of the Federal Republic of Yugoslavia (FRY), which controlled Koso</p>
+        <details><summary>Read</summary><div class="body"><p>The Kosovo War was an armed conflict in Kosovo that lasted from 28 February 1998 until 11 June 1999. It was fought between the forces of the Federal Republic of Yugoslavia (FRY), which controlled Koso</p></div></details>
+        <a class="src" href="https://en.wikipedia.org/wiki/Kosovo_War" target="_blank" rel="noopener">Wikipedia ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>On this day in 2008: Iraq War: Shoes were tossed at U.S. president George W. Bush and Iraqi prime minister Nouri al-Maliki during a press conference in Baghdad.</h2>
+    <p class="dek accent">The Iraq War, also referred to as the Second Gulf War, was a protracted armed conflict in Iraq from 2003 to 2011. It began in March 2003 with the invasion by a United States–led coalition, which resul</p>
+    <div class="body drop"><p>The Iraq War, also referred to as the Second Gulf War, was a protracted armed conflict in Iraq from 2003 to 2011. It began in March 2003 with the invasion by a United States–led coalition, which resul</p></div><a class="src" href="https://en.wikipedia.org/wiki/Iraq_War" target="_blank" rel="noopener">Wikipedia ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://bigthink.com/wp-content/uploads/2026/12/coverroman.jpg?quality=85&amp;w=640" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>A Nepali recruit spent 18 months in Russia&#x27;s army</h3><p class="dek">A student visa led to a war job.</p>
+        <details><summary>Read</summary><div class="body"><p>Prakash Bohora entered Russia on a student visa. On his fifth day, he was taken to a military barracks; his one-year army contract stretched to 18 months, including time on the frontline in Ukraine and nights loading ammunition. He had joined to help pay his family&#x27;s debts, following a Nepali tradition of serving in foreign armies, but this was a war in which he had no stake.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Bohora travelled to Russia on a student visa.</li><li>His army contract was for one year; he served for 18 months.</li><li>He served on the frontline in Ukraine and later loaded ammunition.</li></ul></aside></details>
+        <a class="src" href="https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself" target="_blank" rel="noopener">psyche.co ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>5 science lessons and future hopes from Roman’s first images</h2>
+    <p class="dek accent">Back in 1990, the Hubble Space Telescope launched: the premier flagship mission of NASA, and an observatory that would go on to revolutionize our view of the Universe. In 2021, the JWST launched: a su</p>
+    <div class="body drop"><p>Back in 1990, the Hubble Space Telescope launched: the premier flagship mission of NASA, and an observatory that would go on to revolutionize our view of the Universe. In 2021, the JWST launched: a su</p></div><a class="src" href="https://bigthink.com/starts-with-a-bang/5-science-lessons-future-hopes-roman-images/" target="_blank" rel="noopener">bigthink.com ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">Where physics runs out of answers</h2><p class="dek accent">A useful theory can still leave a question it cannot answer.</p>
+  <div class="body drop"><p>Your phone can work even if you cannot explain everything inside it. Physics has a similar twist: its theories can explain a great deal while leaving some observations unexplained. How do you tell where an answer runs out?</p><p>Sometimes the trouble is theoretical. Scientists have observed something, but their current theories cannot explain it. Other times the trouble is experimental: someone has proposed an explanation, but making a test for it is the hard part.</p><p>Take the Standard Model, a theory of particles. It leaves questions about the absolute mass of neutrinos and the nature of dark matter and dark energy. The question is clear; the answer is still open.</p><p>Then there is a deeper clash. The Standard Model and general relativity, the theory of gravity, do not fit together mathematically. Under extreme conditions, including those associated with the Big Bang and the centers of black holes, both theories break down. That is one way to find the edge of what we know.</p><p>Here is a count you can work through. A group at the Strings 2000 conference proposed 10 problems. As of 2025, none had been conclusively solved. That leaves 0 solved out of 10 over 25 years. Knowing exactly what to ask does not tell you how soon an answer will come.</p><p>Open questions can lead somewhere, though. In 1900, Lord Kelvin pointed to two problems in classical physics. Both were solved within a decade, through special relativity and quantum mechanics. So what would count as evidence that one of today&#x27;s proposed answers has finally solved its problem?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Open problems can be theoretical or experimental.</li><li>The Standard Model and general relativity are mathematically incompatible.</li><li>None of the 10 Strings 2000 problems had been conclusively solved as of 2025.</li><li>Two problems Lord Kelvin identified in 1900 were solved within a decade.</li></ul></aside><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/shorts/Av_CCO3VgNc" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/Av_CCO3VgNc?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Will China develop its own AI chips after Nvidia?</h3><p>A Brookings Institution video poses the question. The feed provides no description.</p><span>Brookings Institution ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=8lfNEwiC9z0" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/8lfNEwiC9z0?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>AI news video lists five names</h3><p>The title names several AI products, but no description was supplied.</p><span>AI Search ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=yZos_m-mdzU" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/yZos_m-mdzU?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Perun examines Russian reporting on the Ukraine war</h3><p>The title promises a comparison between Russian accounts and events on the front lines.</p><span>Perun ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/BEPGw_IvIh0" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/BEPGw_IvIh0?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Tucker Carlson video title links Israel&#x27;s survival to more war</h3><p>The title presents a claim about Israel and war. No description was provided.</p><span>Tucker Carlson ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://www.dawn.com/news/2050946/west-indies-women-beat-pakistan-by-three-wickets-to-clinch-t20i-series-2-1" target="_blank" rel="noopener">West Indies women beat Pakistan by three wickets to clinch T20I series 2-1</a><span>dawn.com</span></li><li><a href="https://www.dawn.com/news/2050965/acc-should-exist-only-if-it-serves-a-purpose-naqvi-casts-doubt-on-asian-cricket-bodys-future" target="_blank" rel="noopener">&#x27;ACC should exist only if it serves a purpose&#x27;: Naqvi casts doubt on Asian cricket body&#x27;s future</a><span>dawn.com</span></li><li><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQUll4V3BQOU5Objl3NlFKZXp2VkxYOXl0czBzMGJuWlMxSXpZQW5aalZEc2dYSkE5SUdPcGY0RnpRNG5qLU5xeGFHTUhXYnBFcHFtc0VwWUZGcHJPWXBlMWZNNEZ4VXBMRV9pc2h4UE5Jc3FBRzl0dldlUjFrRERpSmRGMGRfRFl1aUVWLQ?oc=5" target="_blank" rel="noopener">Marsh retiring from IPL for family reasons</a><span>Reuters</span></li><li><a href="https://www.dhakatribune.com/sport/football/427442/bangladesh-women-s-football-team-head-coach-peter" target="_blank" rel="noopener">Bangladesh women&#x27;s football team head coach Peter Butler dies</a><span>dhakatribune.com</span></li><li><a href="https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar?traffic_source=rss" target="_blank" rel="noopener">Crystal Palace beat Manchester United 2-1 in Premier League relegation spar</a><span>aljazeera.com</span></li></ul></div>
+</section></main>
+<nav class="archive"><a href="../2026-12-13/index.html">← Yesterday</a><span>2026-12-14</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
