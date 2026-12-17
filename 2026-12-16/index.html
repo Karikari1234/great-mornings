@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-12-16</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/910b/live/ab7790a0-f883-11f1-a177-cdd300155b36.jpg')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Wednesday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>&#x27;Some of them I do not like&#x27;: Trump on G20 leaders</h2>
+      <p class="dek">Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>16 December 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li><li><a href="#p15">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/910b/live/ab7790a0-f883-11f1-a177-cdd300155b36.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>&#x27;Some of them I do not like&#x27;: Trump on G20 leaders</h2>
+    <p class="dek accent">Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.</p>
+    <div class="body drop"><p>Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.</p></div><a class="src" href="https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 3 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>Venezuela pardons about 1,000 people detained over protests</h3><div class="body"><p>Most people covered by Venezuela&#x27;s pardon were outside prison: of about 1,000 people pardoned, more than 300 were imprisoned, while the others faced detention including house arrest. A rights group confirmed 141 releases within hours, a step for people detained after the disputed 2024 election, though the full pardon list remains unpublished.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a></li>
+    <li><h3>AfD premier plans &#x27;remigration&#x27; office in Saxony-Anhalt</h3><div class="body"><p>A new office to organise &#x27;remigration&#x27; is among the policies Ulrich Siegmund announced in his first speech as leader of Saxony-Anhalt. The AfD premier has presented a plan, but the available summary and headlines do not say how the office would work.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 4 more ↗</a></li>
+    <li><h3>US immigration agent who shot Alex Pretti charged with second-degree murder</h3><div class="body"><p>Jesus Ochoa, 44, is accused of firing eight times at Pretti, a nurse who was observing immigration agents.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 4 more ↗</a></li>
+    <li><h3>EU countries approve Tesla assisted driving rollout</h3><div class="body"><p>Tesla&#x27;s software can steer, brake, park and follow a route, but a person must stay behind the wheel ready to take over: on Tuesday, every EU country approved its rollout. Tesla says rollout will begin once the European Commission publishes approval, bringing the driver-assistance tool across the bloc while keeping the human responsible for driving.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Avengers: Doomsday pairs reunions with reinvention</h3><div class="body"><p>Reuters describes &quot;Avengers: Doomsday&quot; as bringing two things to Marvel in one film: reunions and reinvention. That pairing gives you the question at the heart of the story: can familiar faces help a superhero film feel new?</p></div><a class="src" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWFRNjlta3ZmXzVTaEx6R0JPZ3lzQWVfZDlqVjdMamExVFJTdzY5OVhlY1JZNEVZeTBSbVZzZ0ZpTXpnSnk4cEdFYUNYVjFnSDVLNy1jVzJQb2VZSDNza2w0LVQ1bTJNY2x0U19ZN2NHMmJiWlBrRmZ4ZTVlcUhpODE2emxkTk93R1dzdXg1VXpRdWg0azlTVlZPaGNQdDA?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Teams race to rescue at least 50 trapped miners after India coalmine blast</h3><div class="body"><p>Rescuers are navigating deep tunnels filled with toxic gas as relatives of missing miners clash with police Dangerously high levels of toxic gases ⁠and difficulties reaching miners trapped deep in a c</p></div><a class="src" href="https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine" target="_blank" rel="noopener">theguardian.com + 3 more ↗</a></li>
+    <li><h3>Trump to host new Israeli Prime Minister Gadi Eisenkot</h3><div class="body"><p>US President Donald Trump has confirmed he’ll host newly elected Israeli Prime Minister Gadi Eisenkot in the coming week</p></div><a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 3 more ↗</a></li>
+    <li><h3>Fury-Joshua fight attracts 21M global viewers on Netflix, far fewer than for Paul-Joshua</h3><div class="body"><p>Fury-Joshua fight attracts 21M global viewers on Netflix, far fewer than for Paul-Joshua AP News</p></div><a class="src" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQNzJuTHBLNFZEUzY5RXlRejM2cERQRGx0aEQzWjcwMEt1NWVVWXVMYTg0MmZRVWlobklWRGYyZFlVUE1na3l5Vk5XQzY5NnNoMk5vSVZaemNMS1oyZHZSWndhTV94UjhTT1JmZEQzZFhERlJMUVY2WEZtTkZqdVZBOXFCQ1N5MzRfbkNDUEhlYThpZ1dRQzJwTzAzd2tlVFpp?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a></li>
+    <li><h3>Families of detained scholars in China look to Trump</h3><div class="body"><p>Both the United States and China are courting each other&#x27;s scientists while arresting scholars on charges described as seemingly flimsy. Families of detained scholars in China are looking to President Trump ahead of his Monday meeting with Xi Jinping at the Group of 20 summit in Miami. For those families, the contradiction is personal.</p></div><a class="src" href="https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html" target="_blank" rel="noopener">rss.nytimes.com + 2 more ↗</a></li>
+    <li><h3>G20 summit opens with leaders split on AI governance, trade and Ukraine</h3><div class="body"><p>G20 summit opens with leaders split on AI governance, trade and Ukraine AP News</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/15/952283599_1865941804481413_7154284652726524655_n.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>NCP demands arrests after fire at leader&#x27;s family home</h3><p class="dek">Akhter Hossen blames Awami League activists and presses the government to act.</p>
+        <details><summary>Read</summary><div class="body"><p>The room where NCP leader Sarjis Alam usually stays was set on fire while his parents were inside, party colleague Akhter Hossen alleges. The fire broke out at Sarjis&#x27;s family home in Panchagarh. Akhter blamed Awami League activists, demanded arrests and warned that without government action, Bangladesh could see more bloodshed.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>A fire broke out at Sarjis Alam&#x27;s family home in Panchagarh.</li><li>Akhter Hossen said Sarjis&#x27;s parents were inside the room.</li><li>Akhter demanded arrests over alleged attacks on NCP leaders.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/politics/427682/ncp-warns-awami-league-could-turn-bangladesh-into" target="_blank" rel="noopener">dhakatribune.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Bangladesh receives 372 tonnes of sacrificial meat from Saudi Arabia for underprivileged people</h3><p class="dek">Part of the consignment has already been distributed in Chattogram, with further distribution planned across the country’s other regions.</p>
+        <details><summary>Read</summary><div class="body"><p>Part of the consignment has already been distributed in Chattogram, with further distribution planned across the country’s other regions.</p></div></details>
+        <a class="src" href="https://www.tbsnews.net/foreign-policy/bangladesh-receives-372-tonnes-sacrificial-meat-saudi-arabia-underprivileged-people" target="_blank" rel="noopener">tbsnews.net + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Hasina&#x27;s possible return deepens Bangladesh&#x27;s political divide</h3><p class="dek">The former prime minister&#x27;s return is still uncertain.</p>
+        <details><summary>Read</summary><div class="body"><p>Sheikh Hasina&#x27;s return has yet to happen, but Reuters says the plan is already deepening Bangladesh&#x27;s political divide. Hasina was ousted as prime minister, and another outlet describes her return as possible.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Sheikh Hasina was ousted as prime minister.</li><li>Reuters describes her return as planned.</li><li>Another outlet describes her return as possible.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbV8xbW5aTWIxMjZGNE1vZlE1MU1BNHhheC01anpDRlZjQm9vNnBzN0F3QmozYXIyaEUwbHN1NEV5WWVHdFRNeWFwSEFhckhXY3I1b1lZdzhudVF4QWx2RFdoUzEyOGZ3V3lSeTh4Y3FOeTJVZ1VWVTQyNU1CdEdSVGtwQkdPeVFWbVlwRDhJZDdJVXd6cGVQOGlZNFBOWDdNdjlBYnZQVy12ZzFEYnhpdVQtQjdVOURaVTJOWWFBc08?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Bangladesh Bank warns banks over dollar buying</h3><p class="dek">Dollar prices rose despite adequate supply, the central bank says.</p>
+        <details><summary>Read</summary><div class="body"><p>Dollar prices rose even though Bangladesh Bank says the market had enough dollars. It says some banks paid more to collect remittance dollars, pushing up rates in pursuit of profit. The bank warned of fines and sold dollars from reserves, bringing the rate below Tk125 for one dollar. That is the puzzle: buyers can push up a price even when supply is adequate.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Bangladesh Bank said some banks paid higher prices for remittance dollars.</li><li>The central bank warned banks of possible fines.</li><li>It sold dollars from reserves, bringing the exchange rate below Tk125.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/business/banks/427641/bb-instructs-banks-to-curb-dollar-buying" target="_blank" rel="noopener">dhakatribune.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Rare-earth shortages raise stakes for Trump&#x27;s meeting with Xi</h3><p class="dek">A sharp metals price gap comes with a possible threat to chip production.</p>
+        <details><summary>Read</summary><div class="body"><p>Some metals have soared to more than 100 times their price in China. That helps explain the stakes of Trump&#x27;s meeting with Xi: rare-earth shortages could disrupt supplies and threaten production of Nvidia&#x27;s advanced chips.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Some metals cost more than 100 times their price in China.</li><li>Rare-earth shortages raise the stakes for Trump&#x27;s meeting with Xi.</li><li>Supply disruptions could threaten production of Nvidia&#x27;s advanced chips.</li></ul></aside></details>
+        <a class="src" href="https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html" target="_blank" rel="noopener">rss.nytimes.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Porwar accuses Hasina of funding bomb attacks and arson</h2>
+    <p class="dek accent">The Jamaat leader also faults the government over public safety.</p>
+    <div class="body drop"><p>Jamaat leader Porwar says Hasina is funding bomb attacks and arson with money siphoned out of Bangladesh. He also accuses the government of failing to protect people and public property.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Porwar is a Jamaat leader.</li><li>He accuses Hasina of funding bomb attacks and arson.</li><li>He says the money was siphoned out of Bangladesh.</li><li>He faults the government for failing to protect people and public property.</li></ul></aside><a class="src" href="https://www.tbsnews.net/bangladesh/hasina-funding-bomb-attacks-arson-money-siphoned-out-bangladesh-porwar-1634311" target="_blank" rel="noopener">tbsnews.net ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo"><img src="https://th-i.thgim.com/public/incoming/gjf813/article71815683.ece/alternates/LANDSCAPE_1200/G2__Summit_Trump_37883.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>India-EU trade deal: The real test begins for Indian firms</h3><p class="dek">Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?</p>
+        <details><summary>Read</summary><div class="body"><p>Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?</p></div></details>
+        <a class="src" href="https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">rss.dw.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Pakistan reviews data-based loans for small exporters</h3><p class="dek">Officials are testing whether business records can help firms get credit.</p>
+        <details><summary>Read</summary><div class="body"><p>About 99 out of every 100 businesses in Pakistan are small or medium enterprises, yet many struggle to get loans. Finance Minister Muhammad Aurangzeb called for lenders to use verified invoices and trade records to assess them, while officials reviewed a pilot for exporters linked to a Rs300 billion export finance allocation. The hope is that a firm&#x27;s sales can help prove it can repay when it lacks conventional collateral.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>SMEs account for about 99pc of businesses in Pakistan.</li><li>Officials reviewed a digital credit assessment pilot for SME exporters.</li><li>The pilot sits within a Rs300 billion export finance allocation.</li></ul></aside></details>
+        <a class="src" href="https://www.dawn.com/news/2051403/finance-minister-stresses-facilitation-of-financing-for-smes-supporting-export-oriented-enterprises" target="_blank" rel="noopener">dawn.com + 2 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>India, US finalise interim trade deal: what&#x27;s in it for both sides?</h2>
+    <p class="dek accent">India, US finalise interim trade deal: what&#x27;s in it for both sides? Reuters</p>
+    <div class="body drop"><p>India, US finalise interim trade deal: what&#x27;s in it for both sides? Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTdaaUxLZ2tGbTh0VWotb0lweEpJSEFiSFpsZlNZT3FVNmFpSmZlbkJuNUR1WjZtUzgwemYtd3JydmxBYTZ1aWJ5SlJHa3JnQWRGLTBXa09tQ3FzUVU0YzZFaTRXVTFyRnR6TTdJNmpMaE03Q0tPdC1fTkEtd0F1dWdaMnMzR2ZBS0t4TC1xWmItdE12b0ZORGRwMjZtNFZLX2g5cTZ5WG9oT0VOTUc1NnlDcw?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b71ca3af6a701be1ac0421a9e8f9e1ea" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>Russia and Ukraine begin largest prisoner exchange of the war</h3><p class="dek">The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.</p>
+        <details><summary>Read</summary><div class="body"><p>The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.</p></div></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Israel and EU promise to repair strained ties</h3><p class="dek">The EU wants to see action in Gaza and the West Bank.</p>
+        <details><summary>Read</summary><div class="body"><p>Israel&#x27;s former foreign minister cut off contact with Kaja Kallas. Now she is the first foreign dignitary to visit Israel&#x27;s new government, whose foreign minister, Yair Lapid, promises to repair ties with the EU, Israel&#x27;s largest trading partner. Can that promise hold? The EU expects Israel to implement a Gaza peace plan, return withheld Palestinian tax revenues and stop settler violence in the West Bank.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Former foreign minister Gideon Saar cut off contact with Kallas.</li><li>Kallas met Israel&#x27;s new foreign minister, Yair Lapid.</li><li>The EU is Israel&#x27;s largest trading partner.</li><li>The EU expects specific action on Gaza and the West Bank.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>G20 declaration leaves out Ukraine war</h3><p class="dek">Leaders spoke about the invasion. Their declaration did not.</p>
+        <details><summary>Read</summary><div class="body"><p>A 3,000-word declaration from the G20 summit did not mention Ukraine once, even after leaders spoke against Russia&#x27;s invasion. The White House published it hours after photos of US secretary of state Marco Rubio and Vice-President JD Vance in friendly conversation with Russian foreign minister Sergei Lavrov drew criticism. What leaders said aloud about the war never made it into the summit&#x27;s written declaration.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The White House published a 3,000-word G20 declaration.</li><li>The declaration did not mention Ukraine or Russia&#x27;s invasion.</li><li>Photos of Rubio and Vance with Lavrov drew criticism.</li></ul></aside></details>
+        <a class="src" href="https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches" target="_blank" rel="noopener">theguardian.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war</h3><p class="dek">EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war Reuters</p>
+        <details><summary>Read</summary><div class="body"><p>EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war Reuters</p></div></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say</h3><p class="dek">EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say Reuters</p>
+        <details><summary>Read</summary><div class="body"><p>EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say Reuters</p></div></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Trump says Putin wants a deal more than Zelenskyy</h2>
+    <p class="dek accent">Closing the G20, Trump questioned Zelenskyy&#x27;s willingness to make peace and left possible AI rules with China undecided.</p>
+    <div class="body drop"><p>Donald Trump said he believes Vladimir Putin wants a deal to end Russia&#x27;s war with Ukraine. He said he does not believe Ukraine&#x27;s president, Volodymyr Zelenskyy, wants one now. The surprising part is which leader Trump named as the obstacle.</p><p>The US president made those remarks at a news conference in Doral, Florida, after hosting this year&#x27;s G20 summit. The G20 brings leaders together to discuss shared problems. This time, Trump was asked whether Putin was willing to take part in a deal.</p><p>His answer was about both men. &quot;I believe that Putin wants to make a deal. I don&#x27;t believe that Zelenskyy wants to make a deal now,&quot; Trump said. That tells you what Trump thinks; it does not establish what either leader would accept.</p><p>Here&#x27;s the puzzle. A deal to end a war requires the parties to agree, but their willingness is something each side can dispute. Trump had already said Zelenskyy had a role in stopping the war. Britain&#x27;s No 10 rejected his claim that Ukraine was partly to blame for the war with Russia not ending.</p><p>The disagreement matters because Trump is identifying where he thinks the blockage lies. If you take his words literally, he sees Putin as more ready to make a deal than Zelenskyy. The source gives no terms for such a deal, so there is no proposal here to judge.</p><p>Trump also had another possible agreement on his mind: rules for artificial intelligence with China. He said he would discuss AI guardrails with Chinese president Xi Jinping over dinner. Guardrails are limits meant to keep a technology within agreed bounds, though Trump did not set out specific ones.</p><p>Asked whether proposals would come from the dinner, Trump said future guardrails &quot;depend on what China does.&quot; He described the question as whether the countries wanted mutual guardrails or none. A discussion about rules is still some distance from rules both sides have accepted.</p><p>Those are separate issues, with different people across the table. But in each case, Trump spoke about an agreement through the other party&#x27;s willingness: what he believes Zelenskyy wants, and what China might do. His words leave the terms of either agreement open.</p><p>The Xi dinner followed the summit, according to the live report. What it would produce was still unanswered in the news conference account. For now, the clearest thing Trump offered on AI was the choice he said the two countries faced: mutual guardrails, or no guardrails.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Trump said he believes Putin wants a deal and Zelenskyy does not want one now.</li><li>Britain&#x27;s No 10 rejected Trump&#x27;s claim that Ukraine was partly to blame for the war not ending.</li><li>Trump said he would discuss possible AI guardrails with Xi Jinping.</li><li>Trump said future AI guardrails depend on what China does.</li></ul></aside><a class="src" href="https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates" target="_blank" rel="noopener">theguardian.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://static01.nyt.com/images/2026/12/15/multimedia/15dc-ai-gfbw/15dc-ai-gfbw-facebookJumbo.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>Nvidia offers Amazon up to a year to pay for AI chips</h3><p class="dek">Reuters cites a Financial Times report on the offer.</p>
+        <details><summary>Read</summary><div class="body"><p>Amazon could get up to a year to pay for Nvidia&#x27;s AI chips, according to a Financial Times report cited by Reuters. The available summary gives no other terms of the offer.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Nvidia made the offer to Amazon.</li><li>The payment period could be up to a year.</li><li>The offer concerns AI chips.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOZWFmMmVRSFFHQVhoWVdwenplb2xZZUN0ZHdOcXZXbkxEWEdValdnQzBIZW41M1IzcnlTejk4STRHQWFHX2daZ09rNGFnNmVTcnZXRE0xdVpxV014WnZCekg0S2s5dzVlS2F5NS1EdUVVNnAtVmNnakhZSjZaN1ZRUEFtemJIYS1ZLVlSdnVBMC00RmhYUWRtN1ZqNDBXX3ZnUVo2QVZfXzBoNTR3OEN3cG9UNA?oc=5" target="_blank" rel="noopener">Reuters ↗</a>
+      </article>
+      <article class="more">
+        <h3>Super Micro&#x27;s lobbying surged during chip smuggling scrutiny</h3><p class="dek">Its spending jumped as former company figures faced charges.</p>
+        <details><summary>Read</summary><div class="body"><p>Super Micro spent 190 times more on Washington lobbying in the first nine months of 2026 than in all of 2025. The $1.9 million push came as prosecutors charged former company figures with conspiring to smuggle servers containing advanced Nvidia chips to China. Super Micro was not charged; its lobbying covered export controls, but the filings do not tie that work to the investigation.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Super Micro spent about $1.9 million on lobbying in the first nine months of 2026, up from about $10,000 in all of 2025.</li><li>Former company figures were charged in an alleged chip smuggling scheme.</li><li>Super Micro was not charged.</li></ul></aside></details>
+        <a class="src" href="https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny" target="_blank" rel="noopener">feeds.npr.org ↗</a>
+      </article>
+      <article class="more">
+        <h3>Nvidia AI chips reach China despite US export controls</h3><p class="dek">DW examines how the chips get through and Washington&#x27;s efforts to restrict remote access.</p>
+        <details><summary>Read</summary><div class="body"><p>Nvidia&#x27;s advanced AI chips are reaching China despite US export controls. How? DW examines weaknesses in the supply chain and chip smuggling, while Washington is also trying to restrict remote access.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>US export controls apply to Nvidia&#x27;s advanced AI chips.</li><li>The chips reach China despite those controls.</li><li>DW examines supply chain weaknesses and chip smuggling.</li><li>Washington is trying to restrict remote access.</li></ul></aside></details>
+        <a class="src" href="https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">rss.dw.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Galileo brings chats from four AI apps together</h3><p class="dek">A new beta organizes conversations you import.</p>
+        <details><summary>Read</summary><div class="body"><p>Your AI chats do not have to stay scattered across apps. Former Microsoft executive Joe Belfiore and his son have launched a beta of Galileo, which organizes chats imported from four services: ChatGPT, Claude, Gemini and Copilot. If you use more than one chatbot, that gives your conversations a place together.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Joe Belfiore and his son launched Galileo in beta.</li><li>Galileo organizes imported AI chats.</li><li>It accepts chats from ChatGPT, Claude, Gemini and Copilot.</li></ul></aside></details>
+        <a class="src" href="https://www.techmeme.com/261215/p42#a261215p42" target="_blank" rel="noopener">techmeme.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million</h3><p class="dek">Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push</p>
+        <details><summary>Read</summary><div class="body"><p>Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push</p></div></details>
+        <a class="src" href="https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html" target="_blank" rel="noopener">cnbc.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>AI companies say Russian firm used AI to recruit men</h2>
+    <p class="dek accent">The reported drive sought men to fight in Ukraine.</p>
+    <div class="body drop"><p>Anthropic, OpenAI and Meta have jointly described a Russian recruitment drive that used AI tools to trick young men in Africa and elsewhere into fighting in Ukraine. The available headlines do not explain how the firm used those tools.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Reuters attributes the claim about a Russian firm to AI companies.</li><li>Anthropic, OpenAI and Meta jointly described the drive.</li><li>Another outlet&#x27;s headline says it targeted young men in Africa and elsewhere.</li></ul></aside><a class="src" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOOU5kejlzdENSdlZWRFlKUVFVS2R2dnRGNG5EVU8tek5leEhONnRHaEZCWUp3V0thOTlmZzBMOElwQkRzbDREZ0tOZnRsVDBleWtiejhXNVhUeHdiUG1fLUI0bkxWMDUyelFVRlBxSDlReUVpQkhQWHNQSEJoMVk2RVZ5NDMwN0R0d0tnQ0hOR2FsVUhjdnp1RW5OU3p0YjdndExQRHJUMlpBWWRYZmJRc1JTYlgtZw?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo nophoto"><span>Gold rises on bargain hunting; inflation fears keep Fed hike</span></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>Asian stocks fall on rate and AI cost worries</h3><p class="dek">Persistent US inflation and the cost of building data centers weighed on markets.</p>
+        <details><summary>Read</summary><div class="body"><p>Asian stocks fell while oil traded near a four-month low. Why were shares under pressure? Persistent US inflation raised the prospect of more Federal Reserve interest-rate hikes, adding to worries about the cost of building data centers for the AI boom. US stocks also fell for a second day, according to another outlet&#x27;s headline.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Asian stocks fell.</li><li>Persistent US inflation raised the prospect of further Fed rate hikes.</li><li>Investors were concerned about data-center buildout costs.</li><li>Oil traded near a four-month low.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Bond market recession warning nears without much alarm</h3><p class="dek">The inverted yield curve is close to flashing a warning for the first time in about two years.</p>
+        <details><summary>Read</summary><div class="body"><p>A bond-market recession warning is close to flashing for the first time in about two years, yet it is not really scaring anybody. The signal is an inverted yield curve. Bond traders are also betting on a December rally that would drive down 10-year yields, but the available headlines do not explain the calm.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The signal is an inverted yield curve.</li><li>It is close to flashing a warning for the first time in about two years.</li><li>Bond traders are betting on a December rally that would lower 10-year yields.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/articles/2026-12-15/bond-market-recession-signal-inverted-yield-curve-isn-t-scary-this-time" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>A fake job offer led a couple into the world of Southeast Asia&#x27;s scam compounds</h3><p class="dek">Thousands of people are lured into Southeast Asia&#x27;s scam compounds through fake job offers. A Thai couple tells NPR how they were trafficked to Cambodia and forced to help launder money from online fr</p>
+        <details><summary>Read</summary><div class="body"><p>Thousands of people are lured into Southeast Asia&#x27;s scam compounds through fake job offers. A Thai couple tells NPR how they were trafficked to Cambodia and forced to help launder money from online fr</p></div></details>
+        <a class="src" href="https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds" target="_blank" rel="noopener">feeds.npr.org ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Gold rises on bargain hunting; inflation fears keep Fed hike bets alive</h2>
+    <p class="dek accent">Gold rises on bargain hunting; inflation fears keep Fed hike bets alive Reuters</p>
+    <div class="body drop"><p>Gold rises on bargain hunting; inflation fears keep Fed hike bets alive Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bd9e/live/413b45f0-f8a2-11f1-bf9a-b5a2f62eb40e.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>Rune Hana wins Antarctic marathon in about -17°C</h3><p class="dek">The men&#x27;s winner finished in three hours, 15 minutes and 41 seconds.</p>
+        <details><summary>Read</summary><div class="body"><p>Rune Hana won a marathon in about -17°C, 17 degrees below water&#x27;s freezing point. The Norwegian took the men&#x27;s title at the 21st Antarctic Ice Marathon in three hours, 15 minutes and 41 seconds. That temperature is the detail to carry with the time: it tells you the conditions in which Hana ran.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Rune Hana is Norwegian.</li><li>He won the men&#x27;s title at the 21st Antarctic Ice Marathon.</li><li>The temperature was about -17°C.</li><li>His winning time was three hours, 15 minutes and 41 seconds.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/sport/athletics/videos/cm894zyzz5jvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution</h3><p class="dek">Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04069-w We asked scientists at the world’s biggest AI research conference for their predictions.</p>
+        <details><summary>Read</summary><div class="body"><p>Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04069-w We asked scientists at the world’s biggest AI research conference for their predictions.</p></div></details>
+        <a class="src" href="https://www.nature.com/articles/d41586-026-04069-w" target="_blank" rel="noopener">nature.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>European ministers vote to plan astronaut programme without Nasa or SpaceX</h2>
+    <p class="dek accent">The vote calls for plans for a regional space programme.</p>
+    <div class="body drop"><p>Could Europe send astronauts to space without Nasa or SpaceX? European ministers have voted to develop plans for a regional programme to do that. For now, the decision is to plan the programme, not to launch astronauts.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>European ministers voted.</li><li>The vote was to develop plans.</li><li>The proposed programme would send astronauts to space without Nasa or SpaceX.</li></ul></aside><a class="src" href="https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo nophoto"><span>Imperial Oil forecasts higher 2027 output despite weaker pri</span></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>AI&#x27;s harms could outpace its gains for years</h3><p class="dek">The speed of harm and benefit may be very different.</p>
+        <details><summary>Read</summary><div class="body"><p>What if the wait for AI to pay off is itself part of the damage? In writer Azeem Azhar&#x27;s most pessimistic model, a typical household waits 29 years, nearly three decades, before AI&#x27;s gains outweigh its harms. His concern is that people can exploit new tools quickly, while companies and institutions need time to turn them into benefits households can feel.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Azhar argues that AI&#x27;s harms are arriving faster than its benefits.</li><li>His model explores six scenarios.</li><li>In its most pessimistic scenario, the typical household waits 29 years for gains to outweigh harms.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article>
+      <article class="more">
+        <h3>Tech Giants Want Your AI Context to Follow You Between Tools</h3><p class="dek">Choosing an AI agent could soon be less about committing to a platform and more about picking the best tool for the job. The post Tech Giants Want Your AI Context to Follow You Between Tools appeared </p>
+        <details><summary>Read</summary><div class="body"><p>Choosing an AI agent could soon be less about committing to a platform and more about picking the best tool for the job. The post Tech Giants Want Your AI Context to Follow You Between Tools appeared </p></div></details>
+        <a class="src" href="https://singularityhub.com/2026/12/14/tech-giants-want-your-ai-context-to-follow-you-between-tools/" target="_blank" rel="noopener">singularityhub.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Gentler immune cells reduced Alzheimer’s buildup in mice</h3><p class="dek">Redesigned cells stayed in the brain for months.</p>
+        <details><summary>Read</summary><div class="body"><p>Less aggressive immune cells got into mouse brains and stayed for at least 90 days. After 10 days, redesigned CAR T cells reached brain levels more than 6,000 times those of conventional CAR T cells. Versions that activated the brain’s own immune cells also reduced toxic buildup in an Alzheimer’s mouse model, suggesting a possible way to get treatments past the brain’s protective barrier.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The redesigned cells persisted in mouse brains for at least 90 days.</li><li>Their brain levels were more than 6,000 times those of conventional CAR T cells after 10 days.</li><li>A version of the cells reduced toxic buildup in an Alzheimer’s mouse model.</li></ul></aside></details>
+        <a class="src" href="https://singularityhub.com/2026/12/15/these-engineered-immune-cells-cleared-toxic-alzheimers-plaques-in-mice/" target="_blank" rel="noopener">singularityhub.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Imperial Oil forecasts higher 2027 output despite weaker price outlook</h2>
+    <p class="dek accent">The company&#x27;s output forecast rises even as its outlook for crude prices weakens.</p>
+    <div class="body drop"><p>Imperial Oil expects to produce more oil in 2027 even as its outlook for crude prices weakens. The available summary does not explain why the company expects output to rise.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Imperial Oil forecasts higher output in 2027.</li><li>Its crude price outlook is weaker.</li></ul></aside><a class="src" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1pzeUY4ZkpRRjBXXy1pN1NUN2RJazlDQS16Y3VPVWpONW1VbnJCVWJsZUJQMUc3UW5HOVZYZ3Rqa3pJX1JiTUpvOFJ3NkRGbF9hWXRMMU9MaDZGQlZ1S2lYMUhRbUVfMlhYS0JLYWhJbXVBaDl6ZFJJN3NSRG9sQ3I0d0Y0c0FTN19kNFUwdU5iSk9rOXJBdVp5NWYzQU05dlJkb2ZlbFlxbmhmZlNGNg?oc=5" target="_blank" rel="noopener">Reuters ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://upload.wikimedia.org/wikipedia/en/9/9d/Vincas_Mickevicius-Kapsukas_around_1918-1919.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>Russia captured Prussia&#x27;s last major Baltic port</h3><p class="dek">One port gives a global war a human scale.</p>
+        <details><summary>Read</summary><div class="body"><p>The Seven Years&#x27; War stretched from Europe to North America and the Indian subcontinent, yet one of its losses can be named in a word: Kolberg. In 1761, Russian forces captured the port after a four-month siege. For Prussia, that meant losing its last major port on the Baltic Sea.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Russian forces captured Kolberg in 1761.</li><li>The siege lasted four months.</li><li>Kolberg was Prussia&#x27;s last major Baltic port.</li><li>The Seven Years&#x27; War extended beyond Europe.</li></ul></aside></details>
+        <a class="src" href="https://en.wikipedia.org/wiki/Seven_Years&#x27;_War" target="_blank" rel="noopener">Wikipedia ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>On this day in 1918: Vincas Mickevičius-Kapsukas declared the formation of the Lithuanian Soviet Socialist Republic, a puppet state created by Soviet Russia to justify the Lithuanian–Soviet War.</h2>
+    <p class="dek accent">Vincas Mickevičius, known under his pen name Kapsukas, was a Lithuanian communist political activist, publicist, and revolutionary.</p>
+    <div class="body drop"><p>Vincas Mickevičius, known under his pen name Kapsukas, was a Lithuanian communist political activist, publicist, and revolutionary.</p></div><a class="src" href="https://en.wikipedia.org/wiki/Vincas_Mickevi%C4%8Dius-Kapsukas" target="_blank" rel="noopener">Wikipedia ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://bigthink.com/wp-content/uploads/2026/12/LZ-inner-photomultiplier.jpg?quality=85&amp;w=640" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>Ukraine’s 5 defense options to counter Russia’s brutal air campaign as winter looms</h3><p class="dek">Rescue workers put out a fire of burning cars after a Russian strike in Kyiv on Dec. 2, 2026. AP Photo/Evgeniy Maloletka With the war in Ukraine deep into its fifth year and progress on the battlefiel</p>
+        <details><summary>Read</summary><div class="body"><p>Rescue workers put out a fire of burning cars after a Russian strike in Kyiv on Dec. 2, 2026. AP Photo/Evgeniy Maloletka With the war in Ukraine deep into its fifth year and progress on the battlefiel</p></div></details>
+        <a class="src" href="https://theconversation.com/ukraines-5-defense-options-to-counter-russias-brutal-air-campaign-as-winter-looms-298215" target="_blank" rel="noopener">theconversation.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Listen — Direct detection dark matter searches</h2>
+    <p class="dek accent">Astrophysically, the evidence in support of dark matter in our Universe is overwhelming, coming from an extraordinary suite of independent lines of evidence. But as far as the nature of dark matter go</p>
+    <div class="body drop"><p>Astrophysically, the evidence in support of dark matter in our Universe is overwhelming, coming from an extraordinary suite of independent lines of evidence. But as far as the nature of dark matter go</p></div><a class="src" href="https://bigthink.com/starts-with-a-bang/listen-direct-detection-dark-matter-searches/" target="_blank" rel="noopener">bigthink.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">Why physics has open problems</h2><p class="dek accent">Some questions need a better explanation. Others need an experiment we can actually do.</p>
+  <div class="body drop"><p>A hot mug warms your hands. You can observe the heat moving without knowing every rule behind it. Physics begins with observations like that, then tries to find explanations that keep working elsewhere.</p><p>Here is the twist: an open problem can mean different things. Sometimes a theory cannot explain what we observe. Sometimes we have a proposed explanation but cannot yet make the experiment needed to test it.</p><p>Take a concrete example. In 1900, Lord Kelvin pointed to two problems. There was no evidence for the proposed medium called aether, and a theory was failing to predict how much heat solids could hold. Within a decade, special relativity and quantum mechanics had resolved them. Two problems named, two problems solved.</p><p>Now for a harder kind of gap. The Standard Model describes particles, while general relativity describes gravity. Their mathematical frameworks are inconsistent, and both break down under extreme conditions such as those associated with the Big Bang and the centers of black holes.</p><p>That does not make either theory useless. It tells you where an explanation has reached its limit. Questions about the absolute mass of neutrinos and the nature of dark matter and dark energy remain open too.</p><p>So what would count as progress on one of these questions: a new explanation, an experiment that can test it, or both?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Open problems can be theoretical or experimental.</li><li>Kelvin identified two problems in 1900; both were resolved within a decade.</li><li>The Standard Model and general relativity are mathematically inconsistent.</li><li>The nature of dark matter and dark energy remains open.</li></ul></aside><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/shorts/SZRYqwNGxJ4" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/SZRYqwNGxJ4?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video title cites 69 U.S. drone losses</h3><p>The title gives a count, but no description explains it.</p><span>Afterburn Defense ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/icK4nMk0hfk" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/icK4nMk0hfk?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video raises civil war question over Israeli unrest</h3><p>The titles connect claims of riots and ministerial threats to a dispute over Benjamin Netanyahu&#x27;s hold on power.</p><span>KAY Rated ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/g5Idfw8QPbA" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/g5Idfw8QPbA?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video asks if Tucker is a national security threat</h3><p>The title poses a question; no description was provided.</p><span>Tucker Carlson ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=nZ7w6HxRoNU" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/nZ7w6HxRoNU?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video title promises an OpenAI Skydive demo</h3><p>The available title points to a live demo and use cases.</p><span>Varun Mayya ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://www.dhakatribune.com/sport/cricket/427670/trott-replaces-simmons-as-bangladesh-head-coach" target="_blank" rel="noopener">Trott replaces Simmons as Bangladesh head coach</a><span>dhakatribune.com</span></li><li><a href="https://www.dhakatribune.com/sport/cricket/427671/bangladesh-women-suffer-3-0-t20i-whitewash-against" target="_blank" rel="noopener">Bangladesh women suffer 3-0 T20I whitewash against New Zealand</a><span>dhakatribune.com</span></li><li><a href="https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment" target="_blank" rel="noopener">Man City reach Carabao Cup semifinals -- and it might mean more than any Premier League result</a><span>espn.com</span></li><li><a href="https://www.espn.com/espn/feature/story/_/id/30423107/ncaa-women-bracketology-2027-women-college-basketball-projections" target="_blank" rel="noopener">Bracketology: How the Players Era could shake up (or lock in) the top two lines</a><span>espn.com</span></li><li><a href="https://www.bbc.co.uk/sport/cricket/articles/cwx2e8lkk5v2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Ex-England batter Trott appointed Bangladesh coach</a><span>feeds.bbci.co.uk</span></li></ul></div>
+</section>
+<section class="page plain" id="p15" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">The gap between a headline and a change</h2><p class="dek accent">Announcements are easy to see. The processes that give them force take longer to notice.</p>
+  <div class="body drop"><p>Venezuela announced about 1,000 pardons, while a rights group confirmed 141 releases within hours. The difference is a useful place to start looking at the world right now. A decision can make news before you can see its full effect. That does not make the decision meaningless. It means the announcement is the start of a story about what happens next.</p><p>There is a second gap between what people say and what they can agree to put in writing. The G20 declaration left out the Ukraine war, though leaders spoke about the invasion. A shared document tells you something a speech cannot: which words made it through a group with different interests. The missing words are part of the news, too.</p><p>Then there is the question of who carries responsibility when a rule meets real life. EU countries approved Tesla&#x27;s assisted driving rollout, but the driver must still take over when needed. Approval lets a system operate. It does not remove the need for a person to respond when the system reaches its limit. You can learn a great deal from that handoff.</p><p>And some pressures build well before anyone calls a meeting. Rare-earth shortages have raised the stakes for Trump&#x27;s meeting with Xi because chip production could be threatened. The meeting has a date; the supply of materials is a slower process. News naturally gives us the dated event. Understanding comes from seeing what was already pressing on it. For any headline, what has been happening long enough to make this moment matter?</p></div></article>
+</section></main>
+<nav class="archive"><span>← Yesterday</span><span>2026-12-16</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
