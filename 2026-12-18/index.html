@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-12-18</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Friday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>New Epstein files bill becomes law after US Congress overrides Trump veto</h2>
+      <p class="dek">The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims&#x27; privacy at risk and opened officials to legal &quot;attack&quot;.</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>18 December 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li><li><a href="#p15">Faith</a></li><li><a href="#p16">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>New Epstein files bill becomes law after US Congress overrides Trump veto</h2>
+    <p class="dek accent">The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims&#x27; privacy at risk and opened officials to legal &quot;attack&quot;.</p>
+    <div class="body drop"><p>The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims&#x27; privacy at risk and opened officials to legal &quot;attack&quot;.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 9 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>Sara Duterte removed and barred from Philippine public office</h3><div class="body"><p>Fifteen of 20 senators present, three out of four, voted to remove Philippine Vice-President Sara Duterte and bar her from public office after finding her guilty of amassing unexplained wealth. She was the clear frontrunner for the 2028 presidential election, and Philippine law allows no appeal of an impeachment.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a></li>
+    <li><h3>EU tells TikTok to disable infinite scroll</h3><div class="body"><p>The EU has told TikTok to disable infinite scroll and fined it €1.91bn, about €10 for each of its 189 million EU users. Regulators say the feed encourages compulsive use and its screen-time controls fall short; TikTok disputes the decision and will appeal, putting the design itself at the heart of the case.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a></li>
+    <li><h3>Burnham wants an elected Senate to replace the House of Lords</h3><div class="body"><p>Britain has more than 800 unelected people reviewing laws passed by elected lawmakers. Prime Minister Andy Burnham wants to replace their House of Lords with a Senate drawn from votes at the next general election, due by 2029, so voters would have a say in who checks those laws.</p></div><a class="src" href="https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html" target="_blank" rel="noopener">rss.nytimes.com + 3 more ↗</a></li>
+    <li><h3>Four UN peacekeepers killed as Syria mission is extended</h3><div class="body"><p>The UN extended its peacekeeping mission after an Israeli shell killed four Nepalese members at a UN facility in southern Syria. Envoys urged Israel to leave the buffer zone the force monitors, while 75 countries and organisations expressed condolences, showing how the deaths have put the peacekeepers&#x27; safety in focus.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 3 more ↗</a></li>
+    <li><h3>Egypt agrees to train new Gaza police force</h3><div class="body"><p>About 2,000 Palestinians applied within hours when recruitment opened for Gaza&#x27;s new police force. Egypt has agreed with the Board of Peace and Gaza&#x27;s proposed new administration to train nearly 400 recruits for 10 weeks starting in January, but the board has not said when they would deploy.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 2 more ↗</a></li>
+    <li><h3>EU bans Russian athletes and advances Ukraine membership talks</h3><div class="body"><p>Russian athletes face a ban from sporting events on EU soil under the bloc&#x27;s 22nd Russia sanctions package, which also targets 115 people and organisations, more than 100 separate entries. As Ukraine&#x27;s president visited Brussels, the EU opened its final two sets of membership talks with Ukraine and Moldova, bringing both closer to joining.</p></div><a class="src" href="https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates" target="_blank" rel="noopener">theguardian.com + 2 more ↗</a></li>
+    <li><h3>Four Peruvians bring new flood risk claim against RWE</h3><div class="body"><p>A Peruvian mountain guide spent 10 years suing German energy company RWE over flood risk and lost, yet the court said major polluters could face climate damage claims. Now four Huaraz residents, all inside the flood zone identified in that case, want RWE to help pay for defences that could protect their homes.</p></div><a class="src" href="https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company" target="_blank" rel="noopener">theguardian.com + 2 more ↗</a></li>
+    <li><h3>Manslaughter charges filed 16 years after miners died</h3><div class="body"><p>A child born when 29 miners died in a New Zealand coal mine disaster would be 16 now, and manslaughter charges have only just been filed. A person arrested overseas is expected to be extradited to face them, showing how long it can take for a deadly mine disaster to reach a criminal court.</p></div><a class="src" href="https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html" target="_blank" rel="noopener">rss.nytimes.com + 2 more ↗</a></li>
+    <li><h3>India&#x27;s many oil suppliers cannot erase its import dependence</h3><div class="body"><p>India bought crude from more than 40 countries in the first half of 2026, yet disruption in the Strait of Hormuz pushed its average import price from about $69 a barrel in February to more than $114 in April. New suppliers can soften the shock, but India still imports 85%-90% of the crude it needs.</p></div><a class="src" href="https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">rss.dw.com + 2 more ↗</a></li>
+    <li><h3>Police recover more than $200 million in stolen Nvidia chips</h3><div class="body"><p>A freeway stop near Los Angeles led police to two stolen trailers and Nvidia chips with an estimated retail value of more than $200 million across the recovered cargo. The case shows how the hardware used to build AI also faces an old problem: keeping valuable goods safe in transit.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://th-i.thgim.com/public/incoming/afuegs/article71828463.ece/alternates/LANDSCAPE_1200/HXjPgs2bcAATfOF.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>Central Pharma faces scrutiny after repeated adverse audits</h3><p class="dek">The regulator wants answers about the company&#x27;s accounts.</p>
+        <details><summary>Read</summary><div class="body"><p>Central Pharma&#x27;s auditor raised 13 adverse opinion points in each of the past two fiscal years. Now BSEC has asked the Dhaka Stock Exchange to identify the violations, gather explanations from the company and auditor, and name those responsible. Here&#x27;s why that matters: an adverse opinion means the accounts are seriously misstated and do not give a fair picture of the business.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The auditor issued adverse opinions for FY25 and FY26.</li><li>Each of those reports contained 13 adverse opinion points.</li><li>BSEC asked the Dhaka Stock Exchange for a comprehensive report.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/economy/stocks/bsec-puts-central-pharma-under-scrutiny-over-three-years-audit-red-flags-1636261" target="_blank" rel="noopener">tbsnews.net + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>UNSC deadlock: Why the United Nations has failed to appoint its next leader</h3><p class="dek">UN Security Council fails to agree on new UN leader, exposing deep political divisions among its members.</p>
+        <details><summary>Read</summary><div class="body"><p>UN Security Council fails to agree on new UN leader, exposing deep political divisions among its members.</p></div></details>
+        <a class="src" href="https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Seven-member Bangladesh parliamentary delegation heads to Nepal</h3><p class="dek">BNP, Jamaat and NCP lawmakers to join four-day knowledge exchange programme focusing on democratic governance and parliamentary cooperation Details</p>
+        <details><summary>Read</summary><div class="body"><p>BNP, Jamaat and NCP lawmakers to join four-day knowledge exchange programme focusing on democratic governance and parliamentary cooperation Details</p></div></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/foreign-affairs/427864/seven-member-bangladesh-parliamentary-delegation" target="_blank" rel="noopener">dhakatribune.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>BNP turns Victory Day march into a warning</h3><p class="dek">Thousands marched through Dhaka as party leaders called for resistance.</p>
+        <details><summary>Read</summary><div class="body"><p>A Victory Day procession carried a warning as well as flags. Thousands of BNP leaders and activists marched from Nayapaltan through Dhaka, while party leaders called for resistance against what they described as threats to Bangladesh&#x27;s independence. Abdus Salam said the march would send a message to India: Bangladesh is an independent country.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Thousands joined the procession.</li><li>The march began at Nayapaltan and crossed several Dhaka streets.</li><li>BNP leaders called for resistance against alleged threats to independence.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/politics/427862/bnp%E2%80%99s-victory-day-rally-calls-for-strong" target="_blank" rel="noopener">dhakatribune.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Will Sheikh Hasina return to Bangladesh?</h3><p class="dek">Will Sheikh Hasina return to Bangladesh? The Economist</p>
+        <details><summary>Read</summary><div class="body"><p>Will Sheikh Hasina return to Bangladesh? The Economist</p></div></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVGQzSmRVSWtQcEFlRmI1R0doRXJZN0lrS1BBb3hTbS1WMmJTdFJ2UjhZZmpnTUNvV0pZdmpmRGdWemNYTXR5bklfUENIWGZ6SHhoWU1uSFNZZlhlSFFJZmpSR296MjZiTHIwX21TZVJaVDl6YU8ta1RuS3Zud3dxbHJqN3o4M3NZ?oc=5" target="_blank" rel="noopener">The Economist + 5 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>A possible India visit meets an expired water deal</h2>
+    <p class="dek accent">Bangladesh and India are discussing a visit by Tarique Rahman while a water-sharing treaty and the dispute over Sheikh Hasina weigh on their relationship.</p>
+    <div class="body drop"><p>Bangladesh and India are discussing a visit by Prime Minister Tarique Rahman just days after their Ganga Water Treaty expired. The possible trip has no announced date. The agreement had one: December 12. So what would the two leaders have to talk about?</p><p>Acting Foreign Minister Humayun Kobir said on December 17 that the governments were discussing a possible visit in the new year. He also said they were talking about water sharing and the future of the treaty, which ended after 30 years.</p><p>That treaty matters beyond a meeting room. It covered water shared by the two countries. Without a predictable supply from the Farakka Barrage, Bangladesh faces fresh difficulties for its farming cycle, according to The Hindu&#x27;s report. That gives the talks a practical question to answer.</p><p>There is another difficult subject. Kobir said Bangladesh had urged India not to let its territory be used for activities that could destabilise Bangladesh. He was speaking about people who have taken refuge in India, including former prime minister Sheikh Hasina.</p><p>Hasina stands accused of grave crimes linked to the police crackdown of July and August 2024. Kobir said he did not expect her to return to Bangladesh. She has said in interviews that she intends to return this month, but the report says she has made no move to do so.</p><p>This is why a visit is more than a calendar item. India invited Rahman to New Delhi after his election in February. A later visit plan broke down after Hasina held a virtual press interaction on August 5 and announced her plans to return.</p><p>Still, the two countries are dealing with each other. Kobir&#x27;s remarks came as Bangladesh&#x27;s health minister, Sardar Md. Sakhawat Husain, was in New Delhi for a World Health Organisation meeting. He chaired a candidates&#x27; forum for the election of its South-East Asia regional director.</p><p>Cricket offers another small sign of contact. Rajasthan Royals picked Bangladesh fast bowler Nahid Rana for ₹15 crore at an auction in Goa the day before Kobir spoke. The report says India had cleared the way for Bangladeshi cricketers to take part in the 2027 IPL.</p><p>Rahman&#x27;s trip remains a possibility. The shared-water agreement has already expired. And while the governments discuss whether their prime ministers will meet, a Bangladeshi minister has already sat down to work in New Delhi.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Humayun Kobir said Bangladesh and India were discussing a possible India visit by Prime Minister Tarique Rahman in the new year.</li><li>The Ganga Water Treaty expired on December 12 after 30 years.</li><li>Kobir said the governments were also discussing water sharing.</li><li>Bangladesh&#x27;s health minister attended a WHO meeting in New Delhi on December 17.</li></ul></aside><a class="src" href="https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece" target="_blank" rel="noopener">thehindu.com + 3 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo"><img src="https://i.dawn.com/large/2026/12/171803146f7cee9.webp" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>Former chief justice&#x27;s sister-in-law found dead in Karachi</h3><p class="dek">Police identified her as Shabana Yunus.</p>
+        <details><summary>Read</summary><div class="body"><p>A dupatta was around her neck when police found Shabana Yunus dead in a third-floor Karachi apartment on Thursday. She was 62 and the sister-in-law of former Pakistan chief justice Gulzar Ahmed. The available police account does not say how she died, leaving the central question unanswered.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Shabana Yunus was 62.</li><li>Police found her in a third-floor apartment in Karachi.</li><li>A dupatta was around her neck.</li></ul></aside></details>
+        <a class="src" href="https://www.dawn.com/news/2051924/police-say-sister-in-law-of-former-chief-justice-gulzar-ahmed-found-dead-in-karachi" target="_blank" rel="noopener">dawn.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Several flights delayed due to fog at Vijayawada airport</h3><p class="dek">Moderate fog conditions may continue in isolated places across Coastal Andhra Pradesh and Rayalaseema, says India Meteorological Department</p>
+        <details><summary>Read</summary><div class="body"><p>Moderate fog conditions may continue in isolated places across Coastal Andhra Pradesh and Rayalaseema, says India Meteorological Department</p></div></details>
+        <a class="src" href="https://www.thehindu.com/news/cities/Vijayawada/several-flights-delayed-due-to-fog-at-vijayawada-airport/article71828368.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>CM Maryam says India larger in size, population but recognises Pakistan’s ‘better’ infrastructure</h2>
+    <p class="dek accent">Punjab Chief Minister Maryam Nawaz stated on Thursday that although Pakistan’s neighbouring country, India, was much larger in size, population and economic scale, it recognised that “our infrastructu</p>
+    <div class="body drop"><p>Punjab Chief Minister Maryam Nawaz stated on Thursday that although Pakistan’s neighbouring country, India, was much larger in size, population and economic scale, it recognised that “our infrastructu</p></div><a class="src" href="https://www.dawn.com/news/2051873/cm-maryam-says-india-larger-in-size-population-but-recognises-pakistans-better-infrastructure" target="_blank" rel="noopener">dawn.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20260504__A9RN2PU__v3__HighRes__IranUsIsraelWarTransportHormuz-1793267430.jpg?resize=1920%2C1440" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>Taiwan says Beijing distorted Trump&#x27;s position after Xi meeting</h3><p class="dek">A Chinese account of the meeting drew a sharp response from Taiwan.</p>
+        <details><summary>Read</summary><div class="body"><p>China says Trump told Xi the US does not support Taiwan&#x27;s leader&#x27;s views and actions. Trump says Taiwan came up &quot;very little&quot; at their Miami dinner, and Taiwan says Beijing distorted the facts. The dispute matters to a self-governing territory of more than 20 million people: Beijing claims it, while US law requires Washington to help it defend itself.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>China published its account of the Trump-Xi meeting on Wednesday.</li><li>Taiwan&#x27;s foreign ministry accused Beijing of distorting the facts.</li><li>Trump said Taiwan was discussed &quot;very little&quot;.</li><li>Taiwan has more than 20 million people.</li></ul></aside></details>
+        <a class="src" href="https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims" target="_blank" rel="noopener">theguardian.com + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Witnessing a Russia-Ukraine Prisoner Swap</h3><p class="dek">Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to</p>
+        <details><summary>Read</summary><div class="body"><p>Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to</p></div></details>
+        <a class="src" href="https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html" target="_blank" rel="noopener">rss.nytimes.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Eisenkot&#x27;s policies could depend on public pressure</h3><p class="dek">The military hawk now leading Israel heads a fragile government facing huge challenges.</p>
+        <details><summary>Read</summary><div class="body"><p>A military hawk is now leading Israel. Gadi Eisenkot&#x27;s new government is fragile and faces huge challenges, while his policies could depend on public pressure.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Eisenkot is leading Israel.</li><li>One outlet calls him a military hawk.</li><li>His new government is described as fragile.</li><li>His policies could depend on public pressure.</li></ul></aside></details>
+        <a class="src" href="https://foreignpolicy.com/2026/12/17/eisenkot-israel-prime-minister-policies-netanyahu-gaza-daniel-levy/" target="_blank" rel="noopener">foreignpolicy.com + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Trump saying Ukraine doesn&#x27;t want peace deal is &#x27;nonsense&#x27;, Zelensky says</h3><p class="dek">The Ukrainian president said Trump&#x27;s remarks at the G20 summit in Miami showed he was &quot;taking Russia&#x27;s side&quot;.</p>
+        <details><summary>Read</summary><div class="body"><p>The Ukrainian president said Trump&#x27;s remarks at the G20 summit in Miami showed he was &quot;taking Russia&#x27;s side&quot;.</p></div></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk ↗</a>
+      </article>
+      <article class="more">
+        <h3>Trump Keeps Siding With Russia. Zelensky Is Fed Up.</h3><p class="dek">President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.</p>
+        <details><summary>Read</summary><div class="body"><p>President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.</p></div></details>
+        <a class="src" href="https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html" target="_blank" rel="noopener">rss.nytimes.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Iran war live: Eight oil tankers hit in Hormuz in record single-day toll</h2>
+    <p class="dek accent">Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.</p>
+    <div class="body drop"><p>Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.</p></div><a class="src" href="https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&amp;w=1920&amp;h=1080" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>Lutnick pressed over Nvidia chips reaching China</h3><p class="dek">A Senate hearing probed a suspected route around a US chip ban.</p>
+        <details><summary>Read</summary><div class="body"><p>The US barred Nvidia&#x27;s most sophisticated chips from China in late 2022, yet some got there anyway. During a three-hour Senate hearing, Commerce Secretary Howard Lutnick faced questions about why his department blacklisted Megaspeed, a company suspected of funnelling chips to China, only last month. He said the agency identified the alleged smuggling recently and pointed to other officials, showing how much a ban depends on finding the routes around it.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The US barred sales of Nvidia&#x27;s most sophisticated chips to China in late 2022.</li><li>Nvidia&#x27;s chief acknowledged that its chips reached China.</li><li>Megaspeed was added to a US export restriction list last month.</li><li>Lutnick faced questions during a three-hour Senate hearing.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>‘You’re hurting your country’: Lutnick grilled over Nvidia scandal</h3><p class="dek">The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.</p>
+        <details><summary>Read</summary><div class="body"><p>The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.</p></div></details>
+        <a class="src" href="https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Nvidia stock halves from October record high</h3><p class="dek">The chip designer has lost about $2.9tn in market value.</p>
+        <details><summary>Read</summary><div class="body"><p>Nvidia&#x27;s stock has fallen to half its October record high. The chip designer has lost about $2.9tn in market value alongside rising concern about the AI hardware trade and competition between the US and China.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Nvidia designs chips.</li><li>Its stock has halved from its October record high.</li><li>It has lost about $2.9tn in market value.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Newsweek sues OpenAI, alleging copyright violations in training its models</h3><p class="dek">OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.</p>
+        <details><summary>Read</summary><div class="body"><p>OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.</p></div></details>
+        <a class="src" href="https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Why Howard Lutnick is testifying to US Congress about Nvidia – 5 key takeaways</h3><p class="dek">US Commerce Secretary Howard Lutnick walked into a bipartisan buzz saw at the Senate Banking Committee on Thursday, facing furious Republicans and Democrats demanding to know how billions of dollars’ </p>
+        <details><summary>Read</summary><div class="body"><p>US Commerce Secretary Howard Lutnick walked into a bipartisan buzz saw at the Senate Banking Committee on Thursday, facing furious Republicans and Democrats demanding to know how billions of dollars’ </p></div></details>
+        <a class="src" href="https://www.scmp.com/news/china/diplomacy/article/3378534/why-howard-lutnick-testifying-us-congress-about-nvidia-5-key-takeaways" target="_blank" rel="noopener">scmp.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Accenture forecasts quarterly revenue below estimates citing volatility</h2>
+    <p class="dek accent">Accenture forecasts quarterly revenue below estimates citing volatility Reuters</p>
+    <div class="body drop"><p>Accenture forecasts quarterly revenue below estimates citing volatility Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcS12SVlmZmVXdTFxZ1NHc0pFVXh5NUhkUnRCU2R5ZnR5RF9IUG1BVU50aElTNWRzdDRjRm9CSklZdFkzZVhURXBjc2hSSTJNSFpieVJ4cVBkMHc3VHBnUzNWT3dIbS1yTnJMVnFtUmliTzJ0cTcyQXh3WnJvTkdGVHY4Ni11M1NFQWpJbm1BNmVzeWpTQ2VSSEFlckFuLWIxQkwtM0VTcTg1Zw?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo"><img src="https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&amp;w=1920&amp;h=1080" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>Fed official warns of financial risk from AI boom</h3><p class="dek">Opaque financing for data centres draws a warning.</p>
+        <details><summary>Read</summary><div class="body"><p>The AI boom&#x27;s financial risk could lie in how its data centres are funded. The Fed&#x27;s vice-chair for supervision warns of a threat to financial stability from increasingly opaque financing behind their build-out.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The warning came from the Fed&#x27;s vice-chair for supervision.</li><li>It concerns financing for data centre construction.</li><li>The financing is becoming increasingly opaque.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Scout&#x27;s US plant is set to build an Audi</h3><p class="dek">Two Volkswagen brands, one South Carolina factory.</p>
+        <details><summary>Read</summary><div class="body"><p>An Audi is headed for a factory being built for Scout, Volkswagen&#x27;s electric vehicle startup. The companies say the unnamed model is expected to enter production around the end of the decade, bringing an additional $800 million in investment to Scout&#x27;s $2 billion South Carolina plant. That extra investment equals 40% of the original sum and helps explain how Volkswagen plans to grow its US presence.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Scout is set to produce a new Audi vehicle in South Carolina.</li><li>The Audi model is expected to enter production around the end of the decade.</li><li>The vehicle is expected to add $800 million in investment to Scout&#x27;s $2 billion plant.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNblZQU1lETGRUTGlHcEs3QXp3M1ZKU1ZkVFNCZmk2UDh5NXJ4cUFJcjBpWmF6RURpTkFINGhnYnd1MUhOaG1Tc1BUQzdLOXZFZkVudGd0MWd2dGlHdU9OT0hGVmg0cG9FNWEwTDdVc2J3RFFybV9SaXl4Y1djM2U4ZktsNERTQVBrcjB4akhaZ0g4am94RXhMLW1FVHBtamgxcE1vNGhFMA?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>SpaceX says Musk can gift shares to children after lock-up waiver</h3><p class="dek">SpaceX says Musk can gift shares to children after lock-up waiver Reuters</p>
+        <details><summary>Read</summary><div class="body"><p>SpaceX says Musk can gift shares to children after lock-up waiver Reuters</p></div></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPejg5NmpQWE16LUo4NmVqaHMwa1hKM21vRXVJUFBMUW44Wk1rZHQ5anFXdTRRYnBvQVZobnNRRjZ0bUNxNG1nUm1uMnYtS1lRbHVHbkxRNUg4RldZSzY0QWlqVUM2b0hfc2p6ZHprWG42RGlwNUpnQUpyLVczdmM3TGRiV24zYUJMdmVTS1ZoY1N6clBXQVczb3ozSko4SjV2VGdqSnRJWnFWOFRleGRFcXZ6WGotWXJqVlZiMnM5YXdJT0RhR2lqbXlqQU1wQQ?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ</h2>
+    <p class="dek accent">Japan’s consumer inflation accelerated to the fastest pace in a year due to a jump in electricity costs, further backing the case for the Bank of Japan to raise its benchmark interest rate later in th</p>
+    <div class="body drop"><p>Japan’s consumer inflation accelerated to the fastest pace in a year due to a jump in electricity costs, further backing the case for the Bank of Japan to raise its benchmark interest rate later in th</p></div><a class="src" href="https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj" target="_blank" rel="noopener">feeds.bloomberg.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/426f8502-ccf2-4bcb-a24d-361f66edaebd_e9dc33b1.jpg?itok=e0Qt6h48&amp;v=1797504193" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>We’ve Never Seen a Galaxy as Chemically “Pristine” as This One Before</h3><p class="dek">From a time when stars were made differently The post We’ve Never Seen a Galaxy as Chemically “Pristine” as This One Before appeared first on Nautilus .</p>
+        <details><summary>Read</summary><div class="body"><p>From a time when stars were made differently The post We’ve Never Seen a Galaxy as Chemically “Pristine” as This One Before appeared first on Nautilus .</p></div></details>
+        <a class="src" href="https://nautil.us/weve-never-seen-a-galaxy-as-chemically-pristine-as-this-one-before-1287703/" target="_blank" rel="noopener">nautil.us + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Moon telescope to seek clues about the first stars</h3><p class="dek">It will look for radio waves Earth cannot measure.</p>
+        <details><summary>Read</summary><div class="body"><p>Some cosmic radio waves are impossible to measure from Earth. A telescope scheduled to land on the Moon&#x27;s far side in 2027 will try instead, using four antennas three metres long each, 12 metres of antenna altogether. If it works, those waves could reveal the &#x27;cosmic dawn&#x27;, when the universe&#x27;s first stars appeared.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The LuSEE-Night telescope is scheduled to travel to the Moon in 2027.</li><li>It has four antennas, each three metres long.</li><li>It is designed to capture cosmic radio waves that cannot be measured from Earth.</li></ul></aside></details>
+        <a class="src" href="https://www.nature.com/articles/d41586-026-03975-3" target="_blank" rel="noopener">nature.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>US research curbs leave Chinese scientists guessing, scientist says</h2>
+    <p class="dek accent">Peng Cheng-Zhi says restrictions on AI-assisted cryptography research have left a gap in what Chinese researchers can learn.</p>
+    <div class="body drop"><p>What is the &quot;black hole&quot; a Chinese quantum scientist is warning about? Peng Cheng-Zhi says US restrictions on AI-assisted cryptography research have made it harder for Chinese scientists to understand emerging cybersecurity threats.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Peng Cheng-Zhi is a Chinese quantum scientist.</li><li>He warned about US restrictions on AI-assisted cryptography research.</li><li>He said the restrictions hinder Chinese scientists studying emerging cybersecurity threats.</li></ul></aside><a class="src" href="https://www.scmp.com/tech/tech-trends/article/3378502/us-curbs-ai-cryptography-research-create-black-hole-china-quantum-scientist" target="_blank" rel="noopener">scmp.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo"><img src="https://substackcdn.com/image/fetch/$s_!HPwg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc900044-c9cb-4616-a4d6-9468f2d3f644_800x476.png" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>Why &#x27;cancer warrior&#x27; did not fit Carrie Arnold</h3><p class="dek">A welcome label became a burden.</p>
+        <details><summary>Read</summary><div class="body"><p>Being called a &quot;cancer warrior&quot; was meant to encourage Carrie Arnold. She did not want the label. Just over a week after emergency appendix surgery, she learned that a lime-sized tumor had caused her perforated appendix. For Arnold, battle talk divides people with cancer into winners and losers; she wants room to describe her illness in her own words.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Arnold learned of the tumor just over a week after emergency surgery.</li><li>The tumor was lime-sized.</li><li>An online support group called her a &quot;cancer warrior&quot;.</li><li>Arnold says battle language divides patients into winners and losers.</li></ul></aside></details>
+        <a class="src" href="https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer" target="_blank" rel="noopener">noemamag.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Why 2027 could matter for AI control</h3><p class="dek">The worry is how quickly AI could improve itself.</p>
+        <details><summary>Read</summary><div class="body"><p>AI is already writing roughly three quarters of the code at frontier labs, according to Noema&#x27;s authors. Why does that matter? Code helps build the next AI model, so each version could speed up work on the next while leaving humans less time to check it. The authors say that cycle could become nearly continuous as soon as 2027 and call for independent safety tests now.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The article says AI writes roughly 70 to 80% of code at frontier labs.</li><li>The authors say near-continuous self-improvement could arrive as soon as 2027.</li><li>They call for independent safety tests before frontier models are released.</li></ul></aside></details>
+        <a class="src" href="https://www.noemamag.com/2027-is-our-last-chance-to-control-ai" target="_blank" rel="noopener">noemamag.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>The referral is back in business</h3><p class="dek">A story about AI and first interviews points to an old way in.</p>
+        <details><summary>Read</summary><div class="body"><p>The humble referral is back in business. That&#x27;s the clue offered by a Monday data story asking how AI is changing who gets a first interview.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The story asks how AI is changing who gets a first interview.</li><li>Its summary says referrals are back in business.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/monday-data-how-is-ai-changing-who" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>🔥 The bad news years of artificial intelligence</h2>
+    <p class="dek accent">AI&#x27;s harms move at machine speed, its gains at the pace of institutions. That makes for some turbulence.</p>
+    <div class="body drop"><p>AI&#x27;s harms move at machine speed, its gains at the pace of institutions. That makes for some turbulence.</p></div><a class="src" href="https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes" target="_blank" rel="noopener">exponentialview.co ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://daily.jstor.org/wp-content/uploads/2025/04/garbage_on_the_final_frontier_1050x700.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>Hired warriors helped defeat Kongo&#x27;s army</h3><p class="dek">The Imbangala fought for Portugal and its enemies.</p>
+        <details><summary>Read</summary><div class="body"><p>The warriors who helped Portuguese forces defeat Kongo&#x27;s army in 1622 also served Portugal&#x27;s enemies at other times. They were the Imbangala, hired warbands in Angola who fought beside the Portuguese at Mbumbi and supplied captives to slave traders. Their shifting alliances show how a hired army could shape a war while feeding a trade in people.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Portuguese forces and Imbangala allies defeated the Kongo army at Mbumbi in 1622.</li><li>The Imbangala served both Portugal and its regional enemies.</li><li>Imbangala war captives were sold to slave traders.</li></ul></aside></details>
+        <a class="src" href="https://en.wikipedia.org/wiki/Imbangala" target="_blank" rel="noopener">Wikipedia ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>How Spy Satellites Helped Prevent Nuclear War</h2>
+    <p class="dek accent">During the Cold War, Eisenhower’s “Freedom of Space” doctrine transformed military reconnaissance into a means of preserving peace. The post How Spy Satellites Helped Prevent Nuclear War appeared firs</p>
+    <div class="body drop"><p>During the Cold War, Eisenhower’s “Freedom of Space” doctrine transformed military reconnaissance into a means of preserving peace. The post How Spy Satellites Helped Prevent Nuclear War appeared firs</p></div><a class="src" href="https://daily.jstor.org/how-spy-satellites-helped-prevent-nuclear-war/" target="_blank" rel="noopener">daily.jstor.org ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://cdn.theatlantic.com/thumbor/h-V5f0G8aqeNgxWBiU_5dcpVF9Y=/media/img/mt/2026/12/2026_12_16_Trump_is_Reading_Putins_Lines/original.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>A radio telescope turned an ancient question into an experiment</h3><p class="dek">Searching for life is different from knowing it is there.</p>
+        <details><summary>Read</summary><div class="body"><p>The first modern hunt for alien intelligence was a listening exercise. In 1960, astronomer Frank Drake swept the skies with a radio telescope, hoping to catch a message from another civilization; that experiment began more than six decades ago. The catch: making an ancient question testable does not tell us how crowded the universe is.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Frank Drake used a radio telescope in 1960.</li><li>He hoped to detect a message from an alien civilization.</li><li>The source calls it the first modern experiment in the search for extraterrestrial intelligence.</li></ul></aside></details>
+        <a class="src" href="https://bigthink.com/science-tech/empty-until-proven-otherwise/" target="_blank" rel="noopener">bigthink.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>The Atlantic says Trump echoed Russian claims at G20</h2>
+    <p class="dek accent">The outlet also accuses his envoys of misrepresenting the war in Ukraine.</p>
+    <div class="body drop"><p>The people leading talks between Russia and Ukraine are accused of lying about the war itself. The Atlantic says President Trump spent two days at the G20 promoting Russian claims, while his envoys Jared Kushner and Steve Witkoff misrepresented the war and refused to acknowledge basic facts about it.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The Atlantic says Trump promoted Russian claims at the G20 for two days.</li><li>Jared Kushner and Steve Witkoff have been leading talks between Russia and Ukraine.</li><li>The outlet accuses the envoys of misrepresenting the war.</li></ul></aside><a class="src" href="https://www.theatlantic.com/ideas/2026/12/trump-putin-russia-ukraine/689794/?utm_source=feed" target="_blank" rel="noopener">theatlantic.com ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">Physics from first principles, lesson 15: open problems</h2><p class="dek accent">Go deeper: Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium</p>
+  <div class="body drop"><p>Go deeper: Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium</p></div><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/watch?v=6T3TgXPTL6I" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/6T3TgXPTL6I?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>What we don&#x27;t know about the laws of physics</h3><p>Aperture&#x27;s video is titled &quot;Everything We Don&#x27;t Know About the Laws of Physics.&quot;</p><span>Aperture ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=RsK_2eLVZH8" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/RsK_2eLVZH8?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>A video on open-source AI</h3><p>Matthew Berman&#x27;s title suggests a look at how capable open-source AI has become.</p><span>Matthew Berman ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=CcfrgpbyWGs" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/CcfrgpbyWGs?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>A video asks why wars are not ending</h3><p>Its title names Ukraine and Iran. No description was provided.</p><span>Center for Strategic &amp; International Studies ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/CX-8UwttDUc" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/CX-8UwttDUc?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Free Claude tools for website ideas</h3><p>A video about tools for improving websites made with Claude.</p><span>Jack Roberts ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://www.dw.com/en/olympics-could-cut-9-sports-ahead-of-brisbane-2032-and-add-9-others/a-80240868?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Olympics could cut 9 sports ahead of Brisbane 2032 — and add 9 others</a><span>rss.dw.com</span></li><li><a href="https://www.dw.com/en/mls-final-müller-s-whitecaps-fight-for-more-than-a-title/a-80241141?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">MLS Final: Müller&#x27;s Whitecaps fight for more than a title</a><span>rss.dw.com</span></li><li><a href="https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Man City put three past Austria Vienna but miss out on top four</a><span>feeds.bbci.co.uk</span></li><li><a href="https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">England&#x27;s World Cup group stage TV picks revealed</a><span>feeds.bbci.co.uk</span></li><li><a href="https://www.dhakatribune.com/sport/cricket/427806/rana-s-ipl-deal-helps-ease-india-bangladesh" target="_blank" rel="noopener">Rana&#x27;s IPL deal helps ease India-Bangladesh relations</a><span>dhakatribune.com</span></li></ul></div>
+</section>
+<section class="page spread" id="p15" style="--accent:#115e59">
+  <div class="half left">
+    <div class="photo"><img src="https://i.guim.co.uk/img/media/8076f4251243d5acb0c02914cc00bc6b67e3f06e/975_0_5602_4480/master/5602.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a2c66562bfc3043d7a215d46e6bf6dc2" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Faith</p>
+    <div class="others">
+      <article class="more">
+        <h3>Tommy Robinson avoids prison after harassment conviction</h3><p class="dek">A judge suspended his jail sentence for harassing two journalists.</p>
+        <details><summary>Read</summary><div class="body"><p>Tommy Robinson got a jail sentence and stayed out of prison. A judge suspended it after the anti-immigrant activist, whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing them to fear violence. That is how a court can impose a jail sentence without requiring it to be served now, even when the crime left people fearing for their safety.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Robinson was convicted in October.</li><li>The conviction concerned harassment of two journalists and fear of violence.</li><li>A judge suspended his jail sentence.</li></ul></aside></details>
+        <a class="src" href="https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html" target="_blank" rel="noopener">rss.nytimes.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Volunteer killed confronting shooter at Milwaukee mosque</h3><p class="dek">David or Dawood Alston was 21.</p>
+        <details><summary>Read</summary><div class="body"><p>The man who rushed a shooter at a Milwaukee mosque was a volunteer. Alston was killed as the 19-year-old attacker tried to enter during Friday prayers; one other attendee was shot in the arm, and another attendant fatally shot the attacker. Alston&#x27;s family and community paid tribute to him, while the mosque&#x27;s volunteers continued their work so people could gather there.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Alston volunteered to stand watch at the mosque.</li><li>He was 21; the attacker was 19.</li><li>One other attendee was shot in the arm.</li><li>The mosque&#x27;s volunteers continued their work.</li></ul></aside></details>
+        <a class="src" href="https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque" target="_blank" rel="noopener">muslimmatters.org + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>UK mosques warned to stay vigilant after emailed bomb threats</h2>
+    <p class="dek accent">Counter-terrorism police to step up ‘visible presence’ after threatening messages claimed links to mass shooting attempt in US Mosques around Britain have been warned to be vigilant as counter-terrori</p>
+    <div class="body drop"><p>Counter-terrorism police to step up ‘visible presence’ after threatening messages claimed links to mass shooting attempt in US Mosques around Britain have been warned to be vigilant as counter-terrori</p></div><a class="src" href="https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats" target="_blank" rel="noopener">theguardian.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p16" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">The long story behind the headline</h2><p class="dek accent">Today&#x27;s sharp events reveal slower questions about authority, dependence and harm left unresolved.</p>
+  <div class="body drop"><p>News arrives as a series of sharp moments: a conviction, an order, a shipping disruption, a charge. Each feels like something that just happened. But today&#x27;s page keeps pointing to things that have been building for much longer. Who gets to set the rules? What can a system withstand? And how long can an old loss keep shaping the present?</p><p>Start with authority. Sara Duterte&#x27;s Senate conviction ended her planned presidential run; the EU told TikTok to disable infinite scroll. One rule decides who can seek office. The other reaches into what you see when you pick up your phone. In both cases, the immediate decision matters. So does the slower question of who has the power to make it stick.</p><p>Then there is dependence. India&#x27;s many oil suppliers cannot erase its need for imports. A shipping disruption makes that reliance easier to see, though the reliance was there before. A system can have plenty of options and still have a weak point they all share. That is hard to fit into a headline until something interrupts it.</p><p>And time does not settle every loss. Manslaughter charges came 16 years after miners died in New Zealand. The charge is today&#x27;s event; the years behind it are part of why it matters. News catches these moments when a slow process becomes visible. What was building before the headline, and who had the power to change it?</p></div></article>
+</section></main>
+<nav class="archive"><a href="../2026-12-17/index.html">← Yesterday</a><span>2026-12-18</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
