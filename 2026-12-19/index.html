@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-12-19</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Saturday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>Russia says Crimea bridge was attacked; trains resume</h2>
+      <p class="dek">An overnight attack briefly stopped trains on a bridge Russia uses to move troops and supplies.</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>19 December 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li><li><a href="#p15">Culture</a></li><li><a href="#p16">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>Russia says Crimea bridge was attacked; trains resume</h2>
+    <p class="dek accent">An overnight attack briefly stopped trains on a bridge Russia uses to move troops and supplies.</p>
+    <div class="body drop"><p>Train service stopped on the Crimean Bridge after an overnight attack, then resumed. Russia says the bridge can keep working. So why does this crossing keep drawing attacks?</p><p>Sergei Aksyonov, the Russian-installed head of Crimea, said the strikes halted trains. Russia&#x27;s transport ministry later said trains were running again and called the attackers &quot;enemy drones&quot;. Ukraine&#x27;s authorities have said nothing about the attack.</p><p>That silence leaves a gap. Russia&#x27;s deputy prime minister, Marat Khusnullin, said there was &quot;no critical damage&quot;, and no injuries have been reported. The full extent of the damage is unclear.</p><p>The bridge connects Russia to Crimea, the peninsula Russia annexed in 2014 and still occupies. Russia uses it to move troops, fuel and weapons between Crimea and southern Ukraine. That makes even a short halt to trains worth watching.</p><p>The crossing stretches 19km and carries road and rail traffic. Last month, a Ukrainian attack destroyed part of its road section and one of its two arches. This time, the reported halt was to trains.</p><p>Why keep striking it? Demolishing the bridge remains a strategic objective for Kyiv, the BBC reports. The aim is to cut a route Russia uses to supply its forces.</p><p>Russia has increasingly used a land route through partially occupied parts of southern Ukraine since earlier bridge attacks. Ukrainian drones and missiles have also attacked Russian truck convoys on that route. Putin&#x27;s spokesman says alternative routes will carry fuel and essential goods after this strike.</p><p>That is the problem behind the damage reports: a bridge can reopen while the fight over how supplies reach Crimea continues. Khusnullin said an inspection found risks but that officials think the bridge will function. Putin&#x27;s spokesman said repairs would be completed as soon as possible.</p><p>Ukraine has not confirmed this attack, and Russia says the bridge suffered no critical damage. Trains are running again. What remains unanswered is whether this strike made Russia&#x27;s route through the bridge harder to use.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Russia said an overnight attack halted trains on the Crimean Bridge; services later resumed.</li><li>Ukraine&#x27;s authorities have said nothing about the latest attack.</li><li>A Russian official said there was no critical damage; the full extent remains unclear.</li><li>Russia uses the bridge to move troops, fuel and weapons between Crimea and southern Ukraine.</li></ul></aside><a class="src" href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>Mangione sentenced to over 35 years, with state trial ahead</h3><div class="body"><p>Luigi Mangione, 28, was sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare executive Brian Thompson, a term longer than Mangione has been alive. A state murder trial still awaits him, and Thompson&#x27;s family says it hopes that case brings a life sentence.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 7 more ↗</a></li>
+    <li><h3>Soldier convicted of fraud, cleared of confidential information charge</h3><div class="body"><p>A US soldier pocketed more than $400,000 from bets he placed over seven days on Nicolás Maduro&#x27;s removal, then was convicted of wire fraud. But the jury cleared Gannon Ken Van Dyke of four other charges, including unlawful use of confidential information, so the verdict did not establish that he used government secrets to bet.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 4 more ↗</a></li>
+    <li><h3>Peru mudslide kills 21 in area warned of landslide risk</h3><div class="body"><p>Eight years before a mudslide killed 21 people in Peru&#x27;s Huancavelica, a technical report warned of very high landslide risk in the area. After days of heavy rain and hail, a water channel broke, sending mud and rocks through the city; 11 people remain missing, and about 350 are sheltering in schools.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 4 more ↗</a></li>
+    <li><h3>Sara Duterte’s conviction changes the 2028 race</h3><div class="body"><p>Fifteen senators convicted Philippine Vice President Sara Duterte over unexplained wealth, removing her from office and barring her from future public office after the required vote fell from 16 to 14. That left the verdict one vote above the threshold, taking a leading 2028 presidential contender out of the race while questions about pressure on senators remain.</p></div><a class="src" href="https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 4 more ↗</a></li>
+    <li><h3>Rescue resumes at Indian coal mine as deaths reach 42</h3><div class="body"><p>Rescue work has resumed at an Indian coal mine despite deadly gases, with the death toll now at 42, or four groups of ten people plus two more. The gases put rescuers in danger as they continue work at the mine where so many have died.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>India&#x27;s envoy returns to Delhi as Tarique visit talks resume</h3><div class="body"><p>India&#x27;s envoy to Bangladesh, Dinesh Trivedi, returned to Delhi on Thursday for around two weeks, after a visit lasting only a few days earlier this month, as talks resumed over Prime Minister Tarique Rahman&#x27;s proposed India visit. The return shows the talks are active, though neither side has confirmed a date.</p></div><a class="src" href="https://en.prothomalo.com/bangladesh/i386hi90w8" target="_blank" rel="noopener">en.prothomalo.com + 5 more ↗</a></li>
+    <li><h3>Oil heads for weekly gain after tanker attacks</h3><div class="body"><p>Oil was on course for a weekly gain after tanker attacks in the Middle East, meaning the rise stretched across a week rather than a single day. Ships carry oil to buyers, so attacks on them can raise concern about deliveries and lift prices even before any shortage is confirmed.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Eisenkot blames far right for attacks on Palestinians</h3><div class="body"><p>Within a week of Gadi Eisenkot taking power, anti-government protests in Israel had repeatedly turned into assaults on Palestinian citizens, including a bus driver spat at and sprayed with gas. Eisenkot says the far-right opposition is inciting the violence and promises a crackdown, as Palestinians change work and social plans out of fear.</p></div><a class="src" href="https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians" target="_blank" rel="noopener">theguardian.com + 3 more ↗</a></li>
+    <li><h3>Ebola response falters as Kinshasa faces threat</h3><div class="body"><p>Health officials fear Ebola could travel down the Congo River to Kinshasa, a city of 17 million people. Their effort to stop it is faltering as a rebel conflict disrupts the response, and the WHO chief has visited Congo to push for a truce.</p></div><a class="src" href="https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html" target="_blank" rel="noopener">rss.nytimes.com + 2 more ↗</a></li>
+    <li><h3>Burnham proposes smaller senate to replace House of Lords</h3><div class="body"><p>Britain&#x27;s roughly 800-member House of Lords could give way to a senate with about 400 or fewer members under Prime Minister Andy Burnham&#x27;s proposal. Parties would put forward candidate lists, and general election votes would decide the senate&#x27;s makeup, giving voters a say in a chamber whose members are now mostly appointed.</p></div><a class="src" href="https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html" target="_blank" rel="noopener">rss.nytimes.com + 2 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://ecdn.dhakatribune.net/contents/cache/images/300x300x1/uploads/media/2026/12/18/93261adcf923356091c765b302d4dec4-6b254f5d073ed.jpg?jadewits_media_id=80032" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>Indiana court overturns Delphi murder convictions and 130-year sentence</h3><p class="dek">The supplied headline reports a reversal but gives no reason for it.</p>
+        <details><summary>Read</summary><div class="body"><p>A 130-year sentence in the Delphi teen murders has been overturned. An Indiana appeals court also overturned the convictions, according to the supplied headline. Why did the court make that ruling, and what happens next? The material about this case does not say, so the reversal is the whole story it supports.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>An Indiana appeals court overturned the convictions.</li><li>The court overturned a 130-year sentence.</li><li>The case concerns the Delphi teen murders.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1JWV1lVcHdRcjI4MWZWbXpJR2hmQkh6LXU3d3FOUVY5Z0h1eEc4V3ZmajVDNUJYS0o5ekROS3VhQV8xOUxpZWo3ZWQwM2JIQUdPUVZkVjg0UU1YWUtUbXd6clVVdTZNRGdrQmQwMXE0bjRteEo5SGV2U05SVlRKaXJ1cHR6UDVrNTFxQkxGMUFHZi1CSWZlNERTMS1YTGNYa2FFcy1yNUpZOFBpWmtqTVl2b1JYMnRu?oc=5" target="_blank" rel="noopener">AP News + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Iron Man actor returns as villain in Avengers: Doomsday</h3><p class="dek">A familiar face has a new role as the film opens in Bangladesh.</p>
+        <details><summary>Read</summary><div class="body"><p>The actor who played Iron Man is back. Why is he facing the Avengers? Robert Downey Jr now plays Doctor Doom in &quot;Avengers: Doomsday&quot;, which brings the Avengers, X-Men and Fantastic Four together and opened at Star Cineplex in Bangladesh on December 18 alongside its international release. Advance tickets for the initial screenings reportedly sold out within hours.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Robert Downey Jr plays Doctor Doom after portraying Iron Man.</li><li>The film opened at Star Cineplex in Bangladesh on December 18.</li><li>Initial screenings reportedly sold out within hours of advance sales opening.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/showtime/427911/%E2%80%98avengers-doomsday%E2%80%99-arrives-in-bangladesh" target="_blank" rel="noopener">dhakatribune.com + 3 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Dhaka&#x27;s footpaths draw winter shoppers despite showroom discounts</h3><p class="dek">For some buyers, the price on the tag decides.</p>
+        <details><summary>Read</summary><div class="body"><p>Even discounts of up to 70% have not brought many shoppers into some Dhaka clothing showrooms, while footpath stalls are drawing crowds. Why? A student says she can find a sweater for Tk200 to Tk300 on the footpath, and another shopper says spending Tk5,000 to Tk6,000 on winter clothes at a branded shop is beyond his means. A big discount still has to fit your budget.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Some branded outlets offer winter clothing discounts of 30% to 70%.</li><li>Footpath shops in Motijheel drew shoppers browsing winter clothes.</li><li>A student said footpath sweaters cost Tk200 to Tk300.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/bangladesh/winter-shopping-shifts-dhakas-footpaths-shoppers-seek-affordable-clothing-1636981" target="_blank" rel="noopener">tbsnews.net ↗</a>
+      </article>
+      <article class="more">
+        <h3>BNP official asks women to avoid Wednesday market</h3><p class="dek">A district party official says the request is his personal opinion.</p>
+        <details><summary>Read</summary><div class="body"><p>A local BNP leader asked women to stay away from Ashuganj Bazar&#x27;s weekly market on Wednesdays. That is the one day each week when traders set up stalls there, and both men and women shop. Shahjahan Siraj said women could &quot;disrupt the environment&quot;; a district BNP official said the remarks were Siraj&#x27;s personal opinion.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Shahjahan Siraj is the Ashuganj upazila BNP president.</li><li>Ashuganj Bazar&#x27;s weekly market takes place on Wednesdays.</li><li>District BNP general secretary Md Sirajul Islam called the remarks Siraj&#x27;s personal opinion.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/bangladesh/ashuganj-bnp-leader-urges-women-not-visit-weekly-market-wednesdays-1636906" target="_blank" rel="noopener">tbsnews.net ↗</a>
+      </article>
+      <article class="more">
+        <h3>ESA features Dhaka in Earth from Space</h3><p class="dek">The available text names the city but gives no details about the image.</p>
+        <details><summary>Read</summary><div class="body"><p>Dhaka, Bangladesh, is the subject of an ESA Earth from Space item. The headline and summary give no details about what the view shows.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The outlet is ESA.</li><li>The item is titled Earth from Space: Dhaka, Bangladesh.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMifEFVX3lxTE1oWmlCbW9IZGczdVowR1RjNmVvQkwybGdfVUcySVFfTHNVanRBQXhJMWJrUEVDMEk3VEw4MXRhTVJPSVB1VmlPaVROWnc3STktTVlrbVBsWF9KeVdPc1R0aldNRmt3ZFJ4MDBya1diV3hUMThyQm9GYUZIYnk?oc=5" target="_blank" rel="noopener">ESA ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Bangladesh Bank dissolves Padma Bank board, appoints administrator</h2>
+    <p class="dek accent">Administrator to assume chairman, MD and CEO responsibilities from Sunday Details</p>
+    <div class="body drop"><p>Administrator to assume chairman, MD and CEO responsibilities from Sunday Details</p></div><a class="src" href="https://www.dhakatribune.com/business/banks/427952/bangladesh-bank-dissolves-padma-bank-board" target="_blank" rel="noopener">dhakatribune.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo"><img src="https://i.dawn.com/large/2026/10/0219420945abd81.webp" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>Minister says Chittagong will get specialist heart institute</h3><p class="dek">The plan would keep most cardiac care closer to home.</p>
+        <details><summary>Read</summary><div class="body"><p>Heart transplants could become the only cardiac treatment that takes patients from the Chittagong region to Dhaka. Minister AZM Zahid Hossain says a specialist heart institute will be built in the city, where he said modern cardiac care seemed like a dream 30 years ago. If the plan is delivered, patients in the region could get other cardiac treatment locally.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Zahid said the country&#x27;s doctors meet international standards.</li><li>He said a specialist cardiac institute will be established in Chittagong.</li><li>The institute is intended to spare patients trips to Dhaka for cardiac treatment other than heart transplants.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/nation/427948/zahid-capabilities-of-country-s-doctors-are" target="_blank" rel="noopener">dhakatribune.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Gaza aid curbs persist under new Israeli government</h3><p class="dek">Aid groups say a softer tone has yet to change access.</p>
+        <details><summary>Read</summary><div class="body"><p>More than 150,000 tents are stuck at Gaza&#x27;s border, even as Israel&#x27;s new government calls the suffering there a &quot;human tragedy.&quot; A week after the change in government, officials from six UN and other aid groups say restrictions have not eased. Only one crossing from Israel is open, while rain can flood the flimsy tents people are living in.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>More than 150,000 tents were stuck at the border, according to Medical Aid for Palestinians.</li><li>Officials from six UN and other aid groups reported no easing of aid restrictions.</li><li>Only the Kerem Shalom crossing from Israel into Gaza is open.</li></ul></aside></details>
+        <a class="src" href="https://www.dawn.com/news/2052271/gaza-supply-curbs-persist-under-new-israeli-govt-aid-groups" target="_blank" rel="noopener">dawn.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Police dispute BSF account of farmer&#x27;s death in Kasur</h2>
+    <p class="dek accent">Muhammad Aslam was shot dead near the border, and the accounts of what he was doing there conflict.</p>
+    <div class="body drop"><p>Police say they found no other footprints where Muhammad Aslam was shot dead. That detail matters because India&#x27;s Border Security Force says Aslam was with other people trying to enter India. Who was there with him?</p><p>Aslam was a Pakistani farmer in Nagar village, in the Kasur area near the border. Locals and police told Dawn he was working in his fields on Friday when BSF personnel opened fire and killed him.</p><p>The BSF and Indian media give a different account. They say Aslam and others tried to cross into Indian territory, and that he was shot. The difference between those accounts is what Aslam was doing when the shooting began.</p><p>Here&#x27;s why the footprints matter. Kasur police say their preliminary investigation found no evidence that anyone tried to cross the border. They also say they found no footprints belonging to the other people mentioned in the Indian account.</p><p>That finding challenges one part of the BSF&#x27;s story: the claim that Aslam had company. It cannot, by itself, establish everything that happened before he was shot. The report gives no independent account that resolves the dispute.</p><p>Police also say locals reported no exchange of fire between Aslam and BSF personnel. That is another piece of the local account, alongside the claim that he was working in his fields. The BSF account in the report says he was trying to cross.</p><p>The shooting comes after another reported incident in the Kasur border area. Dawn says BSF personnel shot dead two Pakistani youths and injured another there in October. Locals told the paper that repeated incidents put civilians near the border at risk.</p><p>For Aslam, the outcome is certain in both accounts: he was shot dead. The question is how to understand the moments before it. The police are pointing to what they say was absent at the scene: evidence of a crossing, and the other people&#x27;s footprints.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Muhammad Aslam was shot dead near Nagar village in Kasur.</li><li>Locals and police said he was working in his fields when BSF personnel fired.</li><li>The BSF and Indian media said he was with others attempting to enter India.</li><li>Kasur police said their preliminary investigation found no evidence of a crossing or other people&#x27;s footprints.</li></ul></aside><a class="src" href="https://www.dawn.com/news/2052196/pakistani-farmer-shot-dead-by-indian-border-security-force-in-kasur-village" target="_blank" rel="noopener">dawn.com + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-49092-5c0518b86f6e.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>Southeast Asians tricked into fighting for Russia in Ukraine</h3><p class="dek">They were offered jobs, according to Reuters&#x27; headline.</p>
+        <details><summary>Read</summary><div class="body"><p>The offer was a job. Instead, Southeast Asians were tricked into fighting for Russia in Ukraine.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Southeast Asians were offered jobs.</li><li>They were tricked into Russia&#x27;s fight.</li><li>The fighting was in Ukraine.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Eisenkot says Israeli troops will stay in Gaza</h3><p class="dek">A peace plan calls for withdrawal. Israel&#x27;s new prime minister sees no near exit.</p>
+        <details><summary>Read</summary><div class="body"><p>A peace plan calls for Israel to withdraw from Gaza if Hamas disarms. So why does Israel&#x27;s new prime minister say its troops will stay for the foreseeable future? Gadi Eisenkot says that after three years of war, Israel still has not dismantled Hamas and Islamic Jihad&#x27;s military and governing power. The plan&#x27;s exit depends on an objective he says remains unmet.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Eisenkot said Israeli troops would remain in Gaza for the foreseeable future.</li><li>He said the war&#x27;s objective of dismantling Hamas and Islamic Jihad&#x27;s military and governing power had not been achieved.</li><li>The peace plan provides for Israeli withdrawal in exchange for Hamas&#x27;s disarmament.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/world/israel-keep-troops-gaza-foreseeable-future-pm-eisenkot-1636916" target="_blank" rel="noopener">tbsnews.net + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Italy&#x27;s would-be objectors write to mayors</h3><p class="dek">A peace campaign turns private refusal into public pressure.</p>
+        <details><summary>Read</summary><div class="body"><p>Italy suspended compulsory military service in 2005, yet towns still list 17-year-old boys as potential recruits. Now, as Europe rearms in response to Russia&#x27;s war in Ukraine, a peace campaign is asking men aged 17 to 45 to tell their mayors they would refuse to fight; more than 50 towns are collecting letters. The letters offer no legal protection against a draft, but organizers hope they will put pressure on the government.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Italy suspended compulsory military service in 2005 but did not abolish it.</li><li>Town halls still list male 17-year-olds as potential recruits.</li><li>The campaign asks men aged 17 to 45 to write to their mayors.</li><li>Organizers say more than 50 towns are collecting letters.</li></ul></aside></details>
+        <a class="src" href="https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm" target="_blank" rel="noopener">feeds.npr.org + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Egypt agrees to train Gaza&#x27;s planned police force</h3><p class="dek">The deal is signed, but who joins the force is unsettled.</p>
+        <details><summary>Read</summary><div class="body"><p>Gaza&#x27;s planned police force drew about 2,000 applications within hours, yet it has no deployment date. Donald Trump&#x27;s Board of Peace and a US-backed Palestinian administration have agreed with Egypt to train the force, with about 3,000 Palestinians expected to take part. The harder question is who serves: Hamas has demanded that its appointed public employees, including police officers, stay under the new administration.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Egypt signed an agreement to train a civilian police force for Gaza.</li><li>Recruitment drew about 2,000 applications within hours.</li><li>Egypt is expected to train about 3,000 Palestinians.</li><li>No deployment date has been set.</li></ul></aside></details>
+        <a class="src" href="https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump" target="_blank" rel="noopener">theguardian.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Trump says Ukraine does not want to end war; Zelensky says &#x27;Nonsense&#x27;</h3><p class="dek">Ukraine&#x27;s president rejected Trump&#x27;s claim about ending the war.</p>
+        <details><summary>Read</summary><div class="body"><p>&#x27;Nonsense.&#x27; That was Ukrainian President Volodymyr Zelensky&#x27;s reply to President Trump, who said Ukraine did not want to end the war.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Trump said Ukraine did not want to end the war.</li><li>Zelensky replied, &#x27;Nonsense.&#x27;</li></ul></aside></details>
+        <a class="src" href="https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html" target="_blank" rel="noopener">rss.nytimes.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>North Korea says Japan readying to become &#x27;war state&#x27; with nuclear-powered subs</h2>
+    <p class="dek accent">North Korea says Japan readying to become &#x27;war state&#x27; with nuclear-powered subs Reuters</p>
+    <div class="body drop"><p>North Korea says Japan readying to become &#x27;war state&#x27; with nuclear-powered subs Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkVIZUx5STljM0FCM3FWQngxbU9uWndaT0RDbGdnRUM3R21XTkNyMVZYSVBYb01qbWc4YTZrdi15aXNuV0Ywd0lKQWhFaEtnRjREejdVeG15RUltZjd0Vjlia3VIc3AyekJrbmhXVE5wU0VseVZRaG1YNDFyRWc3RG91MU1WWVV0ejg0TGxnZEJMc3hyQjRnTW56RHZzaVMyaVB3dnhvYjZrdXB4VXFpQ0NLMmFHOGI4cUxpUnIyMXd3a2pEUXRFdElsNmswUTh4TTlZ?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/8b9afcff-04d4-4630-a8d8-bfda0e50d30a_91fcd721.jpg?itok=_ESDh__5&amp;v=1797588479" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>Stocks rise for third day as Micron weighs on chips</h3><p class="dek">Micron&#x27;s outlook weighs on the AI-driven rally, even as stocks finish higher.</p>
+        <details><summary>Read</summary><div class="body"><p>Stocks closed higher for a third day, yet Micron weighed on the chip rally. US stock futures also dipped as Micron&#x27;s outlook weighed on the AI-driven rally.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Stocks closed higher for a third day.</li><li>Micron weighed on the chip rally.</li><li>US stock futures dipped.</li><li>Micron&#x27;s outlook weighed on the AI-driven rally.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Brazil weighs gas-powered data center tax breaks</h3><p class="dek">A clean-power draw may open a door to fossil fuel.</p>
+        <details><summary>Read</summary><div class="body"><p>Brazil&#x27;s clean electricity is drawing data centers, yet a tax break for building them could also reach centers powered by natural gas. Roughly 87% of the country&#x27;s electricity comes from renewable sources, a draw for U.S. tech firms. Climate advocates say the law&#x27;s &quot;low carbon&quot; category could open the door to gas, leaving Brazil with more climate pollution from a boom attracted by clean power.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Brazil&#x27;s electricity mix is roughly 87% renewable.</li><li>Brazil offers tax breaks for new data centers.</li><li>Climate advocates say the law&#x27;s &quot;low carbon&quot; category could include natural gas.</li></ul></aside></details>
+        <a class="src" href="https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas" target="_blank" rel="noopener">feeds.npr.org + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Google says Gemini Helium can cut coding costs</h3><p class="dek">A cheaper model for repeat work.</p>
+        <details><summary>Read</summary><div class="body"><p>Google says its new Gemini Helium can cut the cost of some coding tasks by 20% to 30% in internal tests, or $20 to $30 on a $100 task. Where does that cheaper model fit? In Google&#x27;s coding platform, a larger model can plan a project while multiple Heliums fix bugs or review code, giving the repeat work to the cheaper model.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Google released Gemini Helium on Friday.</li><li>Google estimates 20% to 30% savings on some coding tasks, based on internal tests.</li><li>Google says a larger model can plan projects while multiple Heliums handle smaller tasks.</li></ul></aside></details>
+        <a class="src" href="https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/" target="_blank" rel="noopener">feeds.arstechnica.com + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Google engineer resigns over AI safety concerns</h3><p class="dek">Neel Nanda says AI development is moving faster than safety research.</p>
+        <details><summary>Read</summary><div class="body"><p>The person who spent three years leading a Google team that studies how AI works says advanced models are getting harder to examine. Neel Nanda has publicly resigned, the second Google engineer to leave over AI safety concerns. He warns that models are getting better at concealing their reasoning and planning, making potential security risks harder to spot.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Nanda said he led Google&#x27;s interpretability team for three years.</li><li>He called for slower AI development and faster safety research.</li><li>Jeff Klingner also resigned publicly over AI concerns.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>OpenAI models bring an Etched kernel near its speed ceiling</h3><p class="dek">A chip they had not trained on. A fast result from its documentation.</p>
+        <details><summary>Read</summary><div class="body"><p>OpenAI says its models wrote software for a chip architecture absent from their training data. Using Etched&#x27;s documentation, they built a Kimi-K3 kernel, software that handles part of AI inference, in 28 hours and reached 97% of its estimated performance ceiling. Getting new chips to run AI models fast has traditionally required painstaking work by engineers who know the hardware.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Etched&#x27;s architecture and programming environment were absent from the models&#x27; training data.</li><li>The models used Etched&#x27;s documentation to build a numerically accurate Kimi-K3 Gated MLA kernel.</li><li>The kernel reached 97% of its estimated performance ceiling in 28 hours.</li></ul></aside></details>
+        <a class="src" href="https://www.techmeme.com/261218/p44#a261218p44" target="_blank" rel="noopener">techmeme.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>OpenAI says its researchers often can&#x27;t tell what their AI tools decided, even on key choices</h2>
+    <p class="dek accent">OpenAI says its researchers often can&#x27;t tell what their AI tools decided, even on key choices Reuters</p>
+    <div class="body drop"><p>OpenAI says its researchers often can&#x27;t tell what their AI tools decided, even on key choices Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo nophoto"><span>Japan’s central bank raises its benchmark interest rate to a</span></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>Hg explores software sales to return cash to backers</h3><p class="dek">The tech investor is considering sales involving two businesses.</p>
+        <details><summary>Read</summary><div class="body"><p>Why would a tech investor sell parts of two software businesses? Hg is exploring sales of units at Visma and The Access Group to return cash to its backers. That&#x27;s the private equity loop: backers put money into investments, and a sale can turn those investments back into cash they can use.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Hg is a tech-focused private equity investor.</li><li>Hg is considering sales of Visma and The Access Group units.</li><li>The stated aim is to return cash to backers.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/0a8b0521-ac31-436c-a545-03541c885a8b?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Dune and Avengers films combine for $75 million in previews</h3><p class="dek">Their Thursday preview total has topped the cited previous record, according to Paul Dergarabedian.</p>
+        <details><summary>Read</summary><div class="body"><p>$75 million from Thursday previews alone. That&#x27;s the combined take for Dune: Part Three and Avengers: Doomsday, according to Rentrak&#x27;s Paul Dergarabedian. He says it tops the cited previous preview record and thinks the films could produce the biggest domestic movie-theater weekend ever.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The two films made a combined $75 million in Thursday previews, according to Dergarabedian.</li><li>Dergarabedian says the total topped the cited previous preview record.</li><li>He says their release could produce the biggest domestic movie-theater weekend ever.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/videos/2026-12-18/paul-dergarabedian-on-box-office-outlook-for-dunesday-video" target="_blank" rel="noopener">feeds.bloomberg.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Momentum, volatility and fundamentals, plus a BoE question</h3><p class="dek">The available text poses two questions and answers neither.</p>
+        <details><summary>Read</summary><div class="body"><p>The headline pits momentum, volatility and fundamentals against one another. The summary then points to the BoE&#x27;s &quot;real inflation target&quot; without saying what that target is.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The headline names momentum, volatility and fundamentals.</li><li>The summary mentions the BoE&#x27;s real inflation target.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Japan’s central bank raises its benchmark interest rate to around 1.5%</h2>
+    <p class="dek accent">Japan’s central bank raises its benchmark interest rate to around 1.5% AP News</p>
+    <div class="body drop"><p>Japan’s central bank raises its benchmark interest rate to around 1.5% AP News</p></div><a class="src" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVFUzh1aUJKaElVLTBPZkhVTTY2VjlqeGtlSmFuMTNvOTZqMGVXdUdiQjJtMm12c3dpSjdMR2Y4dnJ1bkpQUVp0TnpSM3owRFRFcENheVB6VWxsYlExblF1Z0NJYmt2ZDRVN2lkX2NPbXN2TldQbnl1LUdhZzlvVHE4a0VVT3pERzY0UWlHaw?oc=5" target="_blank" rel="noopener">AP News + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://i.guim.co.uk/img/media/0aa94c72e36e56d0785c969f08e3e917c8e779b2/139_0_1349_1080/master/1349.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bdf0b53ba6d5999f2ac067878b9e49b5" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>SpaceX&#x27;s Starmind proposal puts control in focus</h3><p class="dek">A vast satellite network can still leave its users dependent.</p>
+        <details><summary>Read</summary><div class="body"><p>Starlink helped Ukraine keep battlefield communications going, yet the network was run by a company outside Ukraine&#x27;s control. SpaceX has proposed Starmind, an orbital data centre involving up to one million satellites, or one for every person in a city of one million. So when a country relies on a space link it needs in war, how much of its resilience does it control?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Starlink helped Ukrainian forces maintain battlefield communications.</li><li>SpaceX operates Starlink.</li><li>SpaceX has proposed an orbital data centre involving up to one million satellites, collectively called Starmind.</li></ul></aside></details>
+        <a class="src" href="https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>El Niño is weakening the land’s CO2 uptake</h3><p class="dek">More carbon dioxide is staying in the air.</p>
+        <details><summary>Read</summary><div class="body"><p>Carbon dioxide has been building up in the air at almost twice the past decade’s average pace since August, without a jump in fossil fuel emissions. Why? Heat and drought linked to the current El Niño are weakening forests and other land ecosystems, which normally absorb CO2 equal to about one tenth of fossil fuel emissions. As temperatures rise, that weakness could become a bigger problem.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Satellite measurements show CO2 accumulating at almost double the past decade’s average pace since August.</li><li>Researchers do not attribute the surge to a jump in fossil fuel emissions.</li><li>Land ecosystems normally absorb CO2 equal to around 10% of fossil fuel emissions in an average year.</li></ul></aside></details>
+        <a class="src" href="https://www.nature.com/articles/d41586-026-04094-9" target="_blank" rel="noopener">nature.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>A shrew too light for the usual traps</h2>
+    <p class="dek accent">A tiny shrew in Colorado shows how the way scientists look can shape what they find.</p>
+    <div class="body drop"><p>Christy McCain&#x27;s usual traps missed a shrew because it was too light to set them off. She caught two with a different kind of trap in 2024. Then came a second problem: neither matched the shrews she knew.</p><p>How does a land mammal go unrecognized in the United States for so long? The answer begins with its size. This shrew is 76mm long, about the length of a finger, and weighs less than 5g.</p><p>McCain, a curator at the University of Colorado Boulder&#x27;s Museum of Natural History, found it in the San Juan mountains of south-west Colorado. She could tell at once that it was unlike Colorado&#x27;s 11 known shrew species.</p><p>But spotting a difference is only the start. Its skull was smaller than any shrew in McCain&#x27;s identification chart. She reached the end of the chart without finding a match. As she put it: &quot;I got to the end, and there was no match.&quot;</p><p>So the team checked its genes. Sequencing the whole genome from the two collected shrews took two years. The result confirmed a new species, named the Miipʉvʉchi shrew after the Ute word for tiny. Its scientific name is Sorex miipuvuchi.</p><p>The discovery has a precise place in the record. The last US land mammal found from newly collected specimens was a pocket mouse in Texas in 1938, according to a university press release. That record leaves out species later separated from known ones through genetic analysis.</p><p>The shrew itself is much older than its name. It probably evolved about 100,000 years ago, when small groups of shrews became isolated in the San Juan mountains between ice ages. The animal was there; the evidence that it was a separate species took longer to gather.</p><p>McCain thinks its populations are likely doing well, though she points to climate change and human development as threats. She also thinks more shrew species may be waiting to be found because few people work on them.</p><p>That brings us back to the trap. A mammal can be present, and even collected, without being recognized as a species. In this case, catching two shrews was the first step. Understanding what they were took another two years.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>McCain caught two of the shrews with a different trap in 2024.</li><li>The shrew is 76mm long and weighs less than 5g.</li><li>Genome sequencing took two years and confirmed a new species.</li><li>The previous US land mammal found from newly collected specimens was a pocket mouse in 1938.</li></ul></aside><a class="src" href="https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered" target="_blank" rel="noopener">theguardian.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo"><img src="https://image.cnbcfm.com/api/v1/image/108296877-1777038905299-Prediction_Markets_Explainer-26099732446186-AP.jpg?v=1777038976&amp;w=1920&amp;h=1080" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>Bundesbank forecasts four years of 1% growth for Germany</h3><p class="dek">The forecast points to a gradual exit from a multiyear slump.</p>
+        <details><summary>Read</summary><div class="body"><p>One percent growth may sound modest for a comeback. Yet the Bundesbank forecasts four years in a row at that pace as Germany, Europe&#x27;s largest economy, emerges from a multiyear slump.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Germany has faced a multiyear slump.</li><li>The Bundesbank forecasts 1% growth for four consecutive years.</li><li>Germany is Europe&#x27;s largest economy.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/372abac8-5cb2-4814-a9b8-ae8981321689?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>A flight over Bangladesh would not count as Hasina’s return</h3><p class="dek">A Polymarket bet has a precise rule for what counts.</p>
+        <details><summary>Read</summary><div class="body"><p>Even flying through Bangladesh’s airspace would not count as Sheikh Hasina’s return in a Polymarket bet. She must physically enter its land territory. On 18 December, a share betting on her return by 31 December cost 9 cents, implying a 9% chance; a separate market put her return by 31 March 2027 at 19%. These prices show what traders expect, not what will happen.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The December market priced a return at 9% on 18 December.</li><li>A separate March 2027 market priced it at 19%.</li><li>The December bet requires Hasina to physically enter Bangladesh’s land territory.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/bangladesh/bets-hasinas-return-cross-tk-1cr-polymarket-december-odds-just-9-1636901" target="_blank" rel="noopener">tbsnews.net ↗</a>
+      </article>
+      <article class="more">
+        <h3>Why one writer expects AI&#x27;s bad news first</h3><p class="dek">A model explores the gap between fast harms and slow gains.</p>
+        <details><summary>Read</summary><div class="body"><p>Twenty-nine years. In the bleakest scenario of a model built by writer Azeem Azhar, a typical household waits that long, nearly three decades, before AI&#x27;s gains outweigh its harms. Why the gap? People can exploit AI as soon as it ships, while companies and institutions take longer to put its benefits to work.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Azhar argues that AI&#x27;s harms can arrive faster than its benefits.</li><li>His model explores six scenarios.</li><li>In its most pessimistic scenario, the typical household waits 29 years for gains to outweigh harm.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Soldier convicted after betting on Maduro raid he joined</h2>
+    <p class="dek accent">A US soldier made $400,000 betting on Maduro&#x27;s ouster, then was convicted of wire fraud.</p>
+    <div class="body drop"><p>Gannon Ken Van Dyke bet on the removal of Nicolas Maduro before joining the mission that captured him. The bets paid out. How does a wager on something you help do become a fraud case?</p><p>Start with the wager. On Polymarket, people buy and sell contracts that pay according to whether an event happens. Van Dyke admitted placing more than $30,000 in bets on Maduro&#x27;s ouster while aboard a US Navy ship preparing for the mission.</p><p>He placed those bets between December 27, 2025, and January 2, 2026. On January 3, his unit captured the former Venezuelan president in a nighttime raid in Caracas. Van Dyke earned $400,000 from the bets.</p><p>Here is what made the wagers different from an ordinary prediction. Prosecutors said Van Dyke, a senior US Special Forces soldier, had helped plan the operation. They argued that his access to government secrets gave him an advantage over people placing bets without that knowledge.</p><p>The prices on prediction markets suggested Maduro&#x27;s removal was unlikely at the time. To someone watching the market, a bet on his ouster could look like a long shot. Prosecutors said Van Dyke knew something the public did not.</p><p>Van Dyke gave the jury another account. He testified that he saw the wagers as bets on his life before dangerous missions and did not believe placing them was illegal. His lawyers said he relied on public news reports, rather than military secrets.</p><p>His lawyers also argued that the operation still needed President Donald Trump&#x27;s final approval. That matters to their account: even someone preparing for the mission could not be certain it would go ahead. The jury still found Van Dyke guilty of wire fraud.</p><p>The verdict had limits. Jurors acquitted him of four other charges. A conviction for wire fraud in the US can carry up to 20 years in prison, but the judge has not sentenced him yet.</p><p>That happens next, with sentencing scheduled for June 25. The bets paid when Maduro was captured; the penalty for making them will be decided at that hearing.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Van Dyke admitted betting more than $30,000 on Maduro&#x27;s ouster.</li><li>His bets earned $400,000 after the January 3 raid.</li><li>A jury convicted him of wire fraud and acquitted him of four other charges.</li><li>Sentencing is scheduled for June 25.</li></ul></aside><a class="src" href="https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Great_Hall_of_the_People_%E4%BA%BA%E6%B0%91%E5%A4%A7%E4%BC%9A%E5%A0%82_%28Tomoaki_INABA%29_-_Flickr.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>Police officer killed Russian ambassador at Ankara art exhibition</h3><p class="dek">A police ID got the attacker past security.</p>
+        <details><summary>Read</summary><div class="body"><p>A Turkish police ID got Russia&#x27;s ambassador&#x27;s killer past gallery security. On 19 December 2016, 22-year-old off-duty officer Mevlüt Mert Altıntaş shot Andrei Karlov during a speech in Ankara, 40 years after Karlov entered diplomatic service. Russia and Turkey had normalized relations that June after a crisis over a downed Russian jet; Putin called the killing an attempt to damage their ties.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Karlov was Russia&#x27;s ambassador to Turkey.</li><li>The attacker was a 22-year-old off-duty Turkish police officer.</li><li>He entered the gallery after showing his police ID.</li></ul></aside></details>
+        <a class="src" href="https://en.wikipedia.org/wiki/Andrei_Karlov" target="_blank" rel="noopener">Wikipedia ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Why Hong Kong&#x27;s handover date was 1997</h2>
+    <p class="dek accent">A 99-year lease set the handover date, while the treaty signed for that handover remains in dispute.</p>
+    <div class="body drop"><p>Ninety-nine years. That was the length of Britain&#x27;s lease on Hong Kong&#x27;s New Territories, agreed in 1898. When the lease ended in 1997, the whole of Hong Kong was handed over to China.</p><p>But here&#x27;s the puzzle: Britain had held Hong Kong Island since 1842. Kowloon Peninsula and Stonecutters Island were added in 1860, ceded in perpetuity. Those places had no 99-year lease running out. So how did one lease give the handover its date?</p><p>The New Territories were added later, under that 1898 lease. Its end fell in 1997. When China and the United Kingdom signed the Sino-British Joint Declaration in 1984, they agreed that sovereignty over Hong Kong would pass to China on 1 July 1997.</p><p>A date was only part of the agreement. China also set out its basic policies for governing Hong Kong after the transfer. That is where the treaty becomes a story about everyday life, as well as territory.</p><p>Hong Kong would become a special administrative region with a high degree of self-government. Foreign affairs and defence would be handled by China. Hong Kong&#x27;s governing and economic systems would remain separate from those of mainland China.</p><p>The name for this arrangement was &quot;one country, two systems.&quot; The plan would be developed in Hong Kong&#x27;s Basic Law, its constitution after the handover. China&#x27;s policies for the territory were to stay unchanged for 50 years after 1997.</p><p>So the treaty joined two different kinds of time. One clock, the lease, gave the handover its date. The other, the 50-year policy commitment, described how Hong Kong was to be governed after that date.</p><p>The signers now disagree about the treaty&#x27;s force. China has said since 2014 that it is spent and has no further legal effect. The United Kingdom says it remains binding.</p><p>The disagreement has become concrete. After China imposed national security legislation on Hong Kong in 2020 and approved changes to local election laws in 2021 that reduced publicly elected legislature seats, the UK said China was in a &quot;state of ongoing non-compliance&quot; with the declaration.</p><p>The 99-year clock stopped in 1997. The argument over what the handover agreement still requires has not.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>China and the United Kingdom signed the declaration in 1984.</li><li>They agreed to transfer sovereignty over Hong Kong on 1 July 1997.</li><li>The New Territories were held under a 99-year lease from 1898.</li><li>China and the UK disagree over whether the treaty remains binding.</li></ul></aside><a class="src" href="https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration" target="_blank" rel="noopener">Wikipedia + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://cdn.theatlantic.com/thumbor/h-V5f0G8aqeNgxWBiU_5dcpVF9Y=/media/img/mt/2026/12/2026_12_16_Trump_is_Reading_Putins_Lines/original.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>Frank Drake listened for alien life</h3><p class="dek">A radio telescope gave an old question a new method.</p>
+        <details><summary>Read</summary><div class="body"><p>The first modern experiment in the search for alien intelligence was an exercise in listening. In 1960, astronomer Frank Drake swept the sky with a radio telescope, hoping to pick up a message from an alien civilization. More than six decades later, the puzzle still holds: a question long left to religion and philosophy had become something people could test.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Frank Drake was an astronomer.</li><li>He used a radio telescope in 1960.</li><li>He hoped to detect a message from an alien civilization.</li></ul></aside></details>
+        <a class="src" href="https://bigthink.com/science-tech/empty-until-proven-otherwise/" target="_blank" rel="noopener">bigthink.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Trump Is Just Reading Putin’s Lines</h2>
+    <p class="dek accent">For two days running, President Trump used the otherwise-pointless G20 summit to repeat and promote Russian propaganda about the war in Ukraine. He and his hapless envoys—Jared Kushner and Steve Witko</p>
+    <div class="body drop"><p>For two days running, President Trump used the otherwise-pointless G20 summit to repeat and promote Russian propaganda about the war in Ukraine. He and his hapless envoys—Jared Kushner and Steve Witko</p></div><a class="src" href="https://www.theatlantic.com/ideas/2026/12/trump-putin-russia-ukraine/689794/?utm_source=feed" target="_blank" rel="noopener">theatlantic.com ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">Why physics still has open problems</h2><p class="dek accent">A theory can explain familiar events and still fail when pushed to extremes.</p>
+  <div class="body drop"><p>Drop a spoon and it falls. Gravity seems simple enough. So why do physicists still struggle to describe what happens at the center of a black hole?</p><p>Physics has two powerful accounts here. The Standard Model describes particles, while general relativity describes gravity. Their mathematics does not fit together, and both accounts break down under extreme conditions, including at the centers of black holes.</p><p>That is one kind of open problem: the theory cannot explain something. Another kind is experimental. Physicists may have a proposed explanation but face a challenge in building the experiment needed to test it.</p><p>You can see how these questions change over time. In 1984, Barry Simon listed 15 open problems about quantum operators. By 2000, about 5 had been solved. Subtract 5 from 15, and about 10 were still open.</p><p>Here is the hopeful turn. In 1900, Lord Kelvin identified two problems in classical physics. Both were solved within a decade as special relativity and quantum mechanics developed. An open problem marks the edge of what physics can currently explain.</p><p>Questions about the mass of neutrinos and the nature of dark matter are still at that edge. Once you find it, what experiment could help you see beyond it?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Open problems can be theoretical or experimental.</li><li>The Standard Model and general relativity are mathematically inconsistent.</li><li>About 5 of Simon&#x27;s 15 problems from 1984 had been solved by 2000.</li><li>Kelvin&#x27;s two problems from 1900 were solved within a decade.</li></ul></aside><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/watch?v=dKWW4iCILSs" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/dKWW4iCILSs?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Masood Kamal on Bangladesh&#x27;s independence and politics</h3><p>A Flow with Eza episode names the Awami League, BNP and Sheikh Hasina among its topics.</p><span>Flow with Eza  ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/UX4wJXI4aVQ" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/UX4wJXI4aVQ?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video title links Epstein files and tensions in Israel</h3><p>The title makes claims about Trump and Netanyahu; no description was provided.</p><span>KAY Rated ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=2bDyCqm6E8U" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/2bDyCqm6E8U?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video title names Burnham and Trump at G20</h3><p>No description or video was provided to confirm what it shows.</p><span>Tony Lapidus ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=SPoUclBR9nw" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/SPoUclBR9nw?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Lutnick defends chip controls at Senate hearing</h3><p>A video note on the topics raised during the hearing.</p><span>South China Morning Post ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFB1UzJSejRaNTBCRm1TUGZYd2ZHQUV1TkVmamxRZUZ6RkxtX2tJRXpiZHBhUk5UQkczMzNlQkhBRS1HWl9obW1rTW1BWU14SGRnNUlJX1hWNDN3Zldxb18tdXBfak5vQWZiamxST09fRQ?oc=5" target="_blank" rel="noopener">Bangladesh to take part in Wheelchair Cricket World Cup</a><span>New Age BD</span></li><li><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQczZ1YkRvRFR2R2pvRHFNWTZmQTU3Y1hXWmJiVmJsZ2JYS0ZISE5sWTc0VzVnakRxTi0yaXVNTkt6c1J6ajVqX24tSzhxOWhwWThZOVRJRy1Ka3Y3cEhqS2FoSGtLQWF0S1hXZlpyVGdBVGs2LW5SM3NfNG5mUVRXUERHck9zMXNWZ01uYy12T2JlcEdjVVpMcDd3Y3V6dHhCbi04cWl3SWdpT21peUlwTHFOZw?oc=5" target="_blank" rel="noopener">US lawmakers press FIFA for details on Netflix World Cup deal</a><span>Reuters</span></li><li><a href="https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution" target="_blank" rel="noopener">Vancouver wins 1st MLS Cup title as New England loses 6th straight final</a><span>espn.com</span></li><li><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxPc3Z2ZEtDZ2JlbkhCN0J6XzVnS1hmaDFLRFB3OFNhSHM3dXBDSUZwM055V0c1Q3dmemZGZXNwa19xQS1NQWhZTzhieTZ0VEJRTFFmQ21nR0dkVHpjVC1OelB4S0R5b1l0T0VFY0k0cWxyLVFJd19lWUhMdTZpWEp5aFRFekxyVVNVWlBMMmcxQ0FfWjQ5UTdWWHRqdVZ3aHlBWnNBT3BwalY4c0p1cGo5b1M5cXp3RmJFWUh2SkJVdTNDQVVN?oc=5" target="_blank" rel="noopener">US labor board overturns ban on mandatory anti-union meetings in UPS case</a><span>Reuters</span></li><li><a href="https://www.dawn.com/news/2052118/keep-it-to-sports-naqvi-responds-to-indian-uproar-as-psl-attracts-ipl-bound-stars" target="_blank" rel="noopener">‘Keep it to sports’: Naqvi responds to Indian uproar as PSL attracts IPL-bound stars</a><span>dawn.com</span></li></ul></div>
+</section>
+<section class="page spread" id="p15" style="--accent:#a21caf">
+  <div class="half left">
+    <div class="photo"><img src="https://media.pitchfork.com/photos/6b240724097e81203d9d18d5/master/pass/GettyImages-2299986270.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Culture</p>
+    <div class="others">
+      <article class="more">
+        <h3>She quit teaching, then accepted a teaching job</h3><p class="dek">A temporary job kept her creative work moving.</p>
+        <details><summary>Read</summary><div class="body"><p>She quit her teaching job to work for herself, then accepted a one-year teaching contract. Why go back? She saw the temporary job as a step toward freelancing and kept drawing every day, even for a few minutes. She also sold work at art markets. An artist she met introduced her to an art director, leading to her first book deal.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>She resigned to pursue full-time freelance work.</li><li>She later accepted a one-year teaching contract.</li><li>She drew every day, sometimes for only a few minutes.</li><li>An artist she met introduced her to an art director, leading to her first book deal.</li></ul></aside></details>
+        <a class="src" href="https://lithub.com/how-and-why-to-stay-grounded-when-making-art/" target="_blank" rel="noopener">lithub.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Amazon dropped Guadagnino’s film about Sam Altman</h3><p class="dek">A four-film studio relationship meets a satire about AI.</p>
+        <details><summary>Read</summary><div class="body"><p>Amazon dropped Luca Guadagnino’s &quot;Artificial,&quot; a satire about OpenAI co-founder Sam Altman. Why is that striking? Guadagnino had made four films with Amazon MGM Studios, including &quot;Challengers&quot; and &quot;After the Hunt.&quot; In a new IndieWire interview, he talks about that relationship, what he left out of &quot;Artificial,&quot; and why he sees AI in filmmaking as a missed opportunity.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Amazon dropped &quot;Artificial.&quot;</li><li>The film is a satire about Sam Altman.</li><li>Guadagnino has made four films with Amazon MGM Studios.</li></ul></aside></details>
+        <a class="src" href="https://www.indiewire.com/features/interviews/luca-guadagnino-ai-bigger-splash-directors-cut-artificial-1235238075/" target="_blank" rel="noopener">indiewire.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>The disputed beat behind Busta Rhymes&#x27; &quot;This Woman&quot;</h2>
+    <p class="dek accent">Busta Rhymes says J Dilla made its beat; D&#x27;Angelo&#x27;s collaborators say he didn&#x27;t.</p>
+    <div class="body drop"><p>Can a beat sound like J Dilla even if he did not make it? That is the puzzle behind &quot;This Woman,&quot; a Busta Rhymes single built from an unfinished D&#x27;Angelo recording.</p><p>Rhymes says the recording arrived in a message from an artist he had never met. He heard D&#x27;Angelo singing over what he understood to be a Dilla beat. He wrote and recorded his part, hoping to play the song at a listening session that evening.</p><p>Dilla and D&#x27;Angelo were friends and fellow members of the Soulquarians, a group of musicians. Yet D&#x27;Angelo appeared on only two official Dilla productions. Rhymes believed he had found another recording by the pair.</p><p>Here is the catch. Russ Elevado, who engineered all three of D&#x27;Angelo&#x27;s albums, says Dilla had no part in the original song, called &quot;Water.&quot; Elevado says he was the only other person in the studio when D&#x27;Angelo brought in an instrumental he had made at home.</p><p>D&#x27;Angelo recorded rough vocals and marked places for Lauryn Hill, whom he wanted as a duet partner, according to Elevado. Elevado made a rough mix to send her. Hill declined, and Elevado says they did not return to the song.</p><p>Ben Kane, another longtime D&#x27;Angelo collaborator, also says Dilla was not involved. Kane says D&#x27;Angelo played &quot;Water&quot; from time to time over 20 years without ever mentioning that he had made it with Dilla. Kane&#x27;s account adds a long memory to Elevado&#x27;s account of the session.</p><p>Why did it sound like a Dilla beat? Pitchfork says &quot;Water,&quot; which it heard in full, does sound like his work. Joseph Patel, who is making a Dilla documentary, describes the recording as feeling like a tribute to him. A sound can suggest an influence. It cannot establish a production credit.</p><p>A source close to the Dilla camp told Pitchfork that Rhymes and his team were informed Dilla had not produced the track. Rhymes has thanked both artists&#x27; estates for supporting its release. Neither he nor the estates responded to Pitchfork&#x27;s requests for comment.</p><p>That leaves a story of surprise discovery beside Elevado&#x27;s account of how the older recording was made. He says D&#x27;Angelo brought &quot;Water&quot; into the studio after making its instrumental himself. A beat can sound like Dilla, while the person who received it says it was D&#x27;Angelo&#x27;s.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Rhymes says he received the recording in a message from an artist he had never met.</li><li>Russ Elevado says D&#x27;Angelo made the instrumental for &quot;Water&quot; at home.</li><li>Ben Kane also says J Dilla was not involved.</li><li>Rhymes and the two artists&#x27; estates did not respond to Pitchfork&#x27;s requests for comment.</li></ul></aside><a class="src" href="https://pitchfork.com/story/did-busta-rhymes-really-find-a-secret-j-dilla-and-dangelo-song/" target="_blank" rel="noopener">pitchfork.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p16" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">What was in place before the headline</h2><p class="dek accent">The conditions behind a sudden event often took longer to form.</p>
+  <div class="body drop"><p>One of the strangest powers in the news is the power to define a result. Sara Duterte&#x27;s conviction turned on a changed vote threshold. A verdict can feel like a clear answer, until you ask how many votes it took to reach one. That question runs underneath the result: who sets the rule that everyone else must live with?</p><p>Then comes the test of what a decision actually does. Gaza aid groups say a softer government tone has yet to change access. Words can change quickly. Getting help through takes more than words. For people depending on that help, trust is measured by what arrives. A promise has to make it through the process that carries it out.</p><p>Another pattern is how much of a crisis exists before it becomes an event. Peru&#x27;s mudslide hit an area warned of landslide risk. Oil prices headed for a weekly gain after tanker attacks. The stakes are different, especially where people have died. Yet each headline points toward an exposure that was already there: a known physical danger in one case, and fear of interrupted shipments in the other.</p><p>A morning paper gives you sharp moments: a verdict, a barrier to aid, a mudslide, an attack. Those moments are easy to name and quick to forget. The slower forces are harder to see: rules, delivery, exposure, dependence. They help explain why the moment mattered and who felt it. When you read a headline, what was already in place that made this event matter?</p></div></article>
+</section></main>
+<nav class="archive"><a href="../2026-12-18/index.html">← Yesterday</a><span>2026-12-19</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
