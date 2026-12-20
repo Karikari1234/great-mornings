@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-12-20</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://static.dw.com/image/80266955_6.jpg')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Sunday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina</h2>
+      <p class="dek">The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>20 December 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li><li><a href="#p15">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://static.dw.com/image/80266955_6.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina</h2>
+    <p class="dek accent">The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.</p>
+    <div class="body drop"><p>The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.</p></div><a class="src" href="https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">rss.dw.com + 10 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>Mangione sentenced to more than 35 years for Thompson killing</h3><div class="body"><p>Luigi Mangione received more than 35 years in prison, longer than a newborn takes to turn 35, after admitting he stalked and shot healthcare chief Brian Thompson outside a Manhattan hotel in 2024. Thompson&#x27;s widow, children and mother spoke at sentencing, putting the family&#x27;s loss beside the prison term.</p></div><a class="src" href="https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a></li>
+    <li><h3>US order puts thousands of Somali refugees at risk of deportation</h3><div class="body"><p>The US says more than 4,440 Somali nationals are affected by an order allowing deportation of refugees without green cards, while refugee group Global Refuge says the government has largely frozen decisions on those cards. The gap matters because refugees must apply for permanent residency after one year, and Rubio&#x27;s order targets those who still lack it.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a></li>
+    <li><h3>Seven killed as forces fire on Hasina supporters</h3><div class="body"><p>Seven people were killed, three in Gopalganj and four in Madaripur, when Bangladeshi security forces opened fire to disperse highway blockades by supporters of Sheikh Hasina; 61 others were injured. The protesters backed her plan to return from India, where she fled after a student-led uprising ended her rule in 2024.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 5 more ↗</a></li>
+    <li><h3>US moves to advance nearly $7bn in arms sales to Israel</h3><div class="body"><p>Nearly $7bn of the $7.775bn in arms sales cases notified to Congress would go to Israel, despite objections from senior Democrats. The proposed sales include heavy bombs and airstrike equipment, and the dispute matters because a senior Democrat says the administration brushed aside Congress&#x27;s role in checking whether such sales serve US security.</p></div><a class="src" href="https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons" target="_blank" rel="noopener">theguardian.com + 3 more ↗</a></li>
+    <li><h3>Romania blames Russia for attacks on three Black Sea ships</h3><div class="body"><p>A tanker caught fire and its captain remained missing after drone attacks on three merchant ships near Romania on Friday; two vessels were struck within minutes of each other. Romania&#x27;s president blamed Russia, citing examined drone debris, as the attacks threatened commercial shipping in the Black Sea.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Syria and Nepal seek UN inquiry into peacekeepers&#x27; deaths</h3><div class="body"><p>A UN force has watched the Syria-Israel ceasefire for over half a century, yet Israeli artillery fire killed four of its Nepalese peacekeepers and injured 11. Syria and Nepal want an independent UN-led inquiry, even as Israel conducts its own investigation, to establish what happened and who is accountable.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Gill and Kohli&#x27;s 273-run stand seals India&#x27;s series win</h3><div class="body"><p>Shubman Gill and Virat Kohli scored 273 runs together without being dismissed, nearly nine-tenths of India&#x27;s 312-run chase against Sri Lanka. Their centuries brought a nine-wicket win in Ahmedabad, sealed the ODI series 2-1, and set India&#x27;s record for a partnership in an ODI run chase.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPSUFjUDVObTNkeG9aT1pYaVlMZ1N2dHh2RjZzZGhObjlKMmVreGtiRHJLU2dTa2VoYjJTUHd6ZU9DNTF6N0g4WnpoR1VrUWYtZVFTRmFyUmVyanhRM1FYNkIxS1FkdWNOWmdPc3ozcTZQNUpQdmI3UTZ4R2JHSmVwQzVJaS1zZzNBNUpOLTF6U20?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a></li>
+    <li><h3>Three rescued after US boat strike in Pacific</h3><div class="body"><p>A commercial ship found three people in the water after a US strike on a boat allegedly linked to drug trafficking in the Pacific and transferred them to the Coast Guard. All were reported stable, while the wider campaign of boat strikes has killed at least 257 people since September 2025 and drawn legal challenges.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 2 more ↗</a></li>
+    <li><h3>Australia&#x27;s cyber security department takes services offline</h3><div class="body"><p>Australia&#x27;s home affairs department took some online forms and portals offline on Sunday after a cyber incident, as more than 60 Australian organisations have been affected in recent weeks, from supermarkets to police. The reach matters to you because Kmart customers&#x27; data was accessed through an outside platform: a service behind a store can expose shoppers&#x27; information.</p></div><a class="src" href="https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more" target="_blank" rel="noopener">theguardian.com + 2 more ↗</a></li>
+    <li><h3>France deploys 70,000 police for cost-of-living protests</h3><div class="body"><p>Nearly one police officer was deployed for every person protesting France&#x27;s cost of living on Saturday: 70,000 officers and 73,000 protesters nationwide. The heavy presence followed riots and looting during October protests; police arrested 662 people this time, though no serious violence or looting had been reported by evening.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://ecdn.dhakatribune.net/contents/cache/images/300x300x1/uploads/media/2026/12/19/f4819a7102461ded208837ff72c3c806-6b2685f448a2f.jpg?jadewits_media_id=80093" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>Dhaka to add 23 franchise bus routes</h3><p class="dek">The plan also changes how drivers are paid.</p>
+        <details><summary>Read</summary><div class="body"><p>Dhaka&#x27;s bus plan reaches into the driver&#x27;s pay packet. The franchise service, launched on seven routes in November, is set to expand to 23 more from 1 January 2027. Bus owners will have to replace the system of drivers paying them a fixed daily amount with monthly salaries, while buses will pick up and drop off passengers only at marked stops. The aim is to curb competition and reckless driving.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The service launched on seven routes on 1 November 2026.</li><li>It is set to expand to 23 more routes on 1 January 2027.</li><li>Owners will have to pay drivers monthly salaries.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/bangladesh/transport/franchise-based-bus-service-expand-23-more-routes-1-january-1637806" target="_blank" rel="noopener">tbsnews.net + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>North Korea-linked attackers suspected in $8 billion crypto theft</h3><p class="dek">Chainalysis puts total crypto theft in 2026 at a record $10 billion.</p>
+        <details><summary>Read</summary><div class="body"><p>About $8 of every $10 stolen in crypto in 2026 may have been taken by North Korea-linked attackers, according to Chainalysis. It puts total losses at a record $10 billion across more than 350 incidents, up from $4.34 billion in 2025.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Chainalysis reports $10 billion in crypto theft in 2026.</li><li>It reports $4.34 billion in 2025.</li><li>The 2026 tally covers more than 350 incidents.</li><li>North Korea-linked attackers are suspected of stealing about $8 billion.</li></ul></aside></details>
+        <a class="src" href="https://www.techmeme.com/261219/p10#a261219p10" target="_blank" rel="noopener">techmeme.com + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Bangladesh Bank appoints administrator to lead Padma Bank</h3><p class="dek">Muksuduzzaman takes charge after the bank&#x27;s board is dissolved.</p>
+        <details><summary>Read</summary><div class="body"><p>One official now holds Padma Bank&#x27;s chairman and CEO posts. Bangladesh Bank dissolved the board and appointed its executive director Muksuduzzaman as administrator, with four assistant administrators to help him. Why put one person in charge? The central bank says the move aims to steady Padma Bank and protect depositors, and will stay in force until it gives further instructions.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Bangladesh Bank dissolved Padma Bank&#x27;s board.</li><li>Muksuduzzaman was appointed administrator, chairman and CEO.</li><li>Four central bank officials were appointed assistant administrators.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/economy/banking/cenbank-dissolves-padma-bank-board-appoints-administrator-1636846" target="_blank" rel="noopener">tbsnews.net ↗</a>
+      </article>
+      <article class="more">
+        <h3>Four detained over alleged foreign intelligence links</h3><p class="dek">Reports place the detentions in Dhaka and Chattogram.</p>
+        <details><summary>Read</summary><div class="body"><p>Four people were detained in Dhaka and Chattogram over alleged links to foreign intelligence and activities against the state. What are they accused of doing? The supplied headlines give no details, so the allegations remain allegations.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Four people were detained.</li><li>The detentions were reported in Dhaka and Chattogram.</li><li>Foreign intelligence links and anti-state activities are alleged.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEJIdXZiUnQzZVdENnNadTN2MDdoY0Q4QzY1LUt3ajR6UVJtdXNqQ1l0cmdZUVBuMFltMmRFV04yZUtxc1dJZGFzcDNWeU5fS05MalZTVGl4NkRjd3ZiSl9VUEt6SkRxYXpIajM0d1BkcDB3Nmh0Y3ROLXFKWWJNQmdyV21PZDVpeS1Yd21KcGN2RGZ6VTA2VzM5V3JZb1FZbnlyeUczNEHSAa4BQVVfeXFMUElBVm1WQ2F3OXVSY0NSNDhrRUY4TEtVLU9ISWlzcG10TjFfM3hHVzVJYU5CUFdCR0lKMG9xcnB5czAwS0RUeGVLWENGZDZ4bWlnNXRIeEltT0xzZW5wTzFTUndKQnhHTkJqb0tSTFNtUlU4NHNZS1haSlBJeFdfU1dsWFlVRVFsYl9SVGxYOE1JLVQtNDJoZjlacXFCcGNnMEVsRE94THc1SEluZTRB?oc=5" target="_blank" rel="noopener">ThePrint + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Five killed at pro-Hasina protests in Bangladesh</h3><p class="dek">Clashes with security forces left 61 others injured.</p>
+        <details><summary>Read</summary><div class="body"><p>Five people were killed during protests by supporters of Bangladesh&#x27;s ousted leader. Security forces clashed with Sheikh Hasina&#x27;s supporters in Gopalganj and Madaripur, leaving 61 injured as well: 66 people killed or hurt across the two districts. The report does not say what set off the clashes.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Sheikh Hasina is an ousted leader.</li><li>Security forces clashed with her supporters in Gopalganj and Madaripur.</li><li>Five people were killed and 61 injured.</li></ul></aside></details>
+        <a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Seven killed, 50 injured in clashes over Awami League lockdown</h2>
+    <p class="dek accent">Initially, officials in Gopalganj reported three deaths, while authorities in Madaripur reported two Details</p>
+    <div class="body drop"><p>Initially, officials in Gopalganj reported three deaths, while authorities in Madaripur reported two Details</p></div><a class="src" href="https://www.dhakatribune.com/bangladesh/428029/five-killed-50-injured-in-clashes-over-awami" target="_blank" rel="noopener">dhakatribune.com + 3 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo"><img src="https://th-i.thgim.com/public/incoming/s95j87/article71836474.ece/alternates/LANDSCAPE_1200/20261213364L.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>Delhi court orders police case over Sonia Gandhi voter-roll entry</h3><p class="dek">A 1980 entry predates her recorded citizenship date.</p>
+        <details><summary>Read</summary><div class="body"><p>Sonia Gandhi&#x27;s name appeared on a 1980 voter roll, three calendar years before records say she acquired Indian citizenship. How did it get there? A Delhi court has ordered police to register a case and investigate, after the original registration papers could not be found. The entry raises a question about how voter registration was checked; Gandhi calls the allegation politically motivated.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Her name appeared on the 1980 electoral roll.</li><li>Records show she acquired Indian citizenship on April 30, 1983.</li><li>The court ordered police to register a case and investigate.</li><li>The original registration applications were unavailable in the records examined.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM3p1a1BQSW9tSWR3T0drMXpHenEzN0tOQWNENEhZb21NZWtsS09Kb2x4ZE1HT2JBVzVZV0loc3V5NkcxdExoaWVPQzBrTjFVYmhQRDNFaFl4M05FMloxUG5xTnRnSURZT2RwYmZEOWpVSGZ1dEd2Y1dRbmxxR2pwYm41ejFMUjR4QkhIUTYwc1RjeVZuMGtmNlY2QXo4NEdXc1EzeFlFNWxJNTNmdkJHV3BiVWZETElhUkRPcEFLQnM?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Kasur police dispute border guards&#x27; account of farmer&#x27;s death</h3><p class="dek">A Pakistani farmer was shot dead near the border. The accounts of what happened differ.</p>
+        <details><summary>Read</summary><div class="body"><p>Kasur police say they found no other footprints where India&#x27;s Border Security Force shot dead Aslam, a Pakistani farmer, though the force claimed he was crossing with others. Pakistan&#x27;s Foreign Office says there is no evidence he was armed or crossed the border; it also cites two civilian deaths in the same area in October. Pakistan wants India to investigate a killing whose basic facts the two sides dispute.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Aslam was a farmer from Nagar Amanpura.</li><li>The BSF claimed he tried to cross into India with others.</li><li>Kasur police said they found no other footprints at the scene.</li><li>Pakistan called for an Indian investigation.</li></ul></aside></details>
+        <a class="src" href="https://www.dawn.com/news/2052345/unsubstantiated-allegations-fo-condemns-unprovoked-firing-by-indias-bsf-that-killed-pakistani-farmer" target="_blank" rel="noopener">dawn.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>BSF rejects Pakistan&#x27;s claim of killing civilian, says intruder was armed with weapon, drugs</h2>
+    <p class="dek accent">The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab&#x27;s Ferozepur district in the early hours of December 17</p>
+    <div class="body drop"><p>The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab&#x27;s Ferozepur district in the early hours of December 17</p></div><a class="src" href="https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://s.france24.com/media/display/9911e736-fbac-11f1-8ff1-c96e65c7c051/w:1024/p:16x9/fb9ada8cdecb9b726de099bd9fd240cdc46a2451.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>Job offers lured Southeast Asians into Russia&#x27;s fight</h3><p class="dek">The offers promised work. The reports point to war in Ukraine.</p>
+        <details><summary>Read</summary><div class="body"><p>They were offered jobs, not a war. Reuters reports that Southeast Asians were duped into Russia&#x27;s fight, while France 24 says misleading job offers lured them to the front lines in Ukraine.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Southeast Asians were offered jobs.</li><li>Reuters says they were duped into Russia&#x27;s fight.</li><li>France 24 says misleading offers led to front lines in Ukraine.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Mauritius PM says Chagos roadmap agreed</h3><p class="dek">The stated timeline is two months.</p>
+        <details><summary>Read</summary><div class="body"><p>A Chagos solution now has a timetable, but the route is unclear from the feed. Mauritius&#x27;s prime minister says a roadmap has been agreed for a solution within two months. The Reuters headline and summary give no steps or terms, so the timetable is the one concrete development you can take from them.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Mauritius&#x27;s prime minister says a roadmap has been agreed.</li><li>The stated timeframe for a Chagos solution is two months.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ0FCRlE0WHJIU25JREl0Ny1PazBiRkRURG9oTl9XbXhFbVB2c3ktYkx0QTFFbTQ1eWlqd2NSdGdMRzhPRXdMMWRpT2pfLWI3aEFXVUlGYlpfRkR6R0dLZ21Fa19sQTBoYy1EM1JRMlk1c3pZUWQxQWVGN2lXallRdUZScnJzTndMZTluYTFUVnI2RWZLbHR6YUtqU2twQzU1MVJLSXV3Y3JWNVRhbHFpcg?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Ukraine says it identified suspect in car bomb that killed four</h3><p class="dek">Officials say fake invitations drew officers into a rigged car.</p>
+        <details><summary>Read</summary><div class="body"><p>The man Ukraine says brought a car to Kyiv had left the country before it exploded, killing three senior officers and the driver. Ukraine&#x27;s security service says fake invitations to a defence forum drew the officers into the rigged car, which could be detonated remotely. Officials say they have identified the 66-year-old suspect but have not named him, leaving one question open: who was he?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Three senior military officers and the car&#x27;s driver were killed.</li><li>Ukraine&#x27;s security service says the suspect left the country before the blast.</li><li>Officials have not released the suspect&#x27;s name.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Romania blames Russia for strikes on three cargo ships</h3><p class="dek">The attacks hit a route Ukraine uses for food exports.</p>
+        <details><summary>Read</summary><div class="body"><p>Three cargo ships were hit off Romania&#x27;s coast in a single day, and the Turkish captain of one is reportedly missing. Romania&#x27;s president says the drones came from Russian-occupied Crimea; Russia denies targeting merchant ships. Eighteen commercial ships have been struck in the region recently, on a Black Sea route Ukraine needs to export grain and sunflower oil.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Three cargo ships were attacked off Romania on Friday.</li><li>Romania&#x27;s president blamed drones launched from Russian-occupied Crimea.</li><li>Eighteen commercial ships have been struck in the region recently.</li><li>A Turkish captain is reportedly missing.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk ↗</a>
+      </article>
+      <article class="more">
+        <h3>Spy chiefs disagree on Russia&#x27;s near-term threat to Nato</h3><p class="dek">The feared test could be small.</p>
+        <details><summary>Read</summary><div class="body"><p>The feared test of Nato could be a small border crossing. The CIA briefed European intelligence partners on reports of a possible limited Russian incursion; even one such move could test Nato&#x27;s pledge that members defend one another. Czech security chief Michal Koudelka warned it could happen within months, while Latvia&#x27;s security chief said he saw no sign of an imminent attack.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The CIA briefed European partners on reports of a possible limited Russian incursion.</li><li>Koudelka warned such an operation could happen within months.</li><li>Latvia&#x27;s security chief saw no indication of an imminent attack.</li></ul></aside></details>
+        <a class="src" href="https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato" target="_blank" rel="noopener">theguardian.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Hamas accuses Israel&#x27;s Eisenkot of &#x27;blatant disregard&#x27; for Gaza ceasefire</h2>
+    <p class="dek accent">A senior Hamas official said Saturday that Israel had violated its ceasefire commitments, after Prime Minister Gadi Eisenkot said Friday that Israeli troops would be deployed in the Gaza Strip for &quot;a </p>
+    <div class="body drop"><p>A senior Hamas official said Saturday that Israel had violated its ceasefire commitments, after Prime Minister Gadi Eisenkot said Friday that Israeli troops would be deployed in the Gaza Strip for &quot;a </p></div><a class="src" href="https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire" target="_blank" rel="noopener">france24.com + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://i.dawn.com/large/2026/12/19183933a7112e1.webp" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>Anthropic expands Claude safeguards for AI research</h3><p class="dek">A separate commentary headline questions a proposed restriction on Claude&#x27;s use.</p>
+        <details><summary>Read</summary><div class="body"><p>Anthropic is expanding safeguards for Claude in AI research. A separate commentary headline describes a plan to block Claude from research on training large language models, then questions the risk behind that plan.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Reuters reports expanded Claude safeguards on AI research.</li><li>A commentary headline describes a plan to block Claude from large language model pretraining research.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Why Nvidia matters beyond AI</h3><p class="dek">AP describes the company as a pillar of three connected parts of the economy.</p>
+        <details><summary>Read</summary><div class="body"><p>Nvidia matters to more than AI. AP calls it a pillar of the AI industry, Wall Street and the US economy.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>AP calls Nvidia a pillar of the AI industry.</li><li>AP also links Nvidia to Wall Street.</li><li>AP also links Nvidia to the US economy.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3UxME5FLW5ZRUE2dmtNVXFMdXpXQnBJSkFfTnBVck9iZll6cjhsWF96aG9QVThOb0hZc2lkWGNaRk9Rb1QyN3RDTjRFSzR0ZXlsYlRaNnRBWmw4Z284ZTJmMktzcmlTdTdtU1lSR256T3FMNHp6bnJRN1pJZW9qT2NDM2NIUkk5UWhnTkdpSGFjN3NOU0lsaWEyM1RVWFV4Ylk0?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Coders who use AI agents can command higher salaries</h3><p class="dek">Recruitment data points to a pay advantage for developers who can use AI agents.</p>
+        <details><summary>Read</summary><div class="body"><p>Here is the surprising part of AI&#x27;s effect on coding jobs: developers who can use AI agents can command much higher salaries, according to recruitment data. The available summary gives no figures or details about which jobs carry that advantage.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The story concerns software developers.</li><li>Recruitment data links AI agent skills to higher salaries.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Google says Helium can cut some coding costs</h3><p class="dek">Fewer do-overs could make routine AI coding cheaper.</p>
+        <details><summary>Read</summary><div class="body"><p>Google says developers canceled or reversed Helium&#x27;s code edits 40% less often than Hydrogen&#x27;s in internal tests. Why does that matter? Released Friday for frequent jobs like bug fixes, Helium could cut the cost of some coding tasks by 20% to 30%, by Google&#x27;s estimate. That would turn a $100 task into a $70 to $80 task, with fewer edits for developers to undo.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Google released Gemini Helium on Friday.</li><li>Google estimates savings of 20% to 30% for some coding tasks.</li><li>In Google&#x27;s internal tests, developers canceled or reversed Helium&#x27;s edits 40% less often than Hydrogen&#x27;s.</li></ul></aside></details>
+        <a class="src" href="https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/" target="_blank" rel="noopener">feeds.arstechnica.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>China&#x27;s humanoid robot lead faces a US challenge</h3><p class="dek">Shipping the most robots may not settle the race.</p>
+        <details><summary>Read</summary><div class="body"><p>China dominates humanoid robot shipments worldwide, yet it could lose the lead to the US. How? The US leads in frontier AI, and its firms&#x27; approach brings robot design, software, production lines and manufacturing under one roof. If that approach succeeds, the number of robots shipped now may tell you less about who leads next.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>China dominates global humanoid robot shipments.</li><li>The US leads in frontier AI.</li><li>US firms&#x27; in-house approach may help them overtake China.</li></ul></aside></details>
+        <a class="src" href="https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn" target="_blank" rel="noopener">scmp.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Second Google engineer resigns publicly amid AI concerns</h2>
+    <p class="dek accent">Second Google engineer resigns publicly amid AI concerns AP News</p>
+    <div class="body drop"><p>Second Google engineer resigns publicly amid AI concerns AP News</p></div><a class="src" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5" target="_blank" rel="noopener">AP News + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo"><img src="https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F98d5543c-c233-4781-8826-56d89d1dc0bb.jpg?source=next-article&amp;fit=scale-down&amp;quality=highest&amp;width=700&amp;dpr=1" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>Inflation data takes focus in shortened Wall Street week</h3><p class="dek">Investors are hoping for a Santa rally.</p>
+        <details><summary>Read</summary><div class="body"><p>A short trading week still has a big question hanging over it: what will the inflation data show? Wall Street investors are watching that data while hoping for a &quot;Santa rally,&quot; the name for a rise in stocks around year-end. The reading matters because it could change how confident investors feel about that hoped-for rise.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The coming week is shortened by a holiday.</li><li>Inflation data is the week&#x27;s focus.</li><li>Investors are hoping for a Santa rally.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Robinhood users trading with Grok AI can opt out of human controls</h3><p class="dek">Retail-focused brokerages are competing to make AI available to traders.</p>
+        <details><summary>Read</summary><div class="body"><p>Robinhood users trading with Grok AI can opt out of human controls. The available headline and summary leave a question unanswered: what do those controls cover?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Robinhood users trading with Grok AI can opt out of human controls.</li><li>Retail-focused brokerages are competing to make AI available to traders.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>AI debt wave gives hedge funds more sway</h3><p class="dek">Wall Street is leaning more on hedge funds to buy high-grade corporate bonds.</p>
+        <details><summary>Read</summary><div class="body"><p>Hedge funds are becoming bigger buyers of high-grade corporate bonds as a wave of AI debt reaches the market. Here&#x27;s the shift: Wall Street is leaning more on these fast-money buyers to absorb it, giving them more sway.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Hedge funds are taking a bigger role in buying high-grade corporate bonds.</li><li>Wall Street is leaning on fast-money buyers to absorb a wave of AI debt.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Inflation and how consumers feel about the economy remain the big focus this week</h2>
+    <p class="dek accent">Inflation and how consumers feel about the economy remain the big focus this week AP News</p>
+    <div class="body drop"><p>Inflation and how consumers feel about the economy remain the big focus this week AP News</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQMWREajBHZFdHS3ExWFdKZndmV0lZb0JHa0Z5cThXWmhaYzg3b2Y5aFpQczlYaHZDQ0dsYWhWRVh2VG5EUXJRLUZXNnZUeDdKanpRbWtuMmtoMHJneUxadElfemRkNVd3bVBSZ1RmeDdoUFBRV0xpU1pJY2hVcTRFUndlNkRJN3VKbndqQXRzOUhHQnl2RVJtQ0VWSDhxeGNWbldn?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/20/bangladesh-river.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>How astronomers study what they cannot see</h3><p class="dek">A Bengaluru lecture explains the clue hidden in light.</p>
+        <details><summary>Read</summary><div class="body"><p>Most of the universe is invisible to us, so how can anyone study it? Speaking to more than 500 people at a Bengaluru planetarium, Yale astronomy professor Priyamvada Natarajan explained that unseen objects can reveal their influence by bending light from things we can see. That bend gives astronomers a way to study what they cannot observe directly.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>More than 500 people attended the lecture in Bengaluru.</li><li>Natarajan is chair of Yale University&#x27;s astronomy department.</li><li>Astronomers measure unseen objects&#x27; effects on light from visible objects.</li></ul></aside></details>
+        <a class="src" href="https://www.thehindu.com/news/national/karnataka/yale-professor-priyamvada-natarajan-explores-black-holes-invisible-universe-at-bengaluru-talk/article71836146.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Roman telescope blocks starlight in early images</h3><p class="dek">Seeing less of a star could help reveal a planet.</p>
+        <details><summary>Read</summary><div class="body"><p>NASA&#x27;s new Roman telescope blocked a bright star&#x27;s light in some of its first images. Why would you want a telescope to see less? Its coronagraph did this for Beta Carinae in one of five initial datasets, a step toward seeing the much dimmer light reflected by planets around other stars; researchers are still measuring how well it worked.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Roman released five initial datasets.</li><li>Only the Beta Carinae images used the coronagraph.</li><li>The team is still assessing the coronagraph&#x27;s performance.</li></ul></aside></details>
+        <a class="src" href="https://phys.org/news/2026-12-images-roman-telescope-bright-future.html" target="_blank" rel="noopener">phys.org ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>A near-perfect Moon reflection appeared on Bangladesh&#x27;s rivers</h2>
+    <p class="dek accent">A photograph from the space station shows how moonlight and viewing angle made rivers near Rangpur shine.</p>
+    <div class="body drop"><p>A near-perfect circle appeared on a river near Rangpur. What made it strange was where the circle came from: it was the Moon&#x27;s reflection, photographed from the International Space Station.</p><p>Nasa astronaut Don Pettit shared the nighttime image on X on 19 December 2026. He had taken it during his 2024-25 stay on the station, so the date of the post is not the date of the view.</p><p>The rivers form bright, winding lines across a dark scene. One patch of reflected light is different. It holds an image of the lunar disk, close enough to a circle that it caught Pettit&#x27;s eye.</p><p>How can water show both a round Moon and thin silver lines? Think of a mirror: you see reflected light when its surface sends that light toward your eyes. Water can do the same. From the station&#x27;s viewing angle, some stretches of river sent moonlight toward the camera.</p><p>That is the trick behind the picture. The waterways are there whether they shine or not, but the light and viewing angle decide which ones stand out. Pettit said the Bengal region&#x27;s dense network of rivers glints silver under a full Moon when seen from the right angles.</p><p>One bright line looked mysterious enough for a social media user to ask whether it marked a coastline or an international border. Pettit answered that it was another river reflecting moonlight. It was bright enough to be visible, though it did not show the same clear circular reflection.</p><p>The station matters because the photograph was made from above the region. From there, the lit stretches read as a network across the dark scene. The circle draws your eye first; the bright lines lead it to the other rivers.</p><p>Pettit returned to Earth on 19 April 2025, after a seven-month mission. The picture he later shared caught a particular viewing angle. That almost perfect circle appeared on a river, but it belonged to the sky.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Don Pettit photographed moonlit rivers near Rangpur from the International Space Station.</li><li>He shared the image on 19 December 2026, after taking it during his 2024-25 stay.</li><li>Pettit said the Moon&#x27;s reflected disk looked almost perfectly circular.</li><li>He identified another bright line in the image as a river.</li></ul></aside><a class="src" href="https://www.tbsnews.net/bangladesh/nasa-astronaut-captures-bangladeshs-rivers-shimmering-silver-space-1637821" target="_blank" rel="noopener">tbsnews.net + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>A cancer patient rejects the warrior label</h3><p class="dek">Carrie Arnold wants room to describe cancer in her own words.</p>
+        <details><summary>Read</summary><div class="body"><p>Being called a &quot;cancer warrior&quot; made Carrie Arnold want to punch someone. Just over a week after an emergency appendectomy, she learned that a lime-sized tumor had perforated her appendix; the label greeted her in an online support group. Why did a word meant to encourage her feel so wrong? Arnold says battle language divides people with cancer into winners and losers, when each person should be free to describe their own experience.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Arnold learned she had a lime-sized tumor after an emergency appendectomy.</li><li>An online support group called her a &quot;cancer warrior.&quot;</li><li>Arnold argues that battle language divides patients into winners and losers.</li></ul></aside></details>
+        <a class="src" href="https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer" target="_blank" rel="noopener">noemamag.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Noema warns AI safety checks must speed up</h3><p class="dek">Its authors fear AI systems could improve faster than people can assess them.</p>
+        <details><summary>Read</summary><div class="body"><p>AI writes roughly 70-80% of the coding in frontier labs, according to Noema&#x27;s authors, or about seven to eight parts in ten. So how can people test a system that helps build its next version faster than they can assess it? The authors warn that the cycle of self-improvement could tighten as soon as 2027 and call for independent safety tests before new models are released.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Noema&#x27;s authors say AI writes roughly 70-80% of coding in frontier labs.</li><li>They say a rapid cycle of AI self-improvement could arrive as soon as 2027.</li><li>They call for independent safety tests before frontier models are released.</li></ul></aside></details>
+        <a class="src" href="https://www.noemamag.com/2027-is-our-last-chance-to-control-ai" target="_blank" rel="noopener">noemamag.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Can AI make scientific discovery cheaper?</h3><p class="dek">Two hard problems point to a bigger question.</p>
+        <details><summary>Read</summary><div class="body"><p>Training one scientist can cost millions of dollars, Azeem Azhar argues. Could AI help find ideas at a lower cost? He points to AI-assisted work on the Riemann hypothesis and Navier-Stokes in 2026, then adds the catch: a few successes do not yet show whether this way of doing science will work again and again.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Azhar discusses AI-assisted work on the Riemann hypothesis and Navier-Stokes.</li><li>He says training one scientist can cost millions of dollars.</li><li>He cautions that a few successes do not prove the method will always work.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/fourth-era-science-ai" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>US soldier found guilty of wire fraud in $400,000 bet on Maduro&#x27;s removal</h2>
+    <p class="dek accent">Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader&#x27;s capture.</p>
+    <div class="body drop"><p>Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader&#x27;s capture.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/1/13/DaytonAgreement.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>The reactor that lit four bulbs and made fuel</h3><p class="dek">Its famous electricity test had a second purpose.</p>
+        <details><summary>Read</summary><div class="body"><p>A reactor that lit four bulbs was built to answer a stranger question: could it make more fuel atoms than it used? On December 20, 1951, EBR-I in Idaho generated enough electricity for four 200-watt bulbs, or 800 watts; the next day, it could light its whole building. The experiment proved the fuel idea, which was the reactor&#x27;s main purpose.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>EBR-I generated electricity for four 200-watt bulbs on December 20, 1951.</li><li>It produced enough electricity to light its building the next day.</li><li>Its main purpose was to test whether a reactor could produce more fuel atoms than it consumed.</li></ul></aside></details>
+        <a class="src" href="https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I" target="_blank" rel="noopener">Wikipedia + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Dayton kept Bosnia whole and drew a line inside it</h2>
+    <p class="dek accent">The agreement that ended the Bosnian War kept one state, divided it into two parts and sent a force to carry out its military terms.</p>
+    <div class="body drop"><p>The agreement that ended the Bosnian War drew a boundary inside Bosnia and Herzegovina while keeping it a single country. How could a line through the state be part of a plan to hold it together? And why did the agreement need a military force?</p><p>The war had lasted three and a half years and was part of the larger Yugoslav Wars. The warring parties agreed to one sovereign Bosnia and Herzegovina made up of two parts: Republika Srpska and the Federation of Bosnia and Herzegovina.</p><p>The two parts were not separate countries. Dayton set out a boundary between them, and tasks in the agreement referred to that line. It also kept a central government. The deal had to say both where authority was divided and what the whole country would share.</p><p>Here is the catch. Writing those terms down did not carry them out. The agreement assigned international organizations to monitor and implement its parts. It gave the military work to a NATO-led force called IFOR, short for Implementation Force.</p><p>The agreement was initialed in Dayton, Ohio, on 21 November 1995 and signed ceremonially in Paris on 14 December. IFOR deployed on 20 December and took over from UNPROFOR. Its job was to implement the agreement&#x27;s military terms.</p><p>How did the parties get to Dayton? Talks followed failed earlier peace efforts, military operations and pressure on the leaders of the three sides. The negotiations brought together the presidents of Serbia, Croatia and Bosnia and Herzegovina. The chosen site also limited participants&#x27; ability to negotiate through the media.</p><p>The military force was one piece of a much larger arrangement. Dayton set the country&#x27;s political divisions and structure of government. Bosnia and Herzegovina remained one state, with power spread across its two parts and a central government above them.</p><p>That design has drawn two very different judgments. The accords have been praised for establishing lasting peace. They have also been criticized for creating an overly complex system of government and entrenching regional ethnic cleansing. The terms that ended the war shaped the state that followed.</p><p>Return to that boundary. Dayton placed it inside a country whose government would still have a rotating presidency, a central bank and a constitutional court. The line divided authority, but it did not create two independent states.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The Dayton Agreement ended the three-and-a-half-year-long Bosnian War.</li><li>It kept Bosnia and Herzegovina as one state composed of two parts.</li><li>NATO-led IFOR deployed on 20 December 1995 to implement the military terms.</li></ul></aside><a class="src" href="https://en.wikipedia.org/wiki/Dayton_Agreement" target="_blank" rel="noopener">Wikipedia ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://cdn.theatlantic.com/thumbor/h-V5f0G8aqeNgxWBiU_5dcpVF9Y=/media/img/mt/2026/12/2026_12_16_Trump_is_Reading_Putins_Lines/original.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>Can a radio telescope tell us if we are alone?</h3><p class="dek">One search opened a question it could not settle.</p>
+        <details><summary>Read</summary><div class="body"><p>The modern search for alien intelligence began with one radio telescope and a question that had long belonged to religion and philosophy. In 1960, astronomer Frank Drake swept the sky for a message from an alien civilization. Here is the puzzle: hearing one would tell us someone is out there, but hearing nothing cannot tell us whether the universe is empty.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Frank Drake was an astronomer.</li><li>He began a radio telescope search in 1960.</li><li>He hoped to detect a message from an alien civilization.</li></ul></aside></details>
+        <a class="src" href="https://bigthink.com/science-tech/empty-until-proven-otherwise/" target="_blank" rel="noopener">bigthink.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>The Atlantic says Trump repeated Russian propaganda at G20</h2>
+    <p class="dek accent">The outlet says he did so for two days running.</p>
+    <div class="body drop"><p>For two days running, President Trump used the G20 summit to repeat what The Atlantic calls Russian propaganda about the war in Ukraine. The outlet also accuses his envoys, Jared Kushner and Steve Witkoff, who have been leading talks between Russia and Ukraine, of lying about the war.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The summary describes two days of G20 remarks.</li><li>Kushner and Witkoff are named as Trump&#x27;s envoys.</li><li>The summary says they have led Russia-Ukraine talks.</li></ul></aside><a class="src" href="https://www.theatlantic.com/ideas/2026/12/trump-putin-russia-ukraine/689794/?utm_source=feed" target="_blank" rel="noopener">theatlantic.com ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">Why physics still has open problems</h2><p class="dek accent">Some questions need a better explanation. Others need a way to test one.</p>
+  <div class="body drop"><p>Drop something and it falls. Gravity feels familiar. Yet follow it into the extreme conditions at the center of a black hole, beyond its event horizon, and physics runs into a puzzle: two of its theories no longer fit together.</p><p>General relativity describes gravity and spacetime. The Standard Model describes elementary particles. Their mathematical frameworks are inconsistent, and both break down at singularities, including those associated with the Big Bang. How can two useful theories leave us without an answer there?</p><p>That is one kind of open problem: a theory cannot yet explain what we observe, or its own framework fails under certain conditions. Physicists also have unanswered questions about the nature of dark matter and dark energy, and about the absolute mass of neutrinos.</p><p>Here is the other kind. Someone may propose an explanation, but creating an experiment that can test it is itself a challenge. An idea stays open until there is enough to settle it.</p><p>You can see how carefully that word is used in one list. At the Strings 2000 conference, members proposed 10 theoretical physics problems. As of 2025, none had been conclusively solved. The arithmetic is simple: 10 proposed minus 0 conclusively solved leaves 10 open.</p><p>Open does not mean physics has stopped working. It tells you where an explanation runs out, or where a test is still missing. So how do physicists build a test when the answer they seek is beyond what they can currently measure?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Some open problems are theoretical; others are experimental.</li><li>The Standard Model is mathematically inconsistent with general relativity.</li><li>The nature of dark matter and dark energy remains unidentified.</li><li>None of the 10 Strings 2000 problems had been conclusively solved as of 2025.</li></ul></aside><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/watch?v=dKWW4iCILSs" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/dKWW4iCILSs?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Masood Kamal on independence, Awami League, BNP and Sheikh Hasina</h3><p>The title names the topics, but no description is available.</p><span>Flow with Eza  ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/eTw5dYNW6cs" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/eTw5dYNW6cs?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Silicon Valley Girl praises GPT-6.3 Astra in video title</h3><p>The title discloses a paid partnership with OpenAI.</p><span>Silicon Valley Girl ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=-7M4JuxdWwc" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/-7M4JuxdWwc?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>12 skills for building AI agents</h3><p>ByteByteGo&#x27;s title promises a guide to the skills involved in building AI agents.</p><span>ByteByteGo ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/UX4wJXI4aVQ" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/UX4wJXI4aVQ?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Trump&#x27;s Epstein files veto is overridden as Israel faces protests</h3><p>A video title brings together two political stories.</p><span>KAY Rated ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVENXaHVidW1IcWpkY2I5ZjdJWXFHZ21vQ0gtZ0k4bmJSQXJ3UktNQ3dtUjhTaTZDTV9XQWtBRjB1bURMNVZRSlQ0cVhfR3d2TjNIN2hJSzg2c2haZWY4bVlHTWR4VmZ5cEhUNHNNU1M2aVdUaE5aTTJlNk8xekFvTDFkVWh0cTY2a1F1a1VYTXhNeDZwUW9MdmNTdE5TT1pwT0JEMjRCNXE?oc=5" target="_blank" rel="noopener">Whitecaps defeat Revolution to capture first MLS Cup title</a><span>Reuters</span></li><li><a href="https://www.espn.com/football/story/_/id/50789675/lionel-messi-mls-mvp" target="_blank" rel="noopener">Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year</a><span>espn.com</span></li><li><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOMGVaZDVWNnJDYi02ZWVnbEpsc1pEUjNIeWU0U3NmODB6YU9NbmpnblF1LTNRSGxMRGx3RC1mR05rb2xRRmJZTVUwQ200U2czNkIwdl9vVmNMOFVGaEtwNVlvT0RvSnFMcDhCcExTbE45WTQ5M1RnRVE0YmgzaktXUDVUekRHd293M05PV2pWMmVlUQ?oc=5" target="_blank" rel="noopener">Heavy snow and fog on World Cup ski circuit cancels a women&#x27;s super-G and men&#x27;s downhill</a><span>AP News</span></li><li><a href="https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">India&#x27;s Kumar extends Asia record as Aspinall shines</a><span>feeds.bbci.co.uk</span></li><li><a href="https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">How swimming is trying to catch the eye beyond the Olympics</a><span>feeds.bbci.co.uk</span></li></ul></div>
+</section>
+<section class="page plain" id="p15" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">The rules beneath the headlines</h2><p class="dek accent">A headline catches the moment something changes. The story often began much earlier.</p>
+  <div class="body drop"><p>A missing green card now carries a new deportation risk for thousands of Somali refugees in the US. The surprising part is how little has to happen to make a life less secure: a rule can change around a fact that was already there. Who gets to decide what counts as enough proof?</p><p>Trust works like that too. Australia&#x27;s cyber security department took services offline after a cyber incident. We do not know from this report how the incident happened. We do know that the department responsible for cyber security had to deal with trouble in its own services. The work that keeps a system running is easy to miss until something interrupts it.</p><p>And pressure can build long before the day it makes news. France deployed 70,000 police for cost-of-living protests after October&#x27;s unrest. The deployment is an event you can count. The strain over living costs is harder to pin to one date, even though it helps explain why people are there.</p><p>That is how a morning paper shows you the world: decisions, outages and protests arrive as moments. Under each moment are slower questions about who sets the rules, who can rely on an institution, and how long a pressure has been building. A headline tells you what happened today. What had to be true for it to happen?</p></div></article>
+</section></main>
+<nav class="archive"><a href="../2026-12-19/index.html">← Yesterday</a><span>2026-12-20</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
