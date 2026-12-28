@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-12-28</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Monday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>Hasina vows to try again after blocked return</h2>
+      <p class="dek">Bangladesh&#x27;s ousted prime minister reached the border but was denied entry to a country where she faces a death sentence.</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>28 December 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li><li><a href="#p15">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>Hasina vows to try again after blocked return</h2>
+    <p class="dek accent">Bangladesh&#x27;s ousted prime minister reached the border but was denied entry to a country where she faces a death sentence.</p>
+    <div class="body drop"><p>Sheikh Hasina reached Bangladesh&#x27;s border with a death sentence waiting on the other side. She could not cross. Now the ousted prime minister says she will try again.</p><p>How can a former leader come home when a prosecutor says the authorities would carry out her sentence if she enters? That question hung over her attempt to return from exile in India.</p><p>Hasina resigned and fled to India in 2024, before crowds stormed her official residence during mass protests over rising costs and corruption. She was later sentenced to death for ordering a crackdown in which the UN estimates some 1,400 people were killed. That is 14 groups of 100 people.</p><p>On Monday, the 79-year-old reached the Indian side of the border. She told reporters the crossing gate was locked with a &quot;heavy chain&quot; and blocked by containers. She asked why she could not enter her own country and called the case against her false.</p><p>Aminul Islam, chief prosecutor of the tribunal that sentenced her in November 2025, told Reuters authorities would &quot;execute her death sentence&quot; if she entered Bangladesh. Hasina said she had no documents related to the case.</p><p>People had gathered on both sides of the crossing. Supporters greeted her in India&#x27;s Petrapole; protesters opposed her return across the border in Benapole. BBC Bangla saw protesters chase journalists and beat some of them.</p><p>The danger extended beyond the crossing. At least six people were killed and dozens injured by gunshots on Kalna Bridge as hundreds of Hasina&#x27;s supporters marched to welcome her. Prime Minister Tarique Rahman held an emergency meeting with leaders of major parties over fears of unrest if she returned.</p><p>So why make the attempt? Observers cited by the BBC believe Hasina is testing the current government&#x27;s authority and drawing attention back to herself. Her Awami League party has been banned, though its supporters still take to the streets. Hasina has said she wants to free Bangladesh from forces working against it.</p><p>Her son sees a limit to trying again. Sajeeb Wazed told Reuters another attempt would be &quot;pointless&quot; until the government changes, and said she would likely return to Delhi. Hasina says she will try again. What happens if she reaches that gate once more?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Hasina reached the Indian side of the border on Monday but was barred from entering Bangladesh.</li><li>She faces a death sentence for ordering a crackdown in which the UN estimates some 1,400 people were killed.</li><li>At least six people were killed on Kalna Bridge as her supporters marched to welcome her.</li><li>Her son said another attempt would be pointless until Bangladesh&#x27;s government changes.</li></ul></aside><a class="src" href="https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 12 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>Hasina turned away at Bangladesh border</h3><div class="body"><p>Sheikh Hasina waited nearly an hour and a half at the border to enter Bangladesh, where she faces a death sentence, then was turned away. Her first return attempt since her 2024 exile leaves open how she will face the sentence for her government&#x27;s crackdown on protesters.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 9 more ↗</a></li>
+    <li><h3>Organisers detained after 21 die in Cameroon concert crush</h3><div class="body"><p>The stadium had room for 5,000 people, but more arrived for French rapper Tiakola&#x27;s concert, and 21 died in a crush at the entrance in Yaoundé, Cameroon. Authorities have detained the organisers as they investigate how the crowd grew so large; a minister says an unofficial ticketing system likely played a part.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a></li>
+    <li><h3>Serbia&#x27;s student movement declares presidential victory</h3><div class="body"><p>Serbia&#x27;s student-backed presidential candidate Radomir Saičić took 83.7% of the vote in preliminary figures, more than four in every five votes, though turnout was 33.2%. The movement that ousted Aleksandar Vučić&#x27;s party in October&#x27;s parliamentary election now appears set to hold the presidency too, a largely ceremonial office that nominates prime ministers.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 4 more ↗</a></li>
+    <li><h3>Israel strikes eastern Lebanon after killing Hezbollah commander</h3><div class="body"><p>Israel warned residents of Nabi Chit to move at least 300 metres from what it said were Hezbollah facilities before striking the village, its first such warning in Lebanon since early September. The strikes followed its killing of Hezbollah&#x27;s military commander and reached beyond the southern zone where Israel usually attacks despite a ceasefire.</p></div><a class="src" href="https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah" target="_blank" rel="noopener">theguardian.com + 3 more ↗</a></li>
+    <li><h3>US strikes Cuba as Trump warns against retaliation</h3><div class="body"><p>American forces struck a naval yard in Havana, Cuba&#x27;s capital, President Donald Trump said, after decades of US sanctions and recent threats of military action; Cuban state media confirmed an attack. Trump says the yard made attack drones and threatened a harsher strike if Cuba retaliates, leaving open the risk of another attack.</p></div><a class="src" href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html" target="_blank" rel="noopener">rss.nytimes.com + 3 more ↗</a></li>
+    <li><h3>Hundreds celebrate US strikes on Cuba in Miami</h3><div class="body"><p>Hundreds gathered in the streets of Miami&#x27;s Little Havana to celebrate after US airstrikes hit military sites in Cuba. The strikes happened in Cuba, but the public reaction reached a Florida neighborhood; the supplied account gives no details about damage or casualties.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTI4ajlNYVdCUFFENTAzWFRpRHdzbFFaSUxEZTQ2VmUtbjRqd2M3WHZDS2ZkT2hKUHp5bUpCd3VfUjhXb1NOajE4Z2lNWEU2b0tYTjVUU2x4aktFbTlSRFRsU3ltTF9IdzNBQlozY01ZZDhoSm01cTlrbC1BcGZBQ3BRcjM0LWk0MFBJdXhMc3JoREZaMS1UTW5XNnpUc0FnQ1Q1NHFPN1ZEb3ZtbEVRcWZB?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Taiwan rejects Trump&#x27;s claim that it is part of China</h3><div class="body"><p>Taiwan makes about nine in ten of the world&#x27;s most advanced semiconductors, yet Trump called it part of China in a post opposing a US chip export law. Taiwan&#x27;s foreign ministry rejected that description; China claims the island, while Taiwan says only its people can decide its future.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 3 more ↗</a></li>
+    <li><h3>Trump says Cuba strike answered weapons buildup</h3><div class="body"><p>President Trump says a U.S. strike on Cuba answered &quot;a large accumulation&quot; of weapons, after saying he would not tolerate &quot;even a small threat&quot; from the island. It is unclear how much danger those weapons posed, leaving the question behind the attack open: how serious was the threat?</p></div><a class="src" href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military" target="_blank" rel="noopener">rss.nytimes.com + 3 more ↗</a></li>
+    <li><h3>Blocking Hasina&#x27;s return could revive her party</h3><div class="body"><p>Bangladesh&#x27;s refusal to let Sheikh Hasina return could revive her sidelined Awami League and fuel unrest. The ousted prime minister, who faces a death sentence, appeared publicly at the Indian border for the first time in more than two years; her son doubts she will try again until the government changes.</p></div><a class="src" href="https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20" target="_blank" rel="noopener">scmp.com + 8 more ↗</a></li>
+    <li><h3>West Bengal offers Hasina security as Bangladesh vows arrest</h3><div class="body"><p>West Bengal has promised Sheikh Hasina security, while Bangladesh has vowed to arrest her. Other outlets&#x27; headlines say she reached the India-Bangladesh border during an attempted return from exile, but was blocked from returning.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5" target="_blank" rel="noopener">Reuters + 4 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/28/clash_awami_league.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>Khaleda Zia memorial begins two days before death anniversary</h3><p class="dek">Family, political figures and foreign dignitaries gathered to pay tribute.</p>
+        <details><summary>Read</summary><div class="body"><p>Two days before Khaleda Zia&#x27;s first death anniversary, a citizens&#x27; memorial for her began at the South Plaza of the Jatiya Sangsad Bhaban in Dhaka. Prime Minister Tarique Rahman attended with his wife, Zubaida Rahman, alongside family members, political figures and foreign dignitaries. The gathering opened with a Quran recitation and pays tribute to the former prime minister&#x27;s role in struggles for democracy and people&#x27;s rights.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Khaleda Zia died on December 30 last year.</li><li>The memorial began on December 28, 2026.</li><li>Tarique Rahman and Zubaida Rahman attended.</li><li>The programme opened with a Quran recitation.</li></ul></aside></details>
+        <a class="src" href="https://en.prothomalo.com/bangladesh/il2vnpwssw" target="_blank" rel="noopener">en.prothomalo.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Protesters demolish Awami League office in Dhaka</h3><p class="dek">Sheikh Hasina&#x27;s planned return has sparked unrest.</p>
+        <details><summary>Read</summary><div class="body"><p>Protesters used an excavator to demolish an Awami League office in Dhaka. Why did a planned return lead to a party office being torn down? The unrest was sparked by ousted Prime Minister Sheikh Hasina&#x27;s plan to return from India, where she fled after a student-led uprising toppled her government in 2024.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Protesters demolished an Awami League office in Dhaka.</li><li>They used an excavator.</li><li>Hasina fled to India after her government was toppled in 2024.</li></ul></aside></details>
+        <a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>NCP stages symbolic hanging of Hasina, pledges to erase Awami League symbols</h3><p class="dek">A protest in Shahbagh carried a countrywide pledge.</p>
+        <details><summary>Read</summary><div class="body"><p>A symbolic hanging at Shahbagh came with a much wider promise: erase every Awami League symbol in Bangladesh. National Citizen Party (NCP) leaders staged it during a 28 December sit-in outside the National Museum, after Sheikh Hasina was sentenced to death for crimes against humanity. Awami League activities are already banned, and NCP&#x27;s pledge targets the party&#x27;s visible presence across the country.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>NCP staged a symbolic hanging of Sheikh Hasina in Shahbagh.</li><li>An NCP leader announced plans to erase all Awami League symbols.</li><li>Awami League activities are banned in Bangladesh.</li></ul></aside></details>
+        <a class="src" href="https://en.prothomalo.com/bangladesh/politics/6mnnfzq2xv" target="_blank" rel="noopener">en.prothomalo.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>44 parties pledge to resist Hasina&#x27;s political comeback</h3><p class="dek">The opposition joined a call for action at home and with India.</p>
+        <details><summary>Read</summary><div class="body"><p>Why did the parliamentary opposition join the prime minister at a meeting of 44 parties? The leaders, including those from Jamaat-e-Islami, agreed to resist any political comeback by Sheikh Hasina and the Awami League. They also urged the government to seek an explanation from India over alleged help for Hasina&#x27;s return, linking their shared political stance to a demand for diplomatic action.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Leaders of 44 parties met on 28 December 2026.</li><li>Jamaat-e-Islami attended the meeting.</li><li>Participants pledged to resist a political comeback by Hasina and the Awami League.</li><li>They urged the government to seek an explanation from India.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/bangladesh/politics/44-parties-vow-resist-political-comeback-hasina-awami-league-1645466" target="_blank" rel="noopener">tbsnews.net ↗</a>
+      </article>
+      <article class="more">
+        <h3>BNP activist killed after Gazipur clashes; constable shot</h3><p class="dek">The attack came after the clashes had calmed.</p>
+        <details><summary>Read</summary><div class="body"><p>The clashes had calmed, but the violence had not ended. After BNP and Awami League activists clashed in Sreepur, Gazipur, 55-year-old BNP activist Habibur Rahman was attacked on his way home and later died; a Detective Branch constable was shot during the clashes. Police have detained three people over the clashes, while Habibur&#x27;s cousin alleges Awami League and Jubo League supporters carried out the later attack.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Habibur Rahman, 55, died after an attack following the clashes.</li><li>Detective Branch constable Mehedi Hasan was shot during the clashes.</li><li>Police detained three people in connection with the clashes.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/428860/bnp-activist-hacked-to-death-police-officer-shot" target="_blank" rel="noopener">dhakatribune.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Hasina return tensions leave 11 dead across five districts</h2>
+    <p class="dek accent">A reported attempt by Sheikh Hasina to return through Benapole coincided with deadly clashes far beyond the border route.</p>
+    <div class="body drop"><p>One border crossing was the focus. The deaths were reported in five districts. How did a reported attempt by ousted prime minister Sheikh Hasina to return through Benapole coincide with so much violence elsewhere?</p><p>At least 11 people were killed on 28 December in clashes involving supporters of the activity-banned Awami League, BNP activists and law enforcement agencies. Five died in Narail, two each in Chattogram and Rajbari, and one each in Kishoreganj and Gazipur.</p><p>The movement toward Benapole was real, even though Hasina&#x27;s return was reported as an attempt. Local Awami League activists were reportedly told to take positions along both sides of the Dhaka-Khulna highway. Several hundred activists set out for Benapole in trucks, buses and microbuses.</p><p>Narail shows how the route became a flashpoint. A convoy of Awami League supporters heading for Benapole crossed Kalna Bridge and reached Lohagara, where a clash with BNP activists and law enforcers broke out. Five people were killed and more than 50 injured there.</p><p>But the deaths were not confined to that convoy&#x27;s path. In Hathazari, Chattogram, two activists from Jubo League and the banned Chhatra League were killed in a clash with BNP and Islami Chhatra Shibir activists. Police said the clash followed an attempt by Awami League-affiliated activists to take control of the area.</p><p>Elsewhere in Chattogram, hundreds of armed attackers stormed a police station in Fatikchhari. They damaged the premises, set fire to three police vehicles and 10 motorcycles, and blocked a highway for nearly six hours. The report does not identify those attackers.</p><p>The pattern differed again in Rajbari. Two BNP leaders were killed in separate attacks. One attack on a BNP sit-in was allegedly carried out by Awami League supporters, according to the report.</p><p>In Kishoreganj, Sabuj Mia was killed and more than 50 others were injured in clashes. In Gazipur, BNP activist Habibur Rahman died during a clash involving BNP activists, Awami League supporters and law enforcers.</p><p>So the reported return bid gives you the thread connecting the day&#x27;s accounts, but each district has its own confrontation. Hospital officials said the death toll could rise. For now, even the count of those killed is unfinished.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>At least 11 people were killed across five districts on 28 December.</li><li>Five people died and more than 50 were injured in Narail after a convoy headed for Benapole reached Lohagara.</li><li>Two people died each in Chattogram and Rajbari; one died each in Kishoreganj and Gazipur.</li><li>Hospital officials said the death toll could rise.</li></ul></aside><a class="src" href="https://www.tbsnews.net/bangladesh/violence-spreads-parts-bangladesh-amid-hasinas-unsuccessful-return-bid-11-killed-1645586" target="_blank" rel="noopener">tbsnews.net + 4 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo"><img src="https://th-i.thgim.com/public/incoming/xh71n2/article71865754.ece/alternates/LANDSCAPE_1200/80688_28_12_2026_19_40_45_1_KPCC_KKN.JPG" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>Trump&#x27;s Cuba announcement recalls decades of US intervention</h3><p class="dek">A failed landing is one chapter in a longer history.</p>
+        <details><summary>Read</summary><div class="body"><p>A US-backed force of 1,400 once tried to land in Cuba and failed to overthrow its government. That is 14 groups of 100 militants, all trained and financed by the CIA; the 1961 attempt sits alongside coups, military deployments and covert aid elsewhere in Latin America. Trump&#x27;s announced attack on Cuba brings those different forms of US intervention back into view.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>In 1961, 1,400 CIA-trained and financed anti-Castro militants attempted to land at the Bay of Pigs.</li><li>The attempt failed to overthrow Fidel Castro&#x27;s government.</li><li>The source says Trump announced an attack on Cuba.</li></ul></aside></details>
+        <a class="src" href="https://www.dawn.com/news/2054356/the-united-states-history-of-military-interventions-in-latin-america" target="_blank" rel="noopener">dawn.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Tirupati MP seeks preference for government-school students in higher education</h3><p class="dek">The minister&#x27;s reported reply focused on school schemes.</p>
+        <details><summary>Read</summary><div class="body"><p>A question about college seats drew an answer about school support. Tirupati MP Maddila Gurumoorthy sought preference for government-school students and asked about reservation for disadvantaged applicants at four types of institutions: IITs, NITs, IISERs and central universities. Minister Jayant Chaudhary cited school schemes and the education policy&#x27;s aim of fair access, leaving the admissions proposal unanswered in the reported reply.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Gurumoorthy sought higher education preference for government-school students.</li><li>He asked about reservation for rural, economically weaker and socially disadvantaged applicants.</li><li>Chaudhary cited school schemes and the National Education Policy.</li></ul></aside></details>
+        <a class="src" href="https://www.thehindu.com/news/national/andhra-pradesh/tirupati-mp-pushes-for-govt-school-preference-in-higher-education-admissions/article71865627.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Congress leader links equal votes to a fight over representation</h2>
+    <p class="dek accent">Sunny Joseph used a Congress campaign launch in Thrissur to defend equal voting rights and challenge a proposed delimitation-related Bill.</p>
+    <div class="body drop"><p>What does it mean to protect a vote when there is also a fight over how voters are represented? Sunny Joseph put both questions together at the launch of a Congress programme in Thrissur.</p><p>Joseph, who heads the Kerala Pradesh Congress Committee, said leaders under a Congress-led government made universal adult franchise possible in India. That means adults can vote regardless of caste, religion, wealth or social standing. His point was about the promise behind that right: each citizen gets a say in choosing representatives.</p><p>Here is where the argument shifts. Joseph also accused the Union government led by Prime Minister Narendra Modi of weakening democratic institutions. He said it was encouraging authoritarian tendencies because it feared losing power. Those are his allegations, not findings established by the report.</p><p>Then he raised a proposed delimitation-related Bill. Delimitation means drawing the boundaries of electoral constituencies, the areas that elect representatives. Change those boundaries and you change which voters are grouped together to choose one. The source gives no details of the proposed Bill, so its effects cannot be judged from this account alone.</p><p>Joseph said measures linked to the Bill could harm India&#x27;s democratic framework and federal principles. Federal principles concern how power is shared between the national government and states. Congress, he said, had opposed the move in defence of democracy and constitutional values.</p><p>There is another charge in the campaign. The Congress Janasabha programme is being organised at block headquarters across Keralam after a call from the All India Congress Committee. Its slogan, &#x27;Vote Bachao, Desh Bachao&#x27;, means &#x27;Save the Vote, Save the Country&#x27;. The programme is aimed at alleged vote theft.</p><p>That allegation and the delimitation dispute are related in Joseph&#x27;s speech, but the report does not show that they are the same issue. One concerns an allegation about votes. The other concerns a proposed measure about representation. Both bring the argument back to how citizens&#x27; choices count.</p><p>So the question from the start has a wider answer. For Joseph, defending the vote includes defending the institutions and rules that turn votes into elected representatives. The next thing to watch is the proposed Bill itself: its details would show what changes are being sought.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Sunny Joseph spoke at the State-level launch of Congress Janasabha in Ayyanthole, Thrissur.</li><li>He credited leaders under a Congress-led government with making universal adult franchise possible in India.</li><li>He accused the Modi-led Union government of weakening democratic institutions.</li><li>He opposed measures linked to a proposed delimitation-related Bill.</li></ul></aside><a class="src" href="https://www.thehindu.com/news/national/kerala/congress-ensured-universal-adult-franchise-in-india-says-keralam-electricity-minister-sunny-joseph/article71865473.ece" target="_blank" rel="noopener">thehindu.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=1920%2C1440" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>Zelensky says Ukraine struck Russia using only its own missiles</h3><p class="dek">A strike puts Ukraine&#x27;s home-made missiles to use.</p>
+        <details><summary>Read</summary><div class="body"><p>Ukraine says it struck a plant supplying electronics for Russian missiles using only missiles it built itself. President Volodymyr Zelensky said the target was in Karachev, about 75 miles (120km) from Ukraine&#x27;s border; the regional governor reported three people injured but did not mention the plant. Why does making the missiles matter? Ukraine has relied on limited supplies from allies while working to make its own long-range weapons.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Zelensky said the strike used only Ukrainian-built cruise and ballistic missiles.</li><li>He identified an electronics plant in Karachev as the target.</li><li>The regional governor reported three people injured but did not mention the plant.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 3 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>A ceasefire, and a daily search for electricity in Gaza</h3><p class="dek">For Seham Tantesh, work begins with a walk to another tent.</p>
+        <details><summary>Read</summary><div class="body"><p>Journalist Seham Tantesh walks 20 minutes from the tent she calls home to a larger tent with electricity and wifi so she can work. More than two-thirds of Gaza&#x27;s housing has been damaged or destroyed. A year into the ceasefire between Israel and Hamas, Israeli attacks have killed more than 1,500 Palestinians; Seham says, &quot;It doesn&#x27;t feel like a ceasefire.&quot;</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Seham Tantesh lives in a tent with her mother and three siblings.</li><li>She walks 20 minutes to a tent cafe with electricity and wifi.</li><li>More than two-thirds of Gaza&#x27;s housing has been damaged or destroyed.</li><li>Israeli attacks have killed more than 1,500 Palestinians since the ceasefire began.</li></ul></aside></details>
+        <a class="src" href="https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza" target="_blank" rel="noopener">theguardian.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Ukraine opens fronts against Russia beyond its borders</h3><p class="dek">The summary points to Ukraine’s operations from Africa to the Middle East.</p>
+        <details><summary>Read</summary><div class="body"><p>Ukraine’s fight against Russia now reaches from Africa to the Middle East. The summary says Ukraine has dispatched special forces, drone teams and technology across multiple fronts, without giving details of particular operations or their results.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Ukraine has opened multiple fronts against Russia.</li><li>The summary names Africa and the Middle East.</li><li>It says Ukraine has dispatched special forces, drone teams and technology.</li></ul></aside></details>
+        <a class="src" href="https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html" target="_blank" rel="noopener">rss.nytimes.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Iran wants written rules for inspecting bombed nuclear sites</h3><p class="dek">Its atomic energy chief says inspectors need agreed arrangements.</p>
+        <details><summary>Read</summary><div class="body"><p>Iran says nuclear inspectors lack a specific procedure for sites hit by military strikes. US-Israeli strikes destroyed or badly damaged all three of its uranium-enrichment plants operating at the time, according to Iranian officials and the nuclear watchdog. Iran&#x27;s atomic energy chief wants written, agreed rules before inspections, while Tehran has not disclosed what happened to its highly enriched uranium.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Mohammad Eslami called for written, agreed inspection arrangements.</li><li>Three operating uranium-enrichment plants were destroyed or badly damaged.</li><li>Tehran has not disclosed what happened to its highly enriched uranium stock.</li></ul></aside></details>
+        <a class="src" href="https://www.dawn.com/news/2054289/iran-says-clear-protocol-must-for-bombed-nuclear-sites-inspection" target="_blank" rel="noopener">dawn.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Israel&#x27;s military denies strikes caused fire near Beirut</h3><p class="dek">Headlines report a fire and explosions, but leave their connection unclear.</p>
+        <details><summary>Read</summary><div class="body"><p>Israel&#x27;s military denies that strikes caused a large fire near Beirut. Hezbollah says explosions in south Beirut came from a chemical reaction at a factory. The available headlines do not say whether the explosions and the fire were the same event.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>A large fire was reported near Beirut.</li><li>Israel&#x27;s military denied that strikes caused the fire.</li><li>Hezbollah attributed explosions in south Beirut to a factory chemical reaction.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Gaza death toll reaches 75,000 as hospital generators stop</h2>
+    <p class="dek accent">Gaza&#x27;s Health Ministry reports more deaths during a ceasefire, while two hospitals struggle to keep essential machines running.</p>
+    <div class="body drop"><p>The reported death toll in Gaza has reached 75,000 during a &quot;ceasefire&quot;. At the same time, generators have stopped working at two hospitals. What does that ceasefire mean to someone who still needs a hospital?</p><p>Gaza&#x27;s Health Ministry says Anwar Nahed Abu Rayala, 42, was the 75,000th Palestinian it recorded as killed by Israel since the war began in October 2023. Anadolu, citing a medical source, reported that Israeli army gunfire killed him in northern Gaza on Monday.</p><p>The count rose after two more Palestinians were killed. The other was a woman shot by Israeli gunfire in Khan Younis, according to the Palestinian news agency Wafa. Al Jazeera also reported people wounded in an air strike on a house in central Gaza.</p><p>Here is the part a death toll cannot show: people who survive an attack may still need care that depends on electricity. Generators stopped working at Al-Aqsa Martyrs Hospital in Deir el-Balah and Nasser Medical Complex in Khan Younis.</p><p>Al-Aqsa is using weaker back-up generators, Al Jazeera reported. They cannot produce enough power for patients&#x27; needs, so staff are rationing care. Babies in incubators, people in intensive care and dialysis patients all rely on powered machines.</p><p>At Nasser, the main generator stopped because of a lack of oil, according to Al Jazeera&#x27;s Ghazi al-Aloul. The hospital serves more than 900,000 Palestinians. Gaza&#x27;s Health Ministry has called for new generators, spare parts and oil to be allowed into the Strip.</p><p>The attacks have continued as well. Al Jazeera reported gunfire and shelling near the &quot;Yellow Line&quot;, which marks the area Israel controls. Its reporter Nour Khaled said Palestinians nearby are &quot;living in a state of war that does not stop, around the clock&quot;.</p><p>There is another immediate strain. A storm was expected from Monday afternoon until Wednesday evening. Gaza&#x27;s Winter Emergency Committee raised its readiness level, but Khaled said limited resources would not prevent shelters and tents from flooding.</p><p>For Nasser&#x27;s patients, the question is more immediate than the weather forecast. Al-Aloul warned that the hospital&#x27;s main oxygen station could stop at any moment.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Gaza&#x27;s Health Ministry says the death toll has reached 75,000.</li><li>Generators stopped working at Al-Aqsa Martyrs Hospital and Nasser Medical Complex.</li><li>Nasser&#x27;s main generator stopped because of a lack of oil, according to Al Jazeera.</li></ul></aside><a class="src" href="https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>Singapore charges Megaspeed over Nvidia chip servers</h3><p class="dek">An alleged server transfer puts the chips&#x27; path under scrutiny.</p>
+        <details><summary>Read</summary><div class="body"><p>An alleged transfer of 576 servers holding Nvidia chips was worth about $162m, roughly $281,000 per server. Singapore has charged Megaspeed over a claimed 2024 conspiracy with Aperia International to move servers obtained through criminal conduct to another Singapore firm. The US is separately investigating whether Megaspeed helped ship Nvidia chips to China, a question these Singapore charges do not settle.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Singapore brought two charges against Megaspeed.</li><li>The alleged transfer involved 576 servers worth about $162m.</li><li>The US is investigating suspected shipments of Nvidia chips to China.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 3 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Stocks fall, dollar rises after US strike on Cuba</h3><p class="dek">A military strike and trade tensions jolted markets.</p>
+        <details><summary>Read</summary><div class="body"><p>Stocks fell after a US airstrike on Cuba, yet the dollar rose. The bombing of a naval yard in Havana and escalating trade tensions between the world&#x27;s two biggest economies jolted markets: the Nasdaq 100 lost 1%, a hundredth of its value, with chipmakers leading losses. Emerging assets and cryptocurrencies fell too, showing how widely the shock spread, even as the dollar moved the other way.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The US bombed a naval yard in Havana.</li><li>The Nasdaq 100 fell 1%.</li><li>Chipmakers led the Nasdaq 100&#x27;s losses.</li><li>The dollar rose while stocks, emerging assets and cryptocurrencies fell.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>China begins reviewing its first comprehensive national AI law</h3><p class="dek">The draft aims to make room for growth while addressing safety.</p>
+        <details><summary>Read</summary><div class="body"><p>China&#x27;s first comprehensive national AI law is meant to leave room for more AI. Why would a law do that? The draft, now under review by the top legislature&#x27;s Standing Committee, covers development, governance and international cooperation while allowing for AI&#x27;s growth across industries. The aim is to address safety without closing off new uses.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>China&#x27;s top legislature has begun reviewing the draft.</li><li>It would be China&#x27;s first comprehensive national AI law.</li><li>The draft covers AI development, governance and international cooperation.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Caixin reports AI-powered hack on over 50 Chinese payment firms</h3><p class="dek">Accountants were called in to disconnect computers as payment links came under attack.</p>
+        <details><summary>Read</summary><div class="body"><p>Corporate accountants across mainland China were called back to their offices over the weekend to disconnect their computers from the internet. Why cut the connection they use for work? Caixin reported an AI-powered hack hitting over 50 Chinese payment firms, a problem spread across dozens of companies. Direct payment links between companies and banks have emerged as a weak spot.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Caixin reported an AI-powered hack affecting over 50 Chinese payment firms.</li><li>Accountants across mainland China were called in to disconnect computers.</li><li>Direct payment links between companies and banks have emerged as a weak spot.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>An old printing debate meets AI</h3><p class="dek">A Muslim essay asks what makes a new tool trustworthy.</p>
+        <details><summary>Read</summary><div class="body"><p>A 1727 ruling helped clear the way for a Muslim-run Arabic printing press in Constantinople, yet it was barred from printing the Quran. Muslims began printing the Quran in different parts of the world only in the 19th century. A MuslimMatters essay uses that history to ask how Muslims can use generative AI while keeping religious knowledge trustworthy.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>A ruling in 1727 helped clear the way for a Muslim-run Arabic printing press.</li><li>That press was barred from printing the Quran.</li><li>Muslims began printing the Quran in the 19th century.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4Qi1oeTk1Z21hMnphRDg4Q3FlR1NuQmd0RUpidzBDU3A4YVRlVlZoMnZDbFVNSXA5bWVtUU55UkFqaXBVR1JqY29Sd0Q4NUZOOWtSNFJEWmVZUQ?oc=5" target="_blank" rel="noopener">AP News + 2 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Trump opposes chip export bill but will let it advance</h2>
+    <p class="dek accent">Congress wants tighter controls on chip-making equipment; Trump says the cost could reach US farmers.</p>
+    <div class="body drop"><p>Donald Trump says a bill could hurt US national security. He is letting it move forward anyway. The bill would tighten controls on equipment used to make chips, and Trump says the consequences could reach far beyond the chip business.</p><p>Here is the puzzle: Congress passed the Export Controls Modernization Act unanimously, and Trump said earlier this week that he would sign it. Now he calls it &quot;not necessary&quot; and says he will let it proceed without his signature.</p><p>What does the bill actually do? It brings five separate measures together. They aim to restrict sales of semiconductor manufacturing equipment to China and other countries the US considers adversaries. The bill also asks American allies to limit their own exports.</p><p>Lawmakers say those limits would protect national security and the US technology sector. Trump sees a different danger. He says the bill would damage the US relationship with China and push China to develop its own chip-making capabilities faster, hurting American workers.</p><p>Why bring farmers into a fight over chips? Trump says China could end a pledge to buy US farm exports, including soya beans and corn. That is his example of how a chip restriction could grow into a wider trade fight.</p><p>The bill reaches beyond US sellers, too. European Union officials and Japan&#x27;s trade minister have objected to its effect on their decisions about exports. The EU Chamber of Commerce in China says members could face US penalties if they do not comply and Chinese retaliation if they do.</p><p>China&#x27;s foreign ministry has warned that the legislation would disrupt trade and the semiconductor supply chain. Its objection and Trump&#x27;s are different, but both point to the same problem for Congress: restricting a sale can affect relationships far beyond that sale.</p><p>Trump has made his objection plain while allowing the measure to advance. What he has not explained in the source is why he chose that combination. For now, his refusal to sign and his decision to let it proceed sit side by side.</p><p>One detail brings the fight down to the machines themselves. ASML, which makes advanced chip-making equipment, says its most advanced machines have never been sold to China. The new restrictions would also cover older machines and their servicing.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Congress passed the Export Controls Modernization Act unanimously.</li><li>Trump said he would not sign it but would let it move forward.</li><li>The bill restricts chip-making equipment exports and asks allies to limit theirs.</li><li>Trump says it could harm US-China relations and US farm exports.</li></ul></aside><a class="src" href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 3 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo"><img src="https://ecdn.dhakatribune.net/contents/cache/images/300x300x1/uploads/media/2026/12/28/1c0fc79e288fbd454599246cdd391ea8-6b3220472f3aa.jpeg?jadewits_media_id=80771" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>Bitcoin lost almost half its value in a year of turmoil</h3><p class="dek">A rough year tests bitcoin&#x27;s promise as a store of value.</p>
+        <details><summary>Read</summary><div class="body"><p>Bitcoin had a year that seemed made to prove its worth, yet lost almost half its dollar value in 2026. Inflation and turmoil tested its pitch as a safe place for money: $100 invested at its October 2025 peak above $125,000 would be worth roughly $38 at the reported price of about $48,000. So what is a &quot;store of value&quot; worth when its value drops during the test?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Bitcoin lost almost half its dollar value in 2026.</li><li>It peaked above $125,000 in October 2025.</li><li>The source reports a later price of about $48,000.</li></ul></aside></details>
+        <a class="src" href="https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype" target="_blank" rel="noopener">theguardian.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Cost of insuring AI debt hits record</h3><p class="dek">Credit default swap costs have risen throughout the year.</p>
+        <details><summary>Read</summary><div class="body"><p>The cost of insuring AI debt has hit a record. Credit default swaps have grown more expensive throughout the year, reaching new highs in recent weeks.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The cost of insuring AI debt is at a record level.</li><li>Credit default swap costs have risen throughout the year.</li><li>They reached new highs in recent weeks.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Wall Street&#x27;s value stocks beat growth by widest margin in decades</h3><p class="dek">Shares seen as protection against downturns have soared as the AI rally has unwound.</p>
+        <details><summary>Read</summary><div class="body"><p>Wall Street&#x27;s value stocks have beaten growth stocks by their widest margin in decades. What&#x27;s behind the gap? Shares seen as protection against downturns have soared as the AI rally has unwound.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Value stocks beat growth stocks.</li><li>The margin was the widest in decades.</li><li>Shares seen as protection against downturns have soared.</li><li>The AI rally has unwound.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Israel to reassess natural gas export policy as local AI energy needs grow</h2>
+    <p class="dek accent">Israel to reassess natural gas export policy as local AI energy needs grow Reuters</p>
+    <div class="body drop"><p>Israel to reassess natural gas export policy as local AI energy needs grow Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGQ0VlFUZFRENWFrQmRkUHlkWF9CVk91cjdpb0g0Wi1PNUxNRkxFbEJCLWtOMnlTMWZnN0ZNRE1qQkMxVC0xS29ZcXRhdzdURkY1RzFkMFpvYWp2TVJaY2haR0FkbzF4UndDLUtialowbVpIQ0pKcVRpYlNyVWktUWRycnVEU19vVGcyOG9BZmVrT2J0UVpXbzRXOG1ySGNOVnZPYWs4cnNmWkVwbGRac0Q1ejVSWWh4UHJjZQ?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323731010.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>Pink noise reduced REM sleep in a small study</h3><p class="dek">A bedtime sound may change the sleep you get.</p>
+        <details><summary>Read</summary><div class="body"><p>A sound people use to help them sleep reduced REM sleep in a lab study. Researchers tested 25 adults across seven nights: pink noise made them slightly less likely to wake from sounds such as traffic, but earplugs did better at keeping them asleep. The puzzle is that fewer wake-ups may still come with a change to REM sleep, which is linked to memory and learning.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The study followed 25 adults for seven nights.</li><li>Pink noise alone reduced REM sleep.</li><li>Pink noise slightly reduced awakenings from environmental sounds.</li><li>Earplugs did best at preventing awakenings from noise.</li></ul></aside></details>
+        <a class="src" href="https://www.newscientist.com/article/2605674-how-white-and-pink-noise-really-affect-your-sleep-and-your-brain/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener">newscientist.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Magnified galaxy reveals two mysterious red dots</h3><p class="dek">A closer look exposed a pair that might be growing black holes.</p>
+        <details><summary>Read</summary><div class="body"><p>Two possible black holes may be hiding in a galaxy that would otherwise look ordinary. A foreground cluster magnified the galaxy&#x27;s light, letting the James Webb telescope spot two red dots about 490 light-years apart, a gap light takes 490 years to cross. Their colors fit growing black holes, but astronomers need more evidence to find out what the dots are.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The two dots are about 490 light-years apart.</li><li>The galaxy is seen roughly 700 million years after the Big Bang.</li><li>A foreground cluster magnified the galaxy.</li><li>Spectroscopic evidence is needed to confirm whether the dots contain growing black holes.</li></ul></aside></details>
+        <a class="src" href="https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html" target="_blank" rel="noopener">phys.org ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>DNA barcodes are catching up with animal names</h2>
+    <p class="dek accent">A DNA registry may soon outnumber the animal species formally described by scientists, though the counts mean different things.</p>
+    <div class="body drop"><p>How can an animal show up in a species registry before anyone has given it a scientific name? A DNA registry is approaching a strange milestone: by June 2027, its count of animal groups is set to pass the roughly 1.7 million animal species described by conventional taxonomy.</p><p>That older system goes back to Carl Linnaeus, who sorted species by physical traits and gave them two-part Latin names in the 1700s. It takes work to examine an animal, compare it with known species and decide what to call it.</p><p>Paul Hebert and his colleagues found another way to tell animal species apart in 2003. They sequence a small part of one gene in mitochondria, just a millionth of an animal&#x27;s genome. Think of scanning the barcode on a can: a short code helps identify what you are looking at.</p><p>Here is the catch. The registry does not hand out scientific names. An algorithm sorts DNA barcodes into groups called barcode index numbers, or BINs, using a threshold of differences between sequences. A BIN is a stand-in for a species, and Hebert says many may represent species new to science.</p><p>The material comes from museum specimens, bug traps and environmental samples gathered by collaborators around the world. The public registry can attach images, locations and conventional species names when those names are known. So a group can enter the database even while its place in the older naming system is unsettled.</p><p>There is a physical check on much of the work. Of the 25 million barcodes collected, around four in every five are backed by a stored specimen. That means a researcher can return to an actual sample, rather than a code alone.</p><p>Why hurry? Researchers want to use DNA from water, air and dung to identify many species in an ecosystem and track biodiversity as climate change and human activity threaten it. At a conference in Bangkok, scientists discussed uses ranging from tracing timber imports in India to checking for deadly jellyfish on Thai tourist beaches.</p><p>The method has limits. James Mallet at Harvard University says whole-genome sequencing gives richer information about species. Rod Page at the University of Glasgow argues that a shared, standard DNA marker is useful for finding and monitoring biodiversity. He also says many BINs have yet to be matched to conventional names.</p><p>The two counts may cross by June 2027. The question that will survive that milestone is harder: how many of those DNA groups already belong to animals scientists have named?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Conventional taxonomy has described about 1.7 million animal species.</li><li>The DNA registry is set to pass that count by June 2027.</li><li>Around four in five of 25 million barcodes are backed by stored specimens.</li><li>Many barcode groups have not been matched to conventional species names.</li></ul></aside><a class="src" href="https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener">newscientist.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo"><img src="https://singularityhub.com/uploads/2026/12/mouse-brain-map-1-scaled.png?auto=webp" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>AI could help scientists connect distant ideas</h3><p class="dek">A possible shortcut through the science slowdown.</p>
+        <details><summary>Read</summary><div class="body"><p>Nile flood records and cotton prices helped Benoît Mandelbrot see a shared pattern that led to fractal geometry. Exponential View argues AI could find similar links across fields, then help scientists choose experiments and check results. That could make good ideas easier to find, though the article makes a case for the possibility rather than showing that discovery has sped up.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Mandelbrot studied patterns in data from different fields.</li><li>The article identifies scientific silos and slow experiments as obstacles.</li><li>It proposes AI as a tool for connecting ideas and improving experiments.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/three-ways-ai-unjams-science" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article>
+      <article class="more">
+        <h3>Why Azeem expects a wider technology gap in 2027</h3><p class="dek">AI moves quickly. Institutions take longer.</p>
+        <details><summary>Read</summary><div class="body"><p>AI can reach someone&#x27;s hands within minutes, Azeem says. Schools, companies and politics cannot change on that timetable. In his outlook for 2027, he calls the widening distance the &quot;exponential gap&quot;: technology speeds up while the institutions people rely on move more slowly. That helps explain why faster AI can bring both excitement and worry about jobs and the economy.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Azeem calls the mismatch the &quot;exponential gap.&quot;</li><li>He says AI can be put in anyone&#x27;s hands within minutes.</li><li>The piece is his outlook for 2027.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/the-exponential-gap-in-2027" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article>
+      <article class="more">
+        <h3>Worker-owned AI has a customer problem</h3><p class="dek">Building the tools is only the start.</p>
+        <details><summary>Read</summary><div class="body"><p>A chatbot built for Brazilian farmers can answer questions about soil and pests, yet two of its three profiles run on Anthropic&#x27;s Claude. Across 53 countries, some 1.2 million workers are building pieces of worker-owned AI. Here is the catch: unless the groups that need these tools choose to use them, the projects stay experiments rather than becoming an alternative.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Iaraa answers farmers&#x27; questions about soil, pests and production.</li><li>Two of Iaraa&#x27;s three profiles run on Claude.</li><li>Some 1.2 million workers in 53 countries are building pieces of worker-led AI.</li><li>The source says adoption is a harder question than building the tools.</li></ul></aside></details>
+        <a class="src" href="https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds" target="_blank" rel="noopener">restofworld.org ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>How scientists traced wiring across the mouse brain</h2>
+    <p class="dek accent">A new atlas follows long-range connections across the mouse brain by bringing together images from hundreds of brains.</p>
+    <div class="body drop"><p>The new mouse brain atlas contains 10 times as many neurons as previous mapping attempts. For every neuron those earlier maps included, this one includes 10. How do you trace all those cells when their branches run through a dense tangle?</p><p>First, it helps to know what kind of map this is. Scientists can map brain cells by their genetic activity or chart connections between regions. This project brings those views together across the whole mouse brain, down to features of individual neurons.</p><p>The work grew out of a coordinated effort launched in 2017 to catalog the mouse brain&#x27;s cells and wiring. An earlier map covered the motor cortex, a part of the brain involved in movement. The new atlas extends across the entire brain.</p><p>Here&#x27;s the hard part: if too many neurons are marked at once, their branches overlap. The team used mice engineered so that only a relatively small number of neurons glowed. That made individual cells and their branches easier to follow.</p><p>The researchers also injected viruses carrying glowing markers into specific brain regions. Some markers identified particular kinds of cells near the injection site. Others traveled between connected neurons, revealing more of the routes those cells took.</p><p>Then came the images. One method captured thin layers of brain tissue again and again, allowing researchers to reconstruct neurons across the brain. Another showed how branches twisted toward distant regions. Computer tools made an initial reconstruction, and experts corrected errors.</p><p>Those pictures did not all come from one place. The team had to merge datasets collected from hundreds of mouse brains into a common coordinate system. That step let separately gathered observations sit on the same atlas, so a connection seen in one dataset could be placed alongside information from another.</p><p>Why make the atlas available? The team released its data and computer tools so other scientists can place findings from mouse models, including models of Alzheimer&#x27;s disease, on the same map. They can study wiring across the brain without rebuilding the map from scratch.</p><p>So the answer to the opening puzzle is to make a few cells visible at a time, trace them with several imaging methods, and combine the results. There is a limit to what that gives you: this atlas describes a mature brain frozen in time. Cell activity can change in milliseconds, and circuits can rewire over a lifetime.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The atlas covers the entire mouse brain and contains 10 times as many neurons as previous attempts.</li><li>Sparse labeling helped researchers follow individual neurons and their branches.</li><li>The team merged datasets from hundreds of mouse brains into a common coordinate system.</li><li>The data and computer tools were released for other researchers to use.</li></ul></aside><a class="src" href="https://singularityhub.com/2026/12/22/scientists-map-the-entire-mouse-brain-in-unprecedented-detail/" target="_blank" rel="noopener">singularityhub.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/6/67/U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c%2C_Vietnam%2C_12_July_1970_%2879431435%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>Investigators said the Karachi Ashura bomb was planted</h3><p class="dek">The finding changed the account of a deadly procession attack.</p>
+        <details><summary>Read</summary><div class="body"><p>The bomb that killed 43 people during a Karachi procession was later said to have been planted in a box beside its route. Early accounts described a suicide bomber walking among the tens of thousands gathered on 28 December 2009 for Ashura, when Shia Muslims remember Imam Hussain&#x27;s death. The revised finding changed the basic account of how the crowd was attacked.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The attack took place on 28 December 2009 in Karachi.</li><li>The procession marked Ashura.</li><li>The source reports 43 deaths.</li><li>Investigators later said the bomb was planted along the route.</li></ul></aside></details>
+        <a class="src" href="https://en.wikipedia.org/wiki/2009_Karachi_bombing" target="_blank" rel="noopener">Wikipedia ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>On this day in 1964: Vietnam War: Viet Cong regiments penetrated the eastern perimeters of the village of Bình Giã, beginning the Battle of Binh Gia.</h2>
+    <p class="dek accent">The Vietnam War was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam and South Vietnam and their allies. North Vietnam was supported by China and the Soviet Union, while S</p>
+    <div class="body drop"><p>The Vietnam War was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam and South Vietnam and their allies. North Vietnam was supported by China and the Soviet Union, while S</p></div><a class="src" href="https://en.wikipedia.org/wiki/Vietnam_War" target="_blank" rel="noopener">Wikipedia ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://cdn.theatlantic.com/thumbor/5ewOjmgiYLigPn-9_bqcdc-4048=/media/img/mt/2026/12/2026_12_10_shopping_agent_mpg3/original.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>The universe holds over 40 quintillion black holes</h3><p class="dek">Even one can make a surprisingly complex image.</p>
+        <details><summary>Read</summary><div class="body"><p>More than 40 quintillion black holes exist in the universe. That&#x27;s more than 40 billion billion, but why can a single black hole show so many features? The space around it bends light from material in front, behind and all around it, even at radio wavelengths, so what you see can come from several directions at once.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The headline reports over 40 quintillion black holes.</li><li>Curved space around a black hole bends light.</li><li>Light from several directions can produce features at radio wavelengths.</li></ul></aside></details>
+        <a class="src" href="https://bigthink.com/starts-with-a-bang/40-quintillion-black-holes-in-universe/" target="_blank" rel="noopener">bigthink.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Your AI Agent Isn’t Working for You</h2>
+    <p class="dek accent">This is peak shopping season—and shoppers have been relying heavily on AI agents to find and score the best deals. According to the cloud-software company Salesforce, of the record $352 billion that s</p>
+    <div class="body drop"><p>This is peak shopping season—and shoppers have been relying heavily on AI agents to find and score the best deals. According to the cloud-software company Salesforce, of the record $352 billion that s</p></div><a class="src" href="https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/?utm_source=feed" target="_blank" rel="noopener">theatlantic.com ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">Why physics still has open problems</h2><p class="dek accent">A question can stay open because the theory fails, or because no experiment can yet test an answer.</p>
+  <div class="body drop"><p>You flip a switch, and a light comes on. So why do physicists still have questions they cannot answer? One surprising gap appears at the Big Bang and beyond a black hole&#x27;s event horizon: two major theories break down under those extreme conditions.</p><p>Start with what &quot;open&quot; means. Sometimes an existing theory cannot explain an observation or an experimental result. Sometimes someone has proposed an answer, but building an experiment to test it is the problem.</p><p>Consider two questions Lord Kelvin identified in 1900. One concerned the lack of evidence for the proposed aether; the other concerned a failed prediction about how much heat solids can hold. Within a decade, both had answers through special relativity and quantum mechanics, respectively. That is two open questions in 1900, answered through two new theories by 1910.</p><p>Here is today&#x27;s harder puzzle. The Standard Model is a mathematical framework for particles, while general relativity describes gravity. Their mathematics do not fit together, and both theories break down under extreme conditions, including those associated with the Big Bang and the centers of black holes.</p><p>There are other gaps too. Physicists have yet to determine the absolute mass of neutrinos or identify the nature of dark matter and dark energy. Each question tells them something specific that an answer must explain.</p><p>Kelvin&#x27;s example shows that an open problem can eventually close. For today&#x27;s questions, what would an experiment have to show before physicists could say a proposed answer works?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Open problems can be theoretical or experimental.</li><li>Kelvin identified two problems in 1900; both were solved within a decade.</li><li>The Standard Model remains inconsistent with general relativity.</li><li>The absolute mass of neutrinos and the nature of dark matter and dark energy remain open questions.</li></ul></aside><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/watch?v=-XTJ6clj_GM" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/-XTJ6clj_GM?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>AI news title pairs cancer fraud with AI weddings</h3><p>The headline names several AI topics, but offers no details about them.</p><span>AI Search ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=aIdZN5UdL7M" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/aIdZN5UdL7M?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Claude AI video editing tutorial names cuts, captions and effects</h3><p>The title lists editing tasks, but no description is available.</p><span>Praveen Bhat Photography ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/OJMywUFyj6o" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/OJMywUFyj6o?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video reports Sheikh Hasina denied entry to Bangladesh</h3><p>The feed provides a headline but no description.</p><span>South China Morning Post ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=5ulv7Ca1y5M" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/5ulv7Ca1y5M?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video title promises a way to keep Claude working</h3><p>The description is unavailable.</p><span>Ben AI ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://www.ft.com/content/fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a?syn-25a6b1a6=1" target="_blank" rel="noopener">Private equity is coming for your pension pot</a><span>ft.com</span></li><li><a href="https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026" target="_blank" rel="noopener">What did we learn in NFL Week 16? Our big takeaways and looming questions off every game this weekend</a><span>espn.com</span></li><li><a href="https://www.dw.com/en/beau-greaves-history-making-darts-player-aiming-for-world-title/a-80304458?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Beau Greaves: History-making darts player aiming for world title</a><span>rss.dw.com</span></li><li><a href="https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss" target="_blank" rel="noopener">Basketball court set on fire by flares during Turkish women’s cup final</a><span>aljazeera.com</span></li><li><a href="https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">How bowling pins are helping Jenkins&#x27; Olympic dream</a><span>feeds.bbci.co.uk</span></li></ul></div>
+</section>
+<section class="page plain" id="p15" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">The pressure beneath today&#x27;s headlines</h2><p class="dek accent">Today&#x27;s events reveal fights over authority, fragile systems and who gets to set the rules.</p>
+  <div class="body drop"><p>Two Gaza hospitals are struggling to keep essential machines running during a ceasefire. That is a hard sentence to sit with. A pause in fighting changes the headline, but it does not make a generator work. What keeps going after an event seems to have ended?</p><p>One answer is the fight over authority. Hasina was turned away at Bangladesh&#x27;s border. A gate can decide whether someone enters. It cannot settle who gets a place in a country&#x27;s political future. That argument can keep moving even when the person at its centre cannot.</p><p>Another answer is the power to set the rules. Taiwan rejected Trump&#x27;s claim that it is part of China during a fight over chip export controls. China began reviewing a national AI law. Those are different disputes, but both ask who can draw a boundary that others must live with, and who gets room to act inside it.</p><p>News gives us the moment we can point to: a refusal, a machine that stops, a statement, a draft. Underneath are slower things that are harder to photograph. Trust is won or lost over time. Systems wear down or hold up. Rules gain force when people accept them, or when someone has the power to enforce them. When any headline catches your eye, what has been building long enough to make it possible?</p></div></article>
+</section></main>
+<nav class="archive"><a href="../2026-12-27/index.html">← Yesterday</a><span>2026-12-28</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
