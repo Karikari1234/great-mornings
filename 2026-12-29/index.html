@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2026-12-29</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=52d82a76c2445c81795528e29d1fa52e')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Tuesday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>Ousted prime minister Sheikh Hasina denied entry into Bangladesh</h2>
+      <p class="dek">Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>29 December 2026</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li><li><a href="#p15">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=52d82a76c2445c81795528e29d1fa52e" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>Ousted prime minister Sheikh Hasina denied entry into Bangladesh</h2>
+    <p class="dek accent">Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the</p>
+    <div class="body drop"><p>Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the</p></div><a class="src" href="https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh" target="_blank" rel="noopener">theguardian.com + 14 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>US strike on Cuba follows a year of pressure</h3><div class="body"><p>The US struck military targets in Havana for the first time since 1961, after a year of sanctions and threats against Cuba. Trump says Cuban drones posed a direct threat; Cuba denies having offensive weapons to attack the US and has cut diplomatic ties, leaving the reason for striking now in dispute.</p></div><a class="src" href="https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 8 more ↗</a></li>
+    <li><h3>Argentina and Colombia back US strikes on Cuba</h3><div class="body"><p>Argentina and Colombia backed Washington after US strikes on Cuba, even as thousands marched against the attack in Havana and protests spread around the world. Several governments called the strikes a violation of international law, but those two countries&#x27; support shows that governments are divided over the attack.</p></div><a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 6 more ↗</a></li>
+    <li><h3>Hasina vows to try again after blocked return</h3><div class="body"><p>Sheikh Hasina, Bangladesh&#x27;s ousted prime minister, reached the Indian side of the border but was barred from entering the country where she faces a death sentence. Her attempted return has brought a deadly divide into view: at least six people were killed on one bridge as hundreds of her supporters marched to welcome her.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 10 more ↗</a></li>
+    <li><h3>Organisers detained after Cameroon concert crush kills 21</h3><div class="body"><p>A stadium with room for 5,000 drew far more people for French rapper Tiakola&#x27;s concert in Cameroon; a crush at the entrance killed 21 and injured 31. Organisers were detained for investigation, while a minister said unofficial ticketing likely swelled the crowd, making entry itself the danger.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a></li>
+    <li><h3>Cuba cuts US ties after strike on Havana port</h3><div class="body"><p>Cuba cut diplomatic ties with the US after a strike on one facility in Havana&#x27;s port; Trump said it was used to build attack drones, and Cuban state media confirmed the attack. Trump threatened further action if Cuba retaliates, while Cuba&#x27;s president said its armed forces were ready to respond.</p></div><a class="src" href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html" target="_blank" rel="noopener">rss.nytimes.com + 4 more ↗</a></li>
+    <li><h3>Putin accepts responsibility for missile entering Finland</h3><div class="body"><p>Finland&#x27;s president says Vladimir Putin apologised during a 45-minute call after a Russian cruise missile entered Finnish airspace on December 23. Putin accepted responsibility but blamed a technical malfunction; Alexander Stubb called the apology rare, and the incursion alarmed Finland&#x27;s Nato and EU partners.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Havana hears explosions as Cuban exiles dance in Miami</h3><div class="body"><p>The same US strike on Cuba brought explosions heard by Havana residents and dancing by Cuban exiles in Miami&#x27;s Little Havana, two cities reacting in opposite ways. That divide gives weight to President Miguel Diaz-Canel&#x27;s call for Cubans abroad to defend their homeland: some of those abroad were celebrating the action.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTI4ajlNYVdCUFFENTAzWFRpRHdzbFFaSUxEZTQ2VmUtbjRqd2M3WHZDS2ZkT2hKUHp5bUpCd3VfUjhXb1NOajE4Z2lNWEU2b0tYTjVUU2x4aktFbTlSRFRsU3ltTF9IdzNBQlozY01ZZDhoSm01cTlrbC1BcGZBQ3BRcjM0LWk0MFBJdXhMc3JoREZaMS1UTW5XNnpUc0FnQ1Q1NHFPN1ZEb3ZtbEVRcWZB?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a></li>
+    <li><h3>Deadly riots ahead of Hasina&#x27;s planned Bangladesh return</h3><div class="body"><p>Deadly riots have rocked Bangladesh ahead of Sheikh Hasina&#x27;s planned return from exile. Hasina says she will return soon, while Bangladesh wants her extradited. How those two paths meet is still an open question in the available headlines.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxORGU1NVRXSVBBc3dNS2l6VmhTVHlQd1FoWl9rNW1YSXc0OGdmR1FVdlY0dl9KY3c0OWlBcFFGenhuSVM4QzRFZG84amt4ZE9DUVAyMGMxakpuVGRKVDJ6OGFUcWM0VFRIM2h2SG9SX3NjRXYzT3E3R2VJV1YxVkJkVEJNWUJrU2s1MDYybHRvdmFUVEZXLTZ1ZlRxa0oteWJsdTdsT3lMMjFHTkdrbUdLQmNRUdIBuAFBVV95cUxNOU5yUE9CQXctdjZOcnJ5M0hGRlVuenNMLXVMdHBvUTlNMlhENlNtaFVSXzlibVpab1k2X011em9HT09TMHVFeDExRU1RQWx4MzJma2tXTVpqZVdaZl8yblJwOXRsQ3pOVEx6YUJ3c3p1bVRhTWhjTkVpZ1R2VUwzZlU2S29WQVpFbGhlQWVDeVZFdnYyajRRQVBEUWROdFVCMkN1TU5URGl1c2RFeXl0bXJ2Um9kTGhi?oc=5" target="_blank" rel="noopener">Al Jazeera + 8 more ↗</a></li>
+    <li><h3>Trump&#x27;s claim about Cuban drones lacks clear support</h3><div class="body"><p>Trump said Cuban drones could reach the US in &quot;a matter of minutes&quot;, about as long as a short phone call, after US jets bombed four buildings at a Havana shipyard. Yet the images he shared included small drones of uncertain viability, leaving his claim of an immediate threat without clear support.</p></div><a class="src" href="https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis" target="_blank" rel="noopener">theguardian.com + 2 more ↗</a></li>
+    <li><h3>Taiwan rejects Trump&#x27;s &quot;China (Taiwan!)&quot; wording</h3><div class="body"><p>Trump wrote that &quot;almost all Chips are made in China (Taiwan!)&quot; and warned lawmakers that a fight with Beijing over tighter chip export rules could end in &quot;World War III.&quot; Taiwan&#x27;s foreign ministry answered that &quot;made in Taiwan means made in Taiwan,&quot; making clear why those two words in parentheses matter to the island.</p></div><a class="src" href="https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html" target="_blank" rel="noopener">rss.nytimes.com + 2 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/28/clash_awami_league.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>What difficulties does Sheikh Hasina pose for Bangladesh and India?</h3><p class="dek">Ousted prime minister seeks to return despite facing death sentence at home.</p>
+        <details><summary>Read</summary><div class="body"><p>Ousted prime minister seeks to return despite facing death sentence at home.</p></div></details>
+        <a class="src" href="https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 5 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters</h3><p class="dek">Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who </p>
+        <details><summary>Read</summary><div class="body"><p>Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who </p></div></details>
+        <a class="src" href="https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent" target="_blank" rel="noopener">theguardian.com + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Bulldozers demolish Awami League office in Dhaka</h3><p class="dek">A loudspeaker announcement came before the demolition.</p>
+        <details><summary>Read</summary><div class="body"><p>The demolition was announced over loudspeakers before activists used bulldozers on the Awami League&#x27;s central office in Gulistan. More than 100 National Citizen Party activists gathered there on Monday; some attacked the gate before two bulldozers bearing the Dhaka South City Corporation&#x27;s name arrived. A party leader had declared that no brick of the Awami League would be left standing in Bangladesh.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>More than 100 NCP activists gathered outside the office.</li><li>Two bulldozers bearing the Dhaka South City Corporation&#x27;s name arrived.</li><li>NCP leader Asif Mahmud Shojib Bhuiyan declared that no brick of the Awami League would be left standing in Bangladesh.</li></ul></aside></details>
+        <a class="src" href="https://www.dhakatribune.com/bangladesh/politics/428868/awami-league-office-vandalised-demolished-in" target="_blank" rel="noopener">dhakatribune.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Hasina says Bangladesh barred her entry as clashes kill seven</h3><p class="dek">The ousted prime minister says she cannot return to Bangladesh.</p>
+        <details><summary>Read</summary><div class="body"><p>Sheikh Hasina says she has been barred from entering Bangladesh. Clashes have killed seven people, though the available headlines do not say whether the two events are connected.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Hasina says she was barred from entering Bangladesh.</li><li>Hasina is an ousted prime minister.</li><li>Seven people were killed in clashes.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5" target="_blank" rel="noopener">Reuters + 3 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>We honour Khaleda Zia as regional stateswoman with genuine goodwill towards Nepal: Minister</h3><p class="dek">On behalf of the government and people of Nepal, Neesha expressed deep condolences and sympathies to Prime Minister Tarique Rahman, his family, and the government and people of Bangladesh.</p>
+        <details><summary>Read</summary><div class="body"><p>On behalf of the government and people of Nepal, Neesha expressed deep condolences and sympathies to Prime Minister Tarique Rahman, his family, and the government and people of Bangladesh.</p></div></details>
+        <a class="src" href="https://www.tbsnews.net/foreign-policy/we-honour-khaleda-zia-regional-stateswoman-genuine-goodwill-towards-nepal-minister" target="_blank" rel="noopener">tbsnews.net + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Violence spreads in parts of Bangladesh amid Hasina&#x27;s unsuccessful return bid; 12 killed</h2>
+    <p class="dek accent">The clashes left five people dead in Narail, two each in Chattogram and Rajbari, and one each in Kishoreganj, Cox’s Bazar and Gazipur.</p>
+    <div class="body drop"><p>The clashes left five people dead in Narail, two each in Chattogram and Rajbari, and one each in Kishoreganj, Cox’s Bazar and Gazipur.</p></div><a class="src" href="https://www.tbsnews.net/bangladesh/violence-spreads-parts-bangladesh-amid-hasinas-unsuccessful-return-bid-11-killed-1645586" target="_blank" rel="noopener">tbsnews.net + 3 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo"><img src="https://th-i.thgim.com/public/incoming/8dyxht/article71866536.ece/alternates/LANDSCAPE_1200/Screenshot%202491.png" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>Women MPs gather as India moves toward seat reservations</h3><p class="dek">A law could change who fills Parliament&#x27;s benches.</p>
+        <details><summary>Read</summary><div class="body"><p>India&#x27;s Lok Sabha could go from 74 women members to around 270. Why the possible jump? Parliament recently paved the way to implement a law reserving one-third of seats in the Lok Sabha and State assemblies for women. Against that backdrop, Finance Minister Nirmala Sitharaman hosted women MPs across party lines at her residence on December 28, with Prime Minister Narendra Modi attending.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Sitharaman hosted women MPs from across party lines.</li><li>Modi attended the gathering.</li><li>The law reserves one-third of Lok Sabha and State assembly seats for women.</li><li>The source says women members in the Lok Sabha could rise from 74 to around 270.</li></ul></aside></details>
+        <a class="src" href="https://www.thehindu.com/news/national/fm-sitharaman-hosts-women-mps-across-party-lines-at-official-residence-pm-modi-attends-gathering/article71866472.ece" target="_blank" rel="noopener">thehindu.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>India adds five-year duty on Bangladeshi jute products</h3><p class="dek">A new charge sits alongside an existing duty.</p>
+        <details><summary>Read</summary><div class="body"><p>India has added a new charge on Bangladeshi jute products even though an anti-dumping duty already applies. The countervailing duty runs from $101.54 to $140.04 a tonne, up to about 14 cents a kilogram, for five years. India says subsidies hurt its jute producers; the new charge aims to offset that advantage without counting the export subsidy twice.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The new duty applies to specified Bangladeshi jute products.</li><li>It ranges from $101.54 to $140.04 per tonne.</li><li>It is set to run for five years alongside an existing anti-dumping duty.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/world/south-asia/india-slaps-140-tonne-countervailing-duty-bangladeshi-jute-products-5yrs-1645671" target="_blank" rel="noopener">tbsnews.net + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Rahul Gandhi insulted tribals by calling them ‘vanvasi’, says Minister Jual Oram</h2>
+    <p class="dek accent">Taking a swipe at the leader of the opposition, Mr. Oram challenged him to disclose his ‘gotra‘ and caste, arguing that tribal communities had distinct customs and traditions, including the prohibitio</p>
+    <div class="body drop"><p>Taking a swipe at the leader of the opposition, Mr. Oram challenged him to disclose his ‘gotra‘ and caste, arguing that tribal communities had distinct customs and traditions, including the prohibitio</p></div><a class="src" href="https://www.thehindu.com/news/national/rahul-gandhi-insulted-tribals-by-calling-them-vanvasi-says-minister-jual-oram/article71866560.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798495120.jpg?resize=1920%2C1080&amp;quality=80" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>Russian strikes kill at least eight as Finland investigates missile crossing</h3><p class="dek">Putin says the crossing was unintentional; Finland wants a full account.</p>
+        <details><summary>Read</summary><div class="body"><p>A Russian cruise missile crossed into Finland last week, and Finnish jets shot it down. On Monday, Russian attacks killed at least eight people in Ukraine, including three men and one woman whose vehicles caught fire after a drone strike in Barvinkove. Putin blamed a technical malfunction for the missile crossing; Finland is still investigating what happened.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Russian attacks killed at least eight people in Ukraine.</li><li>A drone strike in Barvinkove killed three men and one woman.</li><li>Finnish fighter jets shot down a Russian cruise missile.</li><li>Putin called the crossing unintentional; Finland is investigating.</li></ul></aside></details>
+        <a class="src" href="https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Iran calls leaked US talks message propaganda</h3><p class="dek">A WhatsApp number could not bridge the gap over sanctions.</p>
+        <details><summary>Read</summary><div class="body"><p>The US message seeking direct talks with Iran ended with a WhatsApp number. Three weeks after it was sent, Iran called its leak to US media propaganda meant to prepare another attack, and repeated its conditions for talks: lift sanctions and end the oil blockade. Here is the gap: the US message said lifting sanctions would be off the table in the opening stages.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>JD Vance and Scott Bessent sent the message seeking direct talks.</li><li>The message ended with a WhatsApp number.</li><li>Iran repeated its conditions for talks.</li><li>The US message excluded sanctions relief from the opening stages.</li></ul></aside></details>
+        <a class="src" href="https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks" target="_blank" rel="noopener">theguardian.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza</h3><p class="dek">In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year m</p>
+        <details><summary>Read</summary><div class="body"><p>In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year m</p></div></details>
+        <a class="src" href="https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza" target="_blank" rel="noopener">theguardian.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Iran calls for rules to inspect bombed nuclear sites</h3><p class="dek">All three of Iran&#x27;s operating enrichment plants were damaged.</p>
+        <details><summary>Read</summary><div class="body"><p>The rules for inspecting nuclear sites have no specific plan for sites hit by military attacks, Iran&#x27;s atomic energy chief says. After US-Israeli strikes destroyed or badly damaged all three of Iran&#x27;s operating uranium-enrichment plants, Mohammad Eslami said inspections need written, mutually agreed arrangements. The question matters because Iran has yet to say what happened to its stock of highly enriched uranium.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Eslami called for a specific inspection protocol for bombed facilities.</li><li>US-Israeli strikes destroyed or badly damaged Iran&#x27;s three operating uranium-enrichment plants.</li><li>Iran has not disclosed what happened to its highly enriched uranium stock.</li></ul></aside></details>
+        <a class="src" href="https://www.dawn.com/news/2054289/iran-says-clear-protocol-must-for-bombed-nuclear-sites-inspection" target="_blank" rel="noopener">dawn.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Trump twice called Taiwan part of China</h3><p class="dek">His remarks run against a half-century of U.S. policy.</p>
+        <details><summary>Read</summary><div class="body"><p>President Trump has said twice that Taiwan is part of China. That cuts against a half-century of U.S. policy and reinforces the Chinese Communist Party&#x27;s claim to the democratic island.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Trump made the remark twice.</li><li>The remarks conflict with a half-century of U.S. policy.</li><li>Taiwan is a democratic island.</li></ul></aside></details>
+        <a class="src" href="https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html" target="_blank" rel="noopener">rss.nytimes.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>75,000 Palestinians killed in Israel’s genocidal war on Gaza</h2>
+    <p class="dek accent">The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.</p>
+    <div class="body drop"><p>The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.</p></div><a class="src" href="https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>Trump says he will not sign bill that puts tight limits on AI chip exports</h3><p class="dek">Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.</p>
+        <details><summary>Read</summary><div class="body"><p>Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.</p></div></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Thousands rally in Europe against US strikes on Havana</h3><p class="dek">Protesters in European capitals carried banners opposing the strikes.</p>
+        <details><summary>Read</summary><div class="body"><p>Why were crowds in European capitals carrying banners about Cuba? Thousands of people rallied Monday against US strikes on Havana, carrying signs that read &quot;Hands off Cuba!&quot; and &quot;Yankee go home&quot;. The protests show that opposition to the strikes has reached European capitals, far from the city where they happened.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Thousands rallied in European capitals on Monday.</li><li>The rallies opposed US strikes on Havana.</li><li>Banners read &quot;Hands off Cuba!&quot; and &quot;Yankee go home&quot;.</li></ul></aside></details>
+        <a class="src" href="https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba" target="_blank" rel="noopener">france24.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Soybeans and grains tumble on retaliation fears</h3><p class="dek">Possible US chip curbs and strikes on Cuba weigh on crop futures.</p>
+        <details><summary>Read</summary><div class="body"><p>A possible curb on China&#x27;s access to AI chips is weighing on soybeans and grains. Crop futures tumbled as the prospect of new US restrictions raised concerns about American exports; the summary also cites US strikes on Cuba and the risk of retaliation from other trade partners.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Soybeans and grains tumbled.</li><li>New US chip restrictions are a prospect, not a confirmed measure.</li><li>The summary cites US strikes on Cuba and a risk of trade retaliation.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Tirupati MP pushes for govt.-school preference in higher education admissions</h3><p class="dek">Maddila Gurumoorthy asks whether the government intends to introduce any horizontal reservation for the rural, economically weaker and socially disadvantaged sections in admission to premier instituti</p>
+        <details><summary>Read</summary><div class="body"><p>Maddila Gurumoorthy asks whether the government intends to introduce any horizontal reservation for the rural, economically weaker and socially disadvantaged sections in admission to premier instituti</p></div></details>
+        <a class="src" href="https://www.thehindu.com/news/national/andhra-pradesh/tirupati-mp-pushes-for-govt-school-preference-in-higher-education-admissions/article71865627.ece" target="_blank" rel="noopener">thehindu.com + 3 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Trump will let AI chip bill become law unsigned</h3><p class="dek">A presidential objection does not always stop a bill.</p>
+        <details><summary>Read</summary><div class="body"><p>President Donald Trump says he will let a bill he calls &quot;misguided&quot; become law without signing it. Congress unanimously passed the bill, which would ban sales of Nvidia&#x27;s most advanced Blackwell chips to China and require checks on where exported AI chips end up. Here&#x27;s how it works: if Congress stays in session, an unsigned bill becomes law after 10 days, less than two weeks.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Trump says he will allow the bill to become law without his signature.</li><li>Congress passed the bill unanimously.</li><li>The bill would ban sales of Nvidia&#x27;s most advanced Blackwell chips to China.</li><li>An unsigned bill becomes law after 10 days if Congress remains in session.</li></ul></aside></details>
+        <a class="src" href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act" target="_blank" rel="noopener">theverge.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Singapore becomes first country to charge Megaspeed in Nvidia chip scandal</h2>
+    <p class="dek accent">The firm is under scrutiny over alleged chip smuggling and an ex-executive&#x27;s affair with Jensen Huang.</p>
+    <div class="body drop"><p>The firm is under scrutiny over alleged chip smuggling and an ex-executive&#x27;s affair with Jensen Huang.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 4 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo"><img src="https://ecdn.dhakatribune.net/contents/cache/images/300x300x1/uploads/media/2026/12/28/1c0fc79e288fbd454599246cdd391ea8-6b3220472f3aa.jpeg?jadewits_media_id=80771" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>Municipal bonds mark worst December since 1981</h3><p class="dek">Investors are pulling cash from a $4.6 trillion market.</p>
+        <details><summary>Read</summary><div class="body"><p>The US municipal bond market has not had a December this bad since 1981. Why care about a bond market most people never see? It is a $4.6 trillion market where local governments borrow money, and investors pulling cash from it have helped make this its worst December in more than four decades.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Municipal bonds marked their worst December since 1981.</li><li>Investors pulled cash from the market.</li><li>The US municipal bond market is worth $4.6 trillion.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash" target="_blank" rel="noopener">feeds.bloomberg.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Cost of insuring AI debt hits record</h3><p class="dek">Credit default swap costs have risen throughout the year.</p>
+        <details><summary>Read</summary><div class="body"><p>The cost of insuring AI debt has hit a record. Credit default swap costs have risen throughout the year, reaching new highs in recent weeks.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>AI debt insurance costs reached a record level.</li><li>Credit default swap costs rose throughout the year.</li><li>They reached new highs in recent weeks.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Oil steadies as shipping attacks continue</h3><p class="dek">US-Iran diplomacy remained deadlocked as attacks on shipping in the Middle East continued.</p>
+        <details><summary>Read</summary><div class="body"><p>Oil steadied even as attacks on shipping in the Middle East continued. US-Iran diplomacy also remained deadlocked, leaving the tension described in the market summary unresolved.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Oil steadied.</li><li>US-Iran diplomacy remained deadlocked.</li><li>Attacks on shipping in the Middle East continued.</li></ul></aside></details>
+        <a class="src" href="https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29" target="_blank" rel="noopener">feeds.bloomberg.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Israel to reassess natural gas export policy as local AI energy needs grow</h2>
+    <p class="dek accent">Israel to reassess natural gas export policy as local AI energy needs grow Reuters</p>
+    <div class="body drop"><p>Israel to reassess natural gas export policy as local AI energy needs grow Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGQ0VlFUZFRENWFrQmRkUHlkWF9CVk91cjdpb0g0Wi1PNUxNRkxFbEJCLWtOMnlTMWZnN0ZNRE1qQkMxVC0xS29ZcXRhdzdURkY1RzFkMFpvYWp2TVJaY2haR0FkbzF4UndDLUtialowbVpIQ0pKcVRpYlNyVWktUWRycnVEU19vVGcyOG9BZmVrT2J0UVpXbzRXOG1ySGNOVnZPYWs4cnNmWkVwbGRac0Q1ejVSWWh4UHJjZQ?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://i.guim.co.uk/img/media/91a483d5ba6d8f592762c799125eb6366c710585/407_0_2877_2302/master/2877.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=32a2aa31dd6ea4bdbb54046bfd1d6540" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>Microscope tip drives carbon monoxide through four vibration steps</h3><p class="dek">Infrared light excites molecules in a tiny chosen area.</p>
+        <details><summary>Read</summary><div class="body"><p>A microscope tip made carbon monoxide molecules on platinum climb four vibration steps. Researchers saw each step appear as they raised the infrared pulse energy; the gap from rest to step four has an energy equivalent of about 10,000 K, which is not the surface&#x27;s temperature. Exciting molecules in such a small area could help scientists study how vibrations affect chemical reactions.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The molecules were carbon monoxide on a platinum surface.</li><li>Higher infrared pulse energy revealed successive vibration steps up to the fourth.</li><li>The energy gap from the starting state to the fourth is equivalent to about 10,000 K.</li></ul></aside></details>
+        <a class="src" href="https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html" target="_blank" rel="noopener">phys.org ↗</a>
+      </article>
+      <article class="more">
+        <h3>About six in ten reported sticking with resolutions after a year</h3><p class="dek">A Swedish study found staying power, but no clear boost from advice.</p>
+        <details><summary>Read</summary><div class="body"><p>A year after making New Year’s resolutions, about six in ten people in a Swedish study said they were still keeping theirs, fully or partly. Researchers followed 629 adults who set goals for 2024 and 2025, and found that groups given advice did no better than a group given none. The catch: people reported their own progress, and partial success counted.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The study followed 629 Swedish adults.</li><li>About 60 percent reported fully or partly sticking with their goals at year&#x27;s end.</li><li>The advice groups showed no statistically significant advantage.</li></ul></aside></details>
+        <a class="src" href="https://nautil.us/more-people-keep-their-new-years-resolutions-than-you-might-think-1287962/" target="_blank" rel="noopener">nautil.us + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Choking fires, deadly heat and devastating floods: 2026 in extreme weather</h2>
+    <p class="dek accent">People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the dea</p>
+    <div class="body drop"><p>People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the dea</p></div><a class="src" href="https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026" target="_blank" rel="noopener">theguardian.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo"><img src="https://singularityhub.com/uploads/2026/12/mouse-brain-map-1-scaled.png?auto=webp" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>AI could help scientists find ideas across fields</h3><p class="dek">A way to connect scattered knowledge and speed up experiments.</p>
+        <details><summary>Read</summary><div class="body"><p>A useful answer to a science problem may already exist in a field its researchers never read. In a December 26 talk, Azeem Azhar argued that AI could connect ideas across specialties and help scientists choose and run experiments faster. Researchers who study scientific productivity have said for 20 or 30 years that good ideas are getting harder to find. Better connections could help.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Azhar says specialization can keep useful ideas apart.</li><li>He argues AI could connect concepts across scientific fields.</li><li>He says AI could help choose, run and assess experiments.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/three-ways-ai-unjams-science" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article>
+      <article class="more">
+        <h3>Azeem sees a widening AI gap in 2027</h3><p class="dek">AI spreads quickly. Institutions move more slowly.</p>
+        <details><summary>Read</summary><div class="body"><p>AI can reach your hands in minutes, while schools, companies and politics move much more slowly. In his 2027 outlook, Azeem contrasts that speed with the decades cars and electricity took to reshape cities. He calls the mismatch an &quot;exponential gap&quot;: the faster the technology moves, the harder it is for the institutions around you to keep up.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Azeem&#x27;s outlook is for 2027.</li><li>He says AI can be put into anyone&#x27;s hands within minutes.</li><li>He says cars and electricity accelerated urbanization over decades.</li><li>He calls the mismatch an &quot;exponential gap.&quot;</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/the-exponential-gap-in-2027" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article>
+      <article class="more">
+        <h3>Worker groups build AI tools and seek users</h3><p class="dek">Local control depends on who uses the tools.</p>
+        <details><summary>Read</summary><div class="body"><p>A chatbot made for Brazilian farmers answers questions about soil and pests, yet two of its three profiles run on Anthropic&#x27;s Claude. Iaraa&#x27;s makers are among worker groups building AI tools, including six Argentine cooperatives that made a system to remove personal details from court rulings. To loosen their dependence on Big Tech, these groups need people to use cooperative tools.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Iaraa answers farmers&#x27; questions about soil, pests and production.</li><li>Two of Iaraa&#x27;s three profiles run on Anthropic&#x27;s Claude.</li><li>Six Argentine cooperatives built a tool that removes personal data from court rulings.</li></ul></aside></details>
+        <a class="src" href="https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds" target="_blank" rel="noopener">restofworld.org ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail</h2>
+    <p class="dek accent">The massive wiring diagram traces long-range connections across the brain, resolving features at the level of individual neurons. The post Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Deta</p>
+    <div class="body drop"><p>The massive wiring diagram traces long-range connections across the brain, resolving features at the level of individual neurons. The post Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Deta</p></div><a class="src" href="https://singularityhub.com/2026/12/22/scientists-map-the-entire-mouse-brain-in-unprecedented-detail/" target="_blank" rel="noopener">singularityhub.com ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c9/Demille_-_c1920_%283x4_cropped%29.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>Black history centre to open in former Liverpool dock office</h3><p class="dek">A building tied to imperial trade will help shape classroom teaching.</p>
+        <details><summary>Read</summary><div class="body"><p>A former office that managed goods moving through imperial Liverpool is set to house a centre for teaching Black history. The National Centre for Teaching Black History will open there in 2029, while a pilot is already under way in three Merseyside schools. Its team hopes to help move Black history topics from optional to compulsory in UK classrooms.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The centre is due to open in Liverpool in 2029.</li><li>It will occupy the top floor of the former Albert Dock Traffic Office.</li><li>A pilot scheme is under way in three Merseyside schools.</li></ul></aside></details>
+        <a class="src" href="https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office" target="_blank" rel="noopener">theguardian.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>On this day in 1913: Cecil B. DeMille started filming Hollywood&#x27;s first feature film, The Squaw Man.</h2>
+    <p class="dek accent">Cecil Blount DeMille was an American movie producer, director and actor. Between 1914 and 1958, he created 70 features including silent and sound films. He is acknowledged as a founding father of Amer</p>
+    <div class="body drop"><p>Cecil Blount DeMille was an American movie producer, director and actor. Between 1914 and 1958, he created 70 features including silent and sound films. He is acknowledged as a founding father of Amer</p></div><a class="src" href="https://en.wikipedia.org/wiki/Cecil_B._DeMille" target="_blank" rel="noopener">Wikipedia ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://cdn.theatlantic.com/thumbor/z4rTqwf2gAmOV3MnEPx159-T-HU=/media/img/mt/2026/12/2026_12_28_Chait_Cuba/original.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>Nearly a quarter of Cyber Week spending followed AI recommendations</h3><p class="dek">Salesforce links AI recommendations to a large share of global Cyber Week spending.</p>
+        <details><summary>Read</summary><div class="body"><p>Nearly $1 of every $4 spent globally during Cyber Week went to items recommended by AI, according to Salesforce. Those recommendations came from retailers&#x27; agents, such as Walmart&#x27;s Sparky, and outside tools, such as ChatGPT. So whose interests is a shopping agent serving when it finds you a deal?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Shoppers spent a record $352 billion globally during Cyber Week.</li><li>Salesforce says nearly $1 in every $4 went to AI recommended items.</li><li>The summary names Walmart&#x27;s Sparky and ChatGPT as examples of recommendation tools.</li></ul></aside></details>
+        <a class="src" href="https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/?utm_source=feed" target="_blank" rel="noopener">theatlantic.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Trump&#x27;s moment of candor is missing from the summary</h2>
+    <p class="dek accent">A column&#x27;s headline promises a revealing remark, but the available text ends before reaching it.</p>
+    <div class="body drop"><p>What did Trump say? The headline calls it a moment of inadvertent candor, while the available summary turns to false claims that preceded the Vietnam and Iraq wars. It cuts off before explaining Trump&#x27;s remark or its connection to those examples.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The headline describes a moment of inadvertent candor by Trump.</li><li>The summary mentions the Gulf of Tonkin and allegations about Saddam Hussein&#x27;s weapons of mass destruction.</li><li>The summary ends mid-sentence.</li></ul></aside><a class="src" href="https://www.theatlantic.com/ideas/2026/12/trump-cuba-press-conference/689985/?utm_source=feed" target="_blank" rel="noopener">theatlantic.com ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">Physics from first principles, lesson 15: open problems</h2><p class="dek accent">Go deeper: Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium</p>
+  <div class="body drop"><p>Go deeper: Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium</p></div><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/watch?v=Y3W1Es5xiMo" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/Y3W1Es5xiMo?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video title predicts 1,000 millionaires from Claude 3D builds</h3><p>The supplied title makes a wealth prediction, but no description was provided.</p><span>Greg Isenberg ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=mqKCYUVWZAE" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/mqKCYUVWZAE?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>A video promises hidden advantages of programming languages</h3><p>The title points to advantages that may be easy to miss.</p><span>Explainer Chris ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/OJMywUFyj6o" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/OJMywUFyj6o?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Sheikh Hasina denied entry to Bangladesh</h3><p>The video title reports that the former prime minister was denied entry.</p><span>South China Morning Post ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=5ulv7Ca1y5M" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/5ulv7Ca1y5M?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>A video promises to explain Claude working 24/7</h3><p>The title points to an Anthropic reveal, but no description was provided.</p><span>Ben AI ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://www.tbsnews.net/bangladesh/mashrafe-bin-mortaza-his-father-arrested-dhaka-1645616" target="_blank" rel="noopener">Mashrafe, father arrested in Dhaka; DB says ex-MP went to Gopalganj for &#x27;terrorist activities&#x27;</a><span>tbsnews.net</span></li><li><a href="https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Scoring 1,000 goals would top winning Ballon d&#x27;Or - Ronaldo</a><span>feeds.bbci.co.uk</span></li><li><a href="https://www.espn.com/nfl/story/_/id/50894546/colts-quarterback-anthony-richardson-turnovers-future" target="_blank" rel="noopener">Will the real Anthony Richardson please show up for the Colts&#x27; final two games?</a><span>espn.com</span></li><li><a href="https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026" target="_blank" rel="noopener">What did we learn in NFL Week 16? Our big takeaways and looming questions off every game this weekend</a><span>espn.com</span></li><li><a href="https://www.dw.com/en/beau-greaves-history-making-darts-player-aiming-for-world-title/a-80304458?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Beau Greaves: History-making darts player aiming for world title</a><span>rss.dw.com</span></li></ul></div>
+</section>
+<section class="page plain" id="p15" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">The fight beneath the headline</h2><p class="dek accent">Fast events expose slower struggles over trust, authority and pace.</p>
+  <div class="body drop"><p>Cuba cut US ties after a strike on a Havana port facility. One damaged site, a confrontation between countries. How does a blow to one place travel that far? The answer begins before the strike, in the long argument over whose account of danger other people will trust.</p><p>A headline gives you the moment something happened. It cannot easily show the months or years in which people stopped accepting the same account of events. Then a single act lands, and each side has to decide whose words carry weight. The damage can be counted; agreement is harder to find.</p><p>Power has a similar hidden layer. Hasina says Bangladesh barred her return; Taiwan rejected Trump&#x27;s &quot;China (Taiwan!)&quot; wording. In each case, the immediate dispute points to an older question: who gets to decide where someone belongs, or what a place is called? Those questions can stay unsettled long after a particular clash leaves the news.</p><p>And speed adds pressure of its own. Azeem sees AI spreading quickly while institutions move more slowly. You can see the new tool arrive; it takes longer to see how people will govern it. That is how the news shows the world: sharp events make the page, while trust, authority and rules change at a pace that is harder to spot. When you read a headline, what was already in motion before it happened?</p></div></article>
+</section></main>
+<nav class="archive"><a href="../2026-12-28/index.html">← Yesterday</a><span>2026-12-29</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
