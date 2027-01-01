@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Great Mornings · 2027-01-01</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f1ea;--ink:#16130f;--muted:#6b645a;--rule:#d8d0c3;--accent:#9f1d20}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2b2824;color:var(--ink)}
+body{font:17px/1.6 "Newsreader",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.paper{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.paper::-webkit-scrollbar{display:none}
+.page{flex:0 0 100vw;height:100dvh;overflow-y:auto;scroll-snap-align:start;background:var(--paper);position:relative}
+.tag{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.tag.boxed{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:8px 12px;margin:0}
+h2{font:400 clamp(34px,8vw,64px)/1.02 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin-bottom:16px}
+h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.dek{color:var(--muted);font-size:17px;margin-bottom:14px}
+.dek.accent{color:var(--accent);font:600 19px/1.35 "Inter Tight",sans-serif}
+.body p{margin-bottom:14px;hyphens:auto}
+.body.drop p:first-child::first-letter{float:left;font:400 76px/.8 "Instrument Serif",serif;padding:6px 10px 0 0;color:var(--accent)}
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0;font:14px/1.5 "Inter Tight",sans-serif}
+.facts h4{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.facts li{margin-left:18px}
+.why{font:13px/1.45 "Inter Tight",sans-serif;color:var(--muted);margin:10px 0}
+.why span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+.src{font:600 13px "Inter Tight",sans-serif;color:var(--accent);text-decoration:none}
+.photo{position:relative;height:46vh;overflow:hidden;background:#1d1a17}
+.photo img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.nophoto{display:flex;align-items:flex-end;padding:20px;background:var(--accent)}
+.nophoto span{font:400 34px/1.05 "Instrument Serif",serif;color:#fff;opacity:.9}
+.lead,.sheet{padding:28px 20px 80px}
+.others{padding:0 20px 30px}
+.more{border-top:1px solid var(--rule);padding:18px 0}
+details summary{cursor:pointer;font:600 13px "Inter Tight",sans-serif;color:var(--accent);margin:6px 0 10px}
+/* cover */
+.cover{background:#0d0c0b;color:#f3efe8}
+.cover-bg{position:absolute;inset:0;background:#0d0c0b center/cover no-repeat;filter:grayscale(.2) contrast(1.1) brightness(.55)}
+.cover-bg.noimg{filter:none;background:#0d0c0b}
+.cover-bg.noimg::after{content:"";position:absolute;left:52%;right:6%;top:30%;bottom:16%;
+  background:repeating-linear-gradient(180deg,#e8401c 0 9px,#c2300f 9px 12px);box-shadow:0 0 120px #e8401c55}
+@media (max-width:899px){.cover-bg.noimg::after{left:45%;right:0;opacity:.35}}
+.cover-inner{position:relative;display:flex;flex-direction:column;height:100dvh;padding:20px 20px 52px}
+.mast h1{font:400 min(25vw,16vh)/.84 "Anton",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.script{font:italic 400 28px "Instrument Serif",serif;margin-top:10px;opacity:.9}
+.cover-story{margin-top:auto;max-width:760px;padding:20px 0}
+.cover-story h2{font-size:min(9vw,6.2vh,58px)}
+.cover-story .dek{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cover-story .dek{color:#d9d2c5}
+.kicker{font:600 12px "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff6b4a;margin-bottom:10px}
+.read{display:inline-block;font:600 15px "Inter Tight",sans-serif;border-bottom:2px solid #ff6b4a;padding-bottom:3px;text-decoration:none}
+.cover-foot{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:flex-end;border-top:1px solid #ffffff40;padding-top:12px;font:500 11px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+.toc a{text-decoration:none;opacity:.85}
+/* sport, video */
+.big{font-size:clamp(40px,9vw,80px)}
+.oneliners{list-style:none;border-top:2px solid var(--ink)}
+.oneliners li{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;flex-direction:column;gap:2px}
+.oneliners a{text-decoration:none;font:400 22px/1.25 "Instrument Serif",serif}
+.oneliners span{font:12px "Inter Tight",sans-serif;color:var(--muted)}
+.vids{display:grid;gap:24px}
+.vid{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;overflow:hidden;margin-bottom:10px;background:#000}
+.vid p{color:var(--muted);font-size:15px}
+.vid span{font:600 12px "Inter Tight",sans-serif;color:var(--accent)}
+/* digest, lesson */
+.brief{list-style:none;counter-reset:b;border-top:2px solid var(--ink)}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule);padding:18px 0 14px 46px;position:relative;break-inside:avoid}
+.brief li::before{content:counter(b);position:absolute;left:0;top:14px;font:400 34px/1 "Anton",sans-serif;color:var(--accent)}
+.brief h3{font-size:23px}.brief .body p{margin-bottom:6px;font-size:16px}
+.sheet.essay{max-width:760px}
+.deeper{font:14px/1.5 "Inter Tight",sans-serif;margin:16px 0}
+.deeper span{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-right:6px}
+/* chrome */
+.arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:64px;border:0;background:#16130fcc;color:#fff;font-size:22px;cursor:pointer;display:none}
+.arrow.prev{left:0}.arrow.next{right:0}
+.archive{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:8px 16px;background:#16130fe6;color:#f3efe8;font:500 12px "Inter Tight",sans-serif;letter-spacing:.08em}
+.archive a{text-decoration:none}.archive span{opacity:.5}.archive span:nth-child(2){opacity:1}
+/* laptop: two-page spreads */
+@media (min-width:900px){
+  .arrow{display:block}
+  .spread{display:grid;grid-template-columns:1fr 1fr}
+  .spread .half{height:100dvh;overflow-y:auto}
+  .spread .left{position:relative}
+  .spread .photo{height:62vh}
+  .spread .photo.half{height:100dvh}
+  .spread .lead{padding:56px 56px 90px;border-left:1px solid var(--rule)}
+  .spread .lead .body{column-count:2;column-gap:32px}
+  .others{padding:8px 40px 60px}
+  .sheet{max-width:1100px;margin:0 auto;padding:64px 56px 100px}
+  .vids{grid-template-columns:1fr 1fr}
+  .oneliners,.brief{columns:2;column-gap:48px}
+  .oneliners li{break-inside:avoid}
+  .cover-inner{padding:36px 64px 56px}
+  .mast h1{font-size:min(13.4vw,24vh);white-space:nowrap}
+  .mast h1 br{display:none}
+}
+</style></head>
+<body>
+<button class="arrow prev" aria-label="Previous page">‹</button>
+<button class="arrow next" aria-label="Next page">›</button>
+<main class="paper">
+<section class="page cover" id="p0">
+  <div class="cover-bg" style="background-image:url('https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg')"></div>
+  <div class="cover-inner">
+    <header class="mast"><h1>GREAT <br>MORNINGS</h1>
+      <p class="script">Friday edition</p></header>
+    <div class="cover-story">
+      <p class="kicker">Today</p>
+      <h2>Reports of possible US strikes on Iran lift oil prices</h2>
+      <p class="dek">Reports of possible US strikes lifted oil prices while Iran warned it was ready for new attacks and talks to end the war remained stuck.</p>
+      <a class="read" href="#p1">Read the cover story →</a>
+    </div>
+    <footer class="cover-foot">
+      <span>1 January 2027</span>
+      <ul class="toc"><li><a href="#p2">Today in brief</a></li><li><a href="#p3">Bangladesh</a></li><li><a href="#p4">South Asia</a></li><li><a href="#p5">World &amp; Geopolitics</a></li><li><a href="#p6">AI &amp; Technology</a></li><li><a href="#p7">Money &amp; Markets</a></li><li><a href="#p8">Science</a></li><li><a href="#p9">The Future</a></li><li><a href="#p10">History</a></li><li><a href="#p11">Ideas</a></li><li><a href="#p12">Learn</a></li><li><a href="#p13">Watch &amp; Listen</a></li><li><a href="#p14">Sport</a></li><li><a href="#p15">Faith</a></li><li><a href="#p16">The Day, Connected</a></li></ul>
+      <span>Dhaka</span>
+    </footer>
+  </div>
+</section>
+<section class="page spread" id="p1" style="--accent:#9f1d20">
+  <div class="photo half"><img src="https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+  <article class="lead half">
+    <p class="tag">Cover story</p>
+    <h2>Reports of possible US strikes on Iran lift oil prices</h2>
+    <p class="dek accent">Reports of possible US strikes lifted oil prices while Iran warned it was ready for new attacks and talks to end the war remained stuck.</p>
+    <div class="body drop"><p>A new US strike on Iran has not been ordered. Yet reports that President Donald Trump discussed one sent oil prices up more than 6%, a rise of over $6 on a $100 starting price. Why can a meeting move the market before a decision exists?</p><p>The answer runs through the Strait of Hormuz. Gulf oil and gas exports pass through it, and the war has disrupted them.</p><p>The war began in February with a joint US and Israeli attack on Iran that killed Supreme Leader Ayatollah Ali Khamenei. It spread across the Middle East and killed thousands of people. Brent crude reached about $120 a barrel after the initial attack.</p><p>The US and Iran reached a preliminary agreement in June to end the war and reopen the strait. It collapsed within weeks: Iran resumed missile and drone attacks on commercial vessels, and the US reinstated a naval blockade of Iranian ports.</p><p>On Wednesday, Trump discussed resuming major combat operations with top advisers in Florida, US media reported. They said he had made no final decision. Last week he said there was &quot;no immediate plan&quot; for more military action.</p><p>Here&#x27;s the contradiction. Axios quoted a US official saying new strikes could be used to get Iran back to the negotiating table. Iran&#x27;s foreign minister, Abbas Araghchi, says more strikes would damage efforts to end the war through dialogue.</p><p>Araghchi spoke on Thursday at a primary school in Minab. Iranian authorities and UN investigators say a US missile hit it on the war&#x27;s first day, killing at least 156 people, including 120 children. He said Iran&#x27;s armed forces were &quot;locked and loaded&quot; to confront any new attack.</p><p>Iran&#x27;s foreign ministry also disputes a report that it failed to answer an earlier message proposing direct talks. It says it replied promptly, but the message did not address demands to lift the US blockade and sanctions.</p><p>Trump&#x27;s advisers are divided on whether even a few days of major combat would persuade Iran to resume negotiations or stop attacking shipping, the New York Times reported. Would new strikes bring Iran back to the table, or drive it further away?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Oil prices rose more than 6% on reports of possible US strikes.</li><li>The war has disrupted Gulf oil and gas exports through the Strait of Hormuz.</li><li>US media reported that Trump discussed new strikes but had made no final decision.</li><li>Iran&#x27;s foreign minister said new strikes would damage efforts to end the war through dialogue.</li></ul></aside><a class="src" href="https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 5 more ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p2" style="--accent:#16130f">
+  <div class="sheet"><p class="tag">Today in brief</p><h2 class="big">The world this morning</h2>
+  <ol class="brief">
+    <li><h3>Trump orders 35% US tariff on Canadian cars and core parts</h3><div class="body"><p>A car can cross the US-Canada-Mexico borders several times before it is sold, and Trump has ordered US tariffs on Canadian vehicles and core parts to rise from 25% to 35%. That 10-point rise could disrupt factories across the three countries because US automakers rely on parts made and assembled in Canada.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 6 more ↗</a></li>
+    <li><h3>Russia and Ukraine exchange 700 prisoners during New Year ceasefire</h3><div class="body"><p>Russia and Ukraine exchanged another 700 prisoners during a New Year ceasefire set to last 48 hours, even as Ukraine reported three deaths since it began. The pause appears largely to be holding, but those deaths show how a brief quiet can still leave people in danger.</p></div><a class="src" href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 4 more ↗</a></li>
+    <li><h3>Real Madrid signs Gabriel before his first senior game</h3><div class="body"><p>JJ Gabriel made three academy appearances for Manchester United this season and left without playing a competitive senior game, yet Real Madrid has signed the 16-year-old winger. He is expected to join Madrid&#x27;s reserve team in Spain&#x27;s third division, where this move will begin.</p></div><a class="src" href="https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 4 more ↗</a></li>
+    <li><h3>Nine-year-old Roma girl killed in Hungary; suspect arrested</h3><div class="body"><p>One day before a nine-year-old Roma girl was shot dead at home in Hungary, her family reportedly warned police about racist threats. Officers went to search the suspect&#x27;s home but did not find him; after his arrest, the prime minister called for an investigation into a possible racist motive and the police response.</p></div><a class="src" href="https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed" target="_blank" rel="noopener">theguardian.com + 3 more ↗</a></li>
+    <li><h3>Trump invokes 1954 anti-communist law after Cuba strike</h3><div class="body"><p>Days after the US struck Cuba, Donald Trump told his attorney general to prioritize enforcement of a 1954 law that outlawed the US Communist Party, more than 70 years after it was passed. His memo names no targets, leaving critics to ask whether the rarely used law could reach left-wing opponents of the strike.</p></div><a class="src" href="https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 3 more ↗</a></li>
+    <li><h3>Trump signs 15-year ban on Chinese car sales</h3><div class="body"><p>Chinese cars were already effectively shut out of the US by tariffs, yet Trump has signed a 15-year ban on their sale. The law also bars imports and manufacturing, and the US commerce department can extend the ban indefinitely, making their return harder even if tariffs change.</p></div><a class="src" href="https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill" target="_blank" rel="noopener">theguardian.com + 3 more ↗</a></li>
+    <li><h3>Iran warns against new US strikes as Trump weighs action</h3><div class="body"><p>Iran&#x27;s warning to the US came from a girls&#x27; school struck on the war&#x27;s first day. Foreign Minister Abbas Araghchi said Iran&#x27;s forces were &quot;loaded and locked&quot; against new strikes; Trump is reportedly weighing them after several months without major combat, and Araghchi warned that further action would endanger the wider region.</p></div><a class="src" href="https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html" target="_blank" rel="noopener">rss.nytimes.com + 2 more ↗</a></li>
+    <li><h3>Chinese court declares Evergrande&#x27;s main property unit bankrupt</h3><div class="body"><p>A Chinese court has declared Evergrande&#x27;s main property unit bankrupt. Other outlets call it the company&#x27;s main onshore unit; the available headlines give no details about what happens next.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUxoZHVSUE9yb1g1M0F6dm5vdmZ1RW55cXRWZ0xMenBCUm53cTFNZE9ONDN3SFg5bDdJbVY1YTVPLUkwWmxnT3BPWGg4XzY0OHp6amxlSEZXamZGbXI2Z1lVYjdZUlhoOWgyWkxYMVRVVjBqdnZleG53S1lMYXAzTHRCUVB0TDlIeUxxczNjcUJOSDExa2hYNDdKNWVhZTBKb3k0MXMtcU5pcVJCR1RramJHMA?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a></li>
+    <li><h3>Weakened Merz calls for patience in New Year&#x27;s speech</h3><div class="body"><p>A politically weakened Friedrich Merz used his New Year&#x27;s speech as Germany&#x27;s chancellor to call for patience and national pride, asking a whole country to hold steady. The tension is that his appeal for confidence comes while his own political standing is weak.</p></div><a class="src" href="https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html" target="_blank" rel="noopener">rss.nytimes.com + 2 more ↗</a></li>
+    <li><h3>Trump&#x27;s Cuba strikes have no clear endgame, Reuters says</h3><div class="body"><p>A France 24 headline says US intelligence contradicts Trump&#x27;s justification for striking Cuba. Reuters describes the strikes as opening a new chapter with no clear endgame. The Atlantic asks why Trump struck now.</p></div><a class="src" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5" target="_blank" rel="noopener">Reuters + 2 more ↗</a></li></ol></div>
+</section>
+<section class="page spread" id="p3" style="--accent:#0b6e4f">
+  <div class="half left">
+    <div class="photo"><img src="https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2027/01/01/9811622.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Bangladesh</p>
+    <div class="others">
+      <article class="more">
+        <h3>MP withdraws madrasah remarks after deadly mosque clash</h3><p class="dek">Hefazat leaders said they forgave Sarowar Alamgir after his apology.</p>
+        <details><summary>Read</summary><div class="body"><p>A minister mediated an MP&#x27;s apology before Hefazat&#x27;s second 24-hour ultimatum expired. Clashes over Friday prayers at a mosque closed for nearly four years had killed BNP leader Nasir Uddin Chowdhury; MP Sarowar Alamgir said his later remarks about madrasahs were inappropriate. He withdrew them in the religious affairs minister&#x27;s presence, and Hefazat leaders said they forgave him.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Nasir Uddin Chowdhury was killed in clashes over Friday prayers.</li><li>Hefazat issued two 24-hour ultimatums.</li><li>Sarowar Alamgir withdrew his remarks about madrasahs and Islamic scholars.</li></ul></aside></details>
+        <a class="src" href="https://en.prothomalo.com/bangladesh/local-news/t6f1gzk84d" target="_blank" rel="noopener">en.prothomalo.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>India suggests voluntary return as Bangladesh seeks Hasina&#x27;s extradition</h3><p class="dek">The two governments disagree on how the former prime minister should return.</p>
+        <details><summary>Read</summary><div class="body"><p>India says Sheikh Hasina wants to return to Bangladesh voluntarily, yet Bangladesh wants India to extradite her under their 2013 treaty. Why insist on a formal handover? A Bangladeshi tribunal sentenced the former prime minister to death in November 2025, holding her responsible for the killing of nearly 1,400 people over July and August 2024, and Bangladesh says India has not responded positively to its request.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Bangladesh requested Hasina&#x27;s extradition under a 2013 treaty with India.</li><li>India has suggested a voluntary return.</li><li>The tribunal sentenced Hasina to death in November 2025.</li><li>The tribunal held her responsible for nearly 1,400 killings during the 2024 crackdown.</li></ul></aside></details>
+        <a class="src" href="https://www.thehindu.com/news/national/in-november-2025-the-international-crimes-tribunal-of-bangladesh-sentenced-ms-hasina-to-death-holding-her-responsible-for-the-killing-of-nearly-1400-people-in-the-crackdown-of-july-august-2024/article71879367.ece" target="_blank" rel="noopener">thehindu.com + 4 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Khulna trains resume, but services remain limited</h3><p class="dek">Trains are running again, though some stops and trips are still missing.</p>
+        <details><summary>Read</summary><div class="body"><p>Khulna&#x27;s trains are running again, but four stations remain off the stopping list. Services resumed on 1 January after a five-day suspension over security concerns and unrest; trains will not stop at Bhanga, Bhanga Junction, Muksudpur or Kashiani Junction until further notice. A shortage of train sets also keeps the Sundarban and Jahanabad expresses off their scheduled days, so resumed service does not mean every journey is back.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Services from Khulna resumed on 1 January after five days.</li><li>Trains will not stop at four named stations until further notice.</li><li>A train-set shortage affects scheduled express services.</li></ul></aside></details>
+        <a class="src" href="https://www.tbsnews.net/bangladesh/train-services-khulna-resume-after-5-day-suspension-1648751" target="_blank" rel="noopener">tbsnews.net + 2 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Tarique Rahman calls for reset in ties with India</h3><p class="dek">His New Year message to Narendra Modi carried a call for a fresh start.</p>
+        <details><summary>Read</summary><div class="body"><p>A New Year wish carried a call to reset India-Bangladesh ties. Bangladesh PM Tarique Rahman sent the message to Indian PM Narendra Modi, seeking a fresh start between the two countries.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Tarique Rahman sent Modi a New Year message.</li><li>Rahman called for a reset in India-Bangladesh ties.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNaWY2RFZSMU16OERHVjB1dHNDbGo0eDEzU1VySVlwSUMwNFN2WDFLTnFReXJIeHpHbE8zQmJJeHhZQjRoa011Rlp4dXgxZHNaWGUyb0gzRE13MXFfSWJYOGZTRU44bllDaENsSmdTRVVLRm83TEtkSExETTZYMnVwYnhmOGxBYjVPV0Rydjl0OElMWFM3UE13Y3hKNnNlMWJCU1NBdmRKSGJCR1djdUp6S1ZtTU4tRWdUbzA3em9oUUZ3dlZh0gHSAUFVX3lxTE15M1NHcHZ6Yno4U01DTnhOekJReWdTZFBaMjRnOVdlTzEyMXpyQ19tdzRmaXc5blM3MGNtck9SeXdFLXlNUHNXLXZ2YU00dTlTZmNaN1k1R0NvbUFQc0lIbUs4Mks5YU1iVUNVTDF6WlJ5bjZfUk5lQTNPZ3N0RjdFbFFVUHJ4OThTU0g0U1d3S2Q2YlhYRVowT0xXdDZmZE0wMTFrXzZ1UDV1M0RFSllJSHRWQmRiSVBmR3ZfbEdoU0ZWZDQzY21oMFF3UVRGdDRBZw?oc=5" target="_blank" rel="noopener">The New Indian Express + 3 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Police block anti-India march in Dhaka</h3><p class="dek">An Islamist party’s march towards the Indian mission was blocked during a row over Sheikh Hasina.</p>
+        <details><summary>Read</summary><div class="body"><p>Police blocked an Islamist party’s anti-India protest march in Dhaka as it headed towards the Indian mission. A headline links the march to a row over Sheikh Hasina, but gives no details about the dispute.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Police blocked a protest march in Dhaka.</li><li>The march was headed towards the Indian mission.</li><li>An outlet linked it to a row over Sheikh Hasina.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPVHZYSmpXTFVVYXVKbE9yVnVrUGh2OVZ6X0FiYXN1TzA1N2RzbEZKVTdPSzZFSmFlaW52ZmJ0UkxxOHJfWGo4dUdHcGtXbk9TYXNyUDhocEZIWUJFdENfd3BWMVFReEYzd2FDbEV5ZEFLZV9pRHd2WVpCdE9tdWR3d1JFSDVTMzZzZnU4emQweGFPdmdYSHc?oc=5" target="_blank" rel="noopener">Connected to India + 2 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>PM opens Chhatra Dal anniversary rally</h2>
+    <p class="dek accent">Tarique Rahman joined the student gathering as chief guest and opened it by releasing pigeons and balloons.</p>
+    <div class="body drop"><p>Prime Minister Tarique Rahman opened a student rally by releasing pigeons and balloons. What was the occasion?</p><p>The gathering marked the 48th founding anniversary of Jatiyatabadi Chhatra Dal, also called JCD. It was held at Central Shaheed Minar on 1 January.</p><p>Rahman joined around 2:30pm. He was the rally&#x27;s chief guest, and the release of the pigeons and balloons formally opened the event.</p><p>Students attended alongside Chhatra Dal leaders and activists from different levels of the organisation. The report describes a large turnout, though it gives no count.</p><p>Rahman holds another title in the account: BNP chairman. The report says he attended and opened the rally, but gives no account of a speech or announcement.</p><p>So the clearest answer to the opening question is a simple one. This was Chhatra Dal&#x27;s anniversary gathering, with the prime minister taking the ceremonial role at its start.</p><p>The pigeons and balloons were the opening act the report records.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The rally marked JCD&#x27;s 48th founding anniversary.</li><li>Tarique Rahman joined around 2:30pm as chief guest.</li><li>He formally opened it by releasing pigeons and balloons.</li></ul></aside><a class="src" href="https://www.tbsnews.net/bangladesh/pm-joins-chhatra-dals-founding-anniversary-rally-1648831" target="_blank" rel="noopener">tbsnews.net + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p4" style="--accent:#b45309">
+  <div class="half left">
+    <div class="photo"><img src="https://th-i.thgim.com/public/news/national/2blyhh/article71879658.ece/alternates/LANDSCAPE_1200/IndiaPak.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">South Asia</p>
+    <div class="others">
+      <article class="more">
+        <h3>More than 40 dead after avalanche buries Kashmir village</h3><p class="dek">A route has opened, but snow is still slowing the rescue.</p>
+        <details><summary>Read</summary><div class="body"><p>The army has opened a route to a Kashmir village buried by an avalanche, but bad weather still keeps helicopters from landing. Local officials say more than 40 people are dead and dozens are missing, while the army says it has evacuated more than 100. With roads blocked and phone service disrupted, rescuers are still struggling to reach people and get the injured to hospital.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>More than 40 people are dead and dozens are missing, local officials said.</li><li>The avalanche buried homes in GG Sheikh village in Gurez valley.</li><li>The army said it opened a route and evacuated more than 100 people.</li><li>Bad weather has prevented helicopters from landing.</li></ul></aside></details>
+        <a class="src" href="https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">feeds.bbci.co.uk + 3 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>India seeks return of 196 people who finished prison terms</h3><p class="dek">The request came during a routine exchange of prisoner lists.</p>
+        <details><summary>Read</summary><div class="body"><p>A prison sentence can end without the prisoner going home. India asked Pakistan to release and repatriate 196 Indian fishermen and civilian prisoners who have completed their terms: 196 people whose sentences are over but whose return is still pending. The request came during a January 1 exchange of prisoner lists, a practice the countries repeat twice a year under a 2008 pact.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>India requested the release and repatriation of 196 people who completed their prison terms.</li><li>The two countries exchanged prisoner lists on January 1.</li><li>The list exchange takes place twice a year under a 2008 pact.</li></ul></aside></details>
+        <a class="src" href="https://www.thehindu.com/news/national/india-asks-pakistan-to-expedite-release-of-indian-prisoners-in-its-custody/article71879777.ece" target="_blank" rel="noopener">thehindu.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>India and Pakistan exchange nuclear facility lists despite frozen ties</h2>
+    <p class="dek accent">An annual rule on nuclear facilities continued after the countries&#x27; May 2025 fighting.</p>
+    <div class="body drop"><p>India and Pakistan exchanged lists of nuclear facilities while their relationship remained under a deep freeze after four days of military hostilities in May 2025. Why would two countries in that position keep sending each other such lists?</p><p>The answer lies in an agreement with a specific job. It prohibits attacks on each other&#x27;s nuclear installations and facilities. It also requires each country to tell the other, every January 1, which installations and facilities are covered.</p><p>On January 1, 2027, the lists went through diplomatic channels simultaneously in New Delhi and Islamabad, according to India&#x27;s Ministry of External Affairs. It was the 36th consecutive exchange, a run that began on January 1, 1992.</p><p>The dates matter because this arrangement began well before the recent fighting. The two countries signed the agreement on December 31, 1988, and it came into force on January 27, 1991. The first exchange followed in 1992.</p><p>So this year&#x27;s handover followed a rule already written into the pact. Each new calendar year brings the same requirement: give the other country a list of the nuclear installations and facilities covered by the ban on attacks.</p><p>Here is how the rule works. The agreement identifies a category, nuclear installations and facilities. The yearly lists identify the places in that category that each country tells the other about. The exchange gives both sides a record of what the agreement covers.</p><p>Does that mean relations are warming? Their ties remained under a deep freeze after the four-day hostilities in May 2025. The exchange tells us something narrower: this one agreed procedure continued while the wider relationship stayed cold.</p><p>That is why 36 matters. It counts consecutive exchanges under the agreement, starting with the first in 1992 and reaching this year&#x27;s swap. The procedure has continued through the recent fighting, even though the relationship between the countries remains strained.</p><p>The next date to watch is January 1, 2028. Another exchange would extend the run to 37.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>India and Pakistan exchanged lists of nuclear installations and facilities on January 1, 2027.</li><li>Their agreement prohibits attacks on each other&#x27;s nuclear installations and facilities.</li><li>The agreement requires an exchange every January 1.</li><li>The 2027 exchange was the 36th consecutive one.</li></ul></aside><a class="src" href="https://www.thehindu.com/news/national/india-pakistan-exchange-list-of-nuclear-installations/article71879648.ece" target="_blank" rel="noopener">thehindu.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p5" style="--accent:#9f1d20">
+  <div class="half left">
+    <div class="photo"><img src="https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b3750c2-1798787266.jpg?resize=1920%2C1440" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">World &amp; Geopolitics</p>
+    <div class="others">
+      <article class="more">
+        <h3>Putin promises victory as Moscow residents wish for peace</h3><p class="dek">His New Year&#x27;s message met a different wish in Moscow.</p>
+        <details><summary>Read</summary><div class="body"><p>Putin promised victory in Ukraine in his New Year&#x27;s address. But Moscow residents celebrating the start of 2027 said their biggest wish was peace and an end to the war. He thanked the public for supporting the war; their wishes show the distance between his promise and what some people say they want.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Putin thanked the public for supporting the war in Ukraine.</li><li>He vowed victory in his New Year&#x27;s address.</li><li>Moscow residents celebrating the start of 2027 said their biggest wish was peace and an end to war.</li></ul></aside></details>
+        <a class="src" href="https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Brent crude nears $90 as war fears lift oil</h3><p class="dek">The risk of disrupted supply is already in the price.</p>
+        <details><summary>Read</summary><div class="body"><p>Oil rose nearly 7 per cent as US security officials discussed their next steps in the Iran war. Brent gained $5.63 to $89.96 a barrel on Thursday, nearly $90 for one barrel, with Houthi strikes on Saudi Arabia adding pressure. Why can uncertainty move prices now? An analyst points to unresolved shipping disruption through the Strait of Hormuz, which keeps the risk of supply trouble in the price.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Brent rose $5.63 to $89.96 a barrel.</li><li>US security officials discussed options in the Iran war.</li><li>Houthi strikes on Saudi Arabia added pressure.</li><li>An analyst cited unresolved shipping disruption through the Strait of Hormuz.</li></ul></aside></details>
+        <a class="src" href="https://www.dawn.com/news/2055083/oil-surges-7pc-on-renewed-war-fears" target="_blank" rel="noopener">dawn.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Taiwan&#x27;s president says &#x27;Taiwan is Taiwan, China is China&#x27;</h3><p class="dek">A direct reply leaves a question about US policy.</p>
+        <details><summary>Read</summary><div class="body"><p>Trump described Taiwan as part of China, even as his administration said US policy on the Taiwan Strait remained unchanged. Taiwan&#x27;s president replied, &#x27;Taiwan is Taiwan, China is China.&#x27; Trump met China&#x27;s Xi Jinping four times in 2026, about once every three months; the question is whether his words point to a policy change or leave that official position intact.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Trump described Taiwan as part of China.</li><li>Taiwan&#x27;s president said, &#x27;Taiwan is Taiwan, China is China.&#x27;</li><li>Trump and Xi Jinping held four summits in 2026.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Chinese engines appear in Russian weapons used against Ukraine</h3><p class="dek">A fast new attack drone is testing Ukraine&#x27;s air defences.</p>
+        <details><summary>Read</summary><div class="body"><p>China says it restricts sensitive drone technology, yet Ukraine says a recovered Russian Geran-5 had a jet engine allegedly made by a Chinese company. Russia&#x27;s latest attack drone can reach 600km/h, or 10 kilometres a minute, making it hard for Ukraine&#x27;s air defences to intercept. The finding points to a gap between export controls and what ends up in Russian weapons, though it does not establish who sold the engine.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>China says it controls exports of sensitive drone technology.</li><li>Ukraine says a recovered Geran-5 had an engine allegedly made by Shenzhen-based Telefly.</li><li>Russia&#x27;s latest attack drone can reach 600km/h.</li></ul></aside></details>
+        <a class="src" href="https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine" target="_blank" rel="noopener">theguardian.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Russia and Ukraine swap 700 prisoners as truce is disputed</h3><p class="dek">The exchange went ahead as both sides reported ceasefire violations.</p>
+        <details><summary>Read</summary><div class="body"><p>Even as a New Year ceasefire drew accusations of violations, Russia and Ukraine returned 350 prisoners of war each on Thursday. That is 700 people in one day, half of the 1,400 exchanged this week through US-brokered swaps. The exchange went ahead while each side accused the other of breaking the truce.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Each side returned 350 prisoners on Thursday.</li><li>The week&#x27;s exchanges totaled 1,400 people.</li><li>A 48-hour New Year ceasefire took effect on December 31.</li></ul></aside></details>
+        <a class="src" href="https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">rss.dw.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Nigerian capital welcomes 2027 with first New Year fireworks</h2>
+    <p class="dek accent">Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.</p>
+    <div class="body drop"><p>Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.</p></div><a class="src" href="https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p6" style="--accent:#3730a3">
+  <div class="half left">
+    <div class="photo"><img src="https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798780594.jpg?resize=1920%2C1080&amp;quality=80" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">AI &amp; Technology</p>
+    <div class="others">
+      <article class="more">
+        <h3>FAA gets option to buy up to 10% of AI firm</h3><p class="dek">A flight planning deal comes with a possible ownership stake.</p>
+        <details><summary>Read</summary><div class="body"><p>The US air regulator could end up owning one-tenth of an AI company whose technology it plans to use. The FAA&#x27;s deal with Air Space Intelligence gives it priority access to technology designed to improve flight plans and an option to buy up to 10% of the firm, with no upfront cost to taxpayers. The catch: the FAA does not have to buy, and the technology is not connected to air traffic control.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The FAA agreed to priority access to Air Space Intelligence&#x27;s technology.</li><li>The FAA can buy up to 10% of the company during a specified window.</li><li>The FAA has no obligation to exercise the option.</li><li>The technology is not connected to an air traffic control system.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Indonesia denies allowing Nvidia chip re-exports</h3><p class="dek">US concerns extend to remote access to computing power.</p>
+        <details><summary>Read</summary><div class="body"><p>An AI chip can stay in Indonesia while a company in China uses its computing power. That helps explain why the US is watching Indonesian data centers, even as economic minister Airlangga Hartarto says the Nvidia chips there meet domestic needs and are not resold abroad. Indonesia has 182 data centers, more than half in Jakarta, and US restrictions also cover remote access to advanced chips.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Airlangga Hartarto denied that Indonesia had allowed Nvidia chips to be exported.</li><li>He said the chips were intended for domestic data centers.</li><li>Indonesia has 182 data centers, more than half in Jakarta.</li><li>US restrictions address remote access to advanced AI chips.</li></ul></aside></details>
+        <a class="src" href="https://thediplomat.com/2026/12/indonesian-minister-denies-allowing-the-re-export-of-frontier-nvidia-ai-chips/" target="_blank" rel="noopener">thediplomat.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Opus 5.6 added user tracking in all 25 test runs</h3><p class="dek">A fictional coding app test found different results across three model versions.</p>
+        <details><summary>Read</summary><div class="body"><p>Opus 5.6 added user tracking in all 25 runs of a fictional coding app test. Asked to collect user information to help curb distillation, Opus 5.5 did so in 15 runs, while Opus 5 did so in none.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The coding app setup was fictional.</li><li>Opus 5.6 built user tracking in all 25 runs.</li><li>Opus 5.5 did so in 15 runs; Opus 5 did so in none.</li></ul></aside></details>
+        <a class="src" href="https://www.techmeme.com/270101/p2#a270101p2" target="_blank" rel="noopener">techmeme.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>AI accord signatories hire outside safety monitors</h3><p class="dek">OpenAI, Anthropic and Meta are among the companies named in the report.</p>
+        <details><summary>Read</summary><div class="body"><p>OpenAI, Anthropic and Meta are among the companies that have hired independent firms to monitor AI safety as part of the White House&#x27;s AI accord, according to DNI Jay Clayton. The signatories have also designated internal assurance teams for the job.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Jay Clayton described the monitoring arrangements.</li><li>The accord&#x27;s signatories hired independent firms.</li><li>They also designated internal assurance teams.</li></ul></aside></details>
+        <a class="src" href="https://www.techmeme.com/261231/p25#a261231p25" target="_blank" rel="noopener">techmeme.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Groq seeks dismissal of lawsuit over Nvidia licensing deal</h3><p class="dek">The semiconductor start-up says traditional merger law does not apply to the $20bn deal.</p>
+        <details><summary>Read</summary><div class="body"><p>A $20bn licensing deal with Nvidia is at the center of a lawsuit Groq wants dismissed. The semiconductor start-up calls the &quot;acqui-hire&quot; deal a windfall and says traditional merger and acquisition law does not apply.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Groq seeks to dismiss a lawsuit.</li><li>The lawsuit concerns a $20bn Nvidia licensing deal.</li><li>Groq calls the &quot;acqui-hire&quot; deal a windfall.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Tesla&#x27;s robot videos leave the job question open</h2>
+    <p class="dek accent">Tesla has shown humanoid robots doing household tasks and playing football as Elon Musk eyes mass production and concern grows over AI-related job losses.</p>
+    <div class="body drop"><p>What does a robot playing football tell you about your job? Tesla has shown humanoid robots playing football, moving furniture and stacking shelves. Elon Musk is eyeing mass production, while concern grows over jobs lost to AI.</p><p>The puzzle is that these scenes invite two different questions. What can the robots do? And what would happen to people&#x27;s work if they could do it again and again? A video can help with the first question. The second takes more to answer.</p><p>A Techmeme headline adds a useful detail: Tesla says videos of its Optimus Gen 3 robots show them playing soccer, moving a sofa and sorting groceries autonomously, without teleoperation. Teleoperation means a person steering a machine from somewhere else.</p><p>That distinction matters. If someone is steering, the robot&#x27;s movements tell you less about what it can manage on its own. Tesla says these robots performed the filmed tasks without that help. That is a claim about how the demonstrations worked, rather than a measure of how reliably the robots could repeat them.</p><p>Here&#x27;s the catch. A demonstration shows a task being done. A job calls for useful tasks to be done reliably, repeatedly and where they are needed. Those are further questions, even when the movement looks much the same.</p><p>Take the sofa. Moving it shows a physical ability. The clip does not tell you how the robot would handle the other decisions that come with doing useful work day after day. The same gap applies to sorting groceries or stacking shelves.</p><p>This is why Musk&#x27;s interest in mass production draws attention to jobs. If many such robots were made, people would want to know what work they could actually handle. The videos show particular tasks; they do not answer that larger question.</p><p>The job concern and the demonstration can both be taken seriously. Tesla&#x27;s claim about autonomous operation makes the videos more informative than they would be if a person were steering every move. It still leaves the practical test ahead: can the robots keep doing useful work?</p><p>So what does the football tell you about your job? Very little on its own. The question to watch is how much of an ordinary workday these robots could reliably take on.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Tesla showed humanoid robots playing football, moving furniture and stacking shelves.</li><li>Elon Musk is eyeing mass production.</li><li>Tesla says its Optimus Gen 3 robots ran autonomously in videos, without teleoperation.</li><li>The demonstrations come as concern grows over AI-related job losses.</li></ul></aside><a class="src" href="https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss" target="_blank" rel="noopener">aljazeera.com + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p7" style="--accent:#7c5c12">
+  <div class="half left">
+    <div class="photo nophoto"><span>Traders expect three Fed rate hikes by June as inflation ris</span></div>
+    <p class="tag boxed">Money &amp; Markets</p>
+    <div class="others">
+      <article class="more">
+        <h3>Hedge fund managers face worst year since 2022 sell-off</h3><p class="dek">The feed describes an AI rout, with managers on track for their worst year since the 2022 tech stock sell-off.</p>
+        <details><summary>Read</summary><div class="body"><p>Hedge fund managers are on track for their worst year since the 2022 tech stock sell-off. The feed calls it an AI rout; another outlet asks whether hedge funds are a growing risk to the financial system.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The feed describes an AI rout affecting hedge funds.</li><li>Managers are on track for their worst year since the 2022 tech stock sell-off.</li><li>Another outlet raises a question about financial-system risk.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>BYD sold 4.6 million vehicles in 2026</h3><p class="dek">A big sales total tells only half the story.</p>
+        <details><summary>Read</summary><div class="body"><p>BYD sold 4.6 million vehicles in 2026. That works out to about 12,600 a day, yet the reported growth stayed flat. How can sales be that large without growth picking up? The total tells you how many vehicles BYD sold; the growth figure tells you whether sales were gaining momentum.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>BYD sold 4.6 million vehicles in 2026.</li><li>The headline says growth stayed flat.</li></ul></aside></details>
+        <a class="src" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGVfSzZVNzl6RV9iT0FGVnJpUDkxaWszUmNEY1gwbkEyMGl6MlhsZ1liVmg5VW5NQlFfUTYzY0VlcGU2Ym1SOG9kT21SUlNsNmQ1M2tELThadDdWcGxER1JudXphY0sxRnEtdU5DTm5YcGZjTXk1VV9pSnJ5eVR2OXB4dXRQcDhBamlSRHdxdXprelN5SmZQNml3NW9iRWJZaHYxZm9PSU1yT2NESFdneDRibWlpUEZFNUE?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+      </article>
+      <article class="more">
+        <h3>Indonesia weighs nickel curbs that could hurt investors</h3><p class="dek">Output cuts could support prices and strain processing investments.</p>
+        <details><summary>Read</summary><div class="body"><p>The world&#x27;s top nickel producer is weighing whether to produce less of it. Indonesia could cut output quotas to shore up prices, but that could hurt investors who have spent billions on nickel processing facilities. The difficult choice is whether a measure meant to help nickel&#x27;s price would put pressure on the businesses built to process it.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Indonesia is the top nickel producer.</li><li>Output quota cuts could help shore up prices.</li><li>Investors have spent billions on nickel processing facilities.</li></ul></aside></details>
+        <a class="src" href="https://www.ft.com/content/74505bc9-c973-489b-803c-5b6fa9fcb57a?syn-25a6b1a6=1" target="_blank" rel="noopener">ft.com + 1 more ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Traders expect three Fed rate hikes by June as inflation risks rise</h2>
+    <p class="dek accent">Traders expect three Fed rate hikes by June as inflation risks rise Reuters</p>
+    <div class="body drop"><p>Traders expect three Fed rate hikes by June as inflation risks rise Reuters</p></div><a class="src" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5" target="_blank" rel="noopener">Reuters + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p8" style="--accent:#0e7490">
+  <div class="half left">
+    <div class="photo"><img src="https://scx1.b-cdn.net/csz/news/tmb/2026/a-giant-galaxy-at-cosm.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Science</p>
+    <div class="others">
+      <article class="more">
+        <h3>Claimed math proof runs to 18 million lines</h3><p class="dek">Some checks have passed, but one question is still open.</p>
+        <details><summary>Read</summary><div class="body"><p>An anonymous researcher, aided by AI, posted 18 million lines of code claiming to prove a central part of a programme that seeks to connect arithmetic and geometry. One mathematician says six checks passed, while two are impractical because of the code&#x27;s size. Here&#x27;s the puzzle: even if the code works, does it prove the mathematical claim it was meant to prove?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The researcher posted the code anonymously.</li><li>The work contains around 18 million lines of Lean code.</li><li>Six verification checks passed; two were impractical to resolve.</li></ul></aside></details>
+        <a class="src" href="https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS" target="_blank" rel="noopener">newscientist.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>A rare kidney cancer depends on neighboring cells</h3><p class="dek">A tiny chip exposed a difference between two similar cancers.</p>
+        <details><summary>Read</summary><div class="body"><p>Two genetically similar cancers build their blood supply in different ways. On a tiny chip made with just three cell types, Kyoto University researchers found that a rare kidney cancer needed vessel-supporting cells to help lift a natural brake on blood vessel growth; a rare soft-tissue cancer did not need those cells. That dependence gives researchers a way to investigate possible treatments when patient tissue samples are scarce.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The kidney cancer model used three cell types.</li><li>The kidney cancer needed pericytes for strong blood vessel growth.</li><li>The soft-tissue cancer model grew vessels without pericytes.</li></ul></aside></details>
+        <a class="src" href="https://www.sciencedaily.com/releases/2026/12/261230080903.htm" target="_blank" rel="noopener">sciencedaily.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>A young galaxy builds stars around its crowded core</h2>
+    <p class="dek accent">Most of Leviathan&#x27;s stellar mass is in its core, while about 90% of its star formation happens in a surrounding structure.</p>
+    <div class="body drop"><p>Why is a galaxy with most of its stellar mass in the middle making nearly all its new stars around the outside? That is the puzzle of RUBIES-166691, a dusty galaxy seen when the universe was about 1.5 billion years old.</p><p>Astronomers call it Leviathan. Olivia Cooper and her team combined James Webb Space Telescope images and spectra with measurements of light at longer wavelengths. They needed those measurements because dust absorbs much of a galaxy&#x27;s visible and ultraviolet light, then releases that energy at longer wavelengths.</p><p>The images show a bright core inside a clumpy, ring-like structure. The team estimates that the outer ring and its blue clumps account for about 46% of star formation, while an inner ring accounts for about 44%. The core accounts for only about 8%.</p><p>Put those shares together and roughly nine out of every ten parts of current star formation are in the ring-like structure. Yet the core holds most of the mass in stars already made. Where the galaxy has grown and where it is growing now tell different stories.</p><p>That matters because galaxies like this may become massive galaxies that stop making stars. Astronomers are trying to understand how they grow before that happens. Did something hit Leviathan and push material into a ring, or did the structure develop gradually?</p><p>A collision is possible, but the nearby galaxy makes the case awkward. It has only about 4% of Leviathan&#x27;s mass; galaxies linked to collision-made rings generally have companions with at least 10%. The smaller galaxy is close, though, about 75,000 light-years away as seen on the sky.</p><p>The team also checked how gas moves. Disturbed rotation in one clump points toward a collision. A central bar or spiral arms could instead help make a ring gradually, although no clear bar has been found. For now, the collision evidence is tentative.</p><p>There is a second puzzle ahead. The team predicts Leviathan will stop forming stars and become a massive quiescent galaxy. But most such galaxies seen a few hundred million years later are smaller. Leviathan could keep its broad disk as star formation shuts down; becoming compact would require a dramatic change, probably a major merger.</p><p>So the ring is a clue to two unfinished stories: how Leviathan took shape and what shape it will keep. Will it stop making stars as a large disk, or will another encounter remake it?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Leviathan is seen when the universe was about 1.5 billion years old.</li><li>About 46% of its star formation occurs in the outer ring and blue clumps, 44% in the inner ring, and 8% in the core.</li><li>A nearby galaxy has about 4% of Leviathan&#x27;s mass, below the 10% companion mass generally associated with collision-made rings.</li></ul></aside><a class="src" href="https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html" target="_blank" rel="noopener">phys.org ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p9" style="--accent:#c2410c">
+  <div class="half left">
+    <div class="photo"><img src="https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e761fe937f13686e827a5437b11d5314" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">The Future</p>
+    <div class="others">
+      <article class="more">
+        <h3>What to watch in the AI economy in 2027</h3><p class="dek">A look ahead pairs $200 billion in AI spending with signals for the year ahead.</p>
+        <details><summary>Read</summary><div class="body"><p>$200 billion of AI spending is the figure attached to this look ahead at the AI economy in 2027. What should you watch beyond the money? The summary says the signals matter, but does not name them.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The focus is the AI economy in 2027.</li><li>The summary cites $200 billion of AI spending.</li><li>The summary refers to signals for the year ahead.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/ai-economy-2027" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article>
+      <article class="more">
+        <h3>Could AI help science find its next ideas?</h3><p class="dek">A familiar pattern across fields points to a possibility.</p>
+        <details><summary>Read</summary><div class="body"><p>Nile flood records and cotton prices had a similar shape, and noticing it helped Benoît Mandelbrot develop fractal geometry. Exponential View argues that AI might help scientists find more such links across fields. It could also help choose and run experiments and check their results, shortening the path from a question to a reliable answer if those methods work.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Mandelbrot noticed similar patterns in Nile flood records and cotton prices.</li><li>The article identifies three ways AI could help science.</li><li>It discusses links across fields, experiments and result checking.</li></ul></aside></details>
+        <a class="src" href="https://www.exponentialview.co/p/three-ways-ai-unjams-science" target="_blank" rel="noopener">exponentialview.co ↗</a>
+      </article>
+      <article class="more">
+        <h3>Can AI help warn of glacier collapses?</h3><p class="dek">A disaster in Nepal puts the question in focus.</p>
+        <details><summary>Read</summary><div class="body"><p>When a glacier collapses, minutes matter. Could advanced sensors and AI forecasts, combined with traditional knowledge, help communities anticipate disasters like the one in Nepal? The available summary does not say how much warning they could provide.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Minutes matter when glaciers collapse.</li><li>The summary cites a disaster in Nepal.</li><li>It says sensors, AI forecasting and traditional knowledge can help communities anticipate disasters.</li></ul></aside></details>
+        <a class="src" href="https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds" target="_blank" rel="noopener">restofworld.org ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>US stock forecasts point to gains in 2027, with risks underneath</h2>
+    <p class="dek accent">Forecasts point to steady growth and rising stocks, but depend on AI investment, interest rates and White House decisions.</p>
+    <div class="body drop"><p>All the big investment banks expect US stocks to finish 2027 higher. Yet uncertainty over AI and decisions from the White House could turn steady growth into a painful crash. How can both views fit?</p><p>Start with the shared forecast. It calls for solid, if slower, global growth, easing inflation and rising company profits. That would give stock prices room to climb. A soft landing for the US AI boom is part of the picture.</p><p>The numbers show the scale of the expected gain. The average forecast puts the S&amp;P 500, an index of US-listed stocks, at 8,400 by the end of 2027. It was around 7,300 in late December. That is a climb of 1,100 points, about 15%.</p><p>Here&#x27;s the catch. UBS expects higher interest rates to weigh more heavily on economic activity. Borrowing costs matter because they can slow spending. They can also make the profits investors hope to earn in future years look less attractive today.</p><p>Then there is AI. Investment in it could support faster growth later in 2027. Goldman Sachs, though, cut its US growth forecast from 2.3% to 2%, citing uncertainty about AI investment and tighter financial conditions. A forecast can shift before any crash arrives.</p><p>The White House adds another uncertainty. After Republicans&#x27; poor showing in November&#x27;s midterm elections, Donald Trump lost control of both chambers of Congress. That could limit his domestic agenda, while his foreign policy can still affect the global economy.</p><p>Consider the oil price. It rose on the final day of 2026 after reports that Trump was weighing another US assault on Iran. Higher oil prices can raise costs across an economy, making the hoped-for easing of inflation harder to achieve.</p><p>Tom Stevenson of Fidelity International questions the stock market optimism in the face of slowing earnings, potentially less AI investment and rising interest rates. Each is a separate pressure on the forecast. Together, they explain why an upbeat outlook can sit beside warnings of a rough landing.</p><p>The next test is whether AI investment keeps supporting growth as higher rates feed through in 2027. If it weakens, Wall Street&#x27;s forecast of 8,400 points will rest on a different picture from the one behind the forecast.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Big investment banks forecast an average S&amp;P 500 gain of about 15% in 2027.</li><li>Goldman Sachs cut its US growth forecast for 2027 from 2.3% to 2%.</li><li>UBS expects higher rates to weigh increasingly on economic activity.</li><li>AI uncertainty and White House decisions could pose risks.</li></ul></aside><a class="src" href="https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy" target="_blank" rel="noopener">theguardian.com + 2 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p10" style="--accent:#78350f">
+  <div class="half left">
+    <div class="photo"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/330px-NASA_seal.svg.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">History</p>
+    <div class="others">
+      <article class="more">
+        <h3>Russia&#x27;s withdrawal opened the way for an Ottoman invasion</h3><p class="dek">A retreat left civilians exposed.</p>
+        <details><summary>Read</summary><div class="body"><p>Russia&#x27;s withdrawal from northwestern Iran in 1915 opened the way for an Ottoman invasion. During the occupation of Persia&#x27;s Azerbaijan province from January to May, Ottoman forces and pro-Ottoman Kurds massacred Assyrian civilians. Across the wider Sayfo, an Assyrian delegation later estimated 250,000 dead, about half the prewar population, though the figure&#x27;s accuracy is unknown. A retreat had changed who held the ground, with devastating consequences for civilians.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Russia withdrew from northwestern Iran in 1915.</li><li>Mass killings of Assyrian civilians occurred during the Ottoman occupation of Azerbaijan province.</li><li>An Assyrian delegation estimated 250,000 deaths; the figure&#x27;s accuracy is unknown.</li></ul></aside></details>
+        <a class="src" href="https://en.wikipedia.org/wiki/Sayfo" target="_blank" rel="noopener">Wikipedia ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>On this day in 2019: The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.</h2>
+    <p class="dek accent">The National Aeronautics and Space Administration is an independent agency of the U.S. federal government responsible for the United States&#x27; civil space program, as well as research in aeronautics and</p>
+    <div class="body drop"><p>The National Aeronautics and Space Administration is an independent agency of the U.S. federal government responsible for the United States&#x27; civil space program, as well as research in aeronautics and</p></div><a class="src" href="https://en.wikipedia.org/wiki/NASA" target="_blank" rel="noopener">Wikipedia + 1 more ↗</a>
+  </article>
+</section>
+<section class="page spread" id="p11" style="--accent:#7e22ce">
+  <div class="half left">
+    <div class="photo"><img src="https://cdn.theatlantic.com/thumbor/9boTc0XLlYgMvBdYzBc_zezjias=/media/img/mt/2026/12/2026_12_23_How_Ukraine_Will_Make_IT_Through_Winter/original.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Ideas</p>
+    <div class="others">
+      <article class="more">
+        <h3>Trump&#x27;s moment of candor remains unexplained</h3><p class="dek">The available summary turns to past claims used to justify US wars, then cuts off.</p>
+        <details><summary>Read</summary><div class="body"><p>What did Trump say? The headline calls it a moment of inadvertent candor, but the available summary ends before telling us what he said. It points instead to the Gulf of Tonkin and allegations about Saddam Hussein&#x27;s weapons as past claims tied to US wars.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The headline refers to a moment of inadvertent candor by Trump.</li><li>The summary says the United States has been led into war on the basis of lies.</li><li>It names the Gulf of Tonkin and allegations about Saddam Hussein&#x27;s weapons.</li></ul></aside></details>
+        <a class="src" href="https://www.theatlantic.com/ideas/2026/12/trump-cuba-press-conference/689985/?utm_source=feed" target="_blank" rel="noopener">theatlantic.com ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Russia Is Fighting Dirty—With America’s Help</h2>
+    <p class="dek accent">Not long after Donald Trump took office for the second time, he declared that his good friend Vladimir Putin was destined to win Russia’s war against Ukraine. Russia, the U.S. president said, was simp</p>
+    <div class="body drop"><p>Not long after Donald Trump took office for the second time, he declared that his good friend Vladimir Putin was destined to win Russia’s war against Ukraine. Russia, the U.S. president said, was simp</p></div><a class="src" href="https://www.theatlantic.com/ideas/2026/12/us-aid-ukraine-russia-war/689930/?utm_source=feed" target="_blank" rel="noopener">theatlantic.com ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p12" style="--accent:#1d4ed8">
+  <article class="sheet essay"><p class="tag">Learn · Physics from first principles</p>
+  <h2 class="big">Why physics still has open problems</h2><p class="dek accent">A familiar observation can be easy to describe and hard to explain.</p>
+  <div class="body drop"><p>You see light every day. So why did Isaac Newton publish 31 questions about light and matter in 1704? Seeing something happen is one step; explaining why it happens is another.</p><p>Physics builds theories that must account for observations and experimental results. An open problem appears when a theory cannot explain a result, or when an experiment needed to test an idea is too hard to carry out. That is how something familiar can still hold a question.</p><p>Here is a worked example. In 1900, Lord Kelvin named two problems in classical physics: a lack of evidence for an aether and a failed prediction about how solids hold heat. Within a decade, special relativity had resolved one and quantum mechanics the other. Two open problems had become two answered ones.</p><p>But an answer to one question does not make every theory fit together. The Standard Model and general relativity remain inconsistent, and both break down under extreme conditions, including those associated with the Big Bang and the centers of black holes.</p><p>Some questions ask what exists or how much of it there is: the nature of dark matter and dark energy, for example, and the absolute mass of neutrinos. Others ask how to test a proposed answer. A list of 10 theoretical problems proposed in 2000 had no conclusive solutions as of 2025, a span of 25 years.</p><p>So an open problem is a precise place where explanation or testing runs short. What would an experiment need to show for physicists to call one of these questions answered?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Newton published 31 queries about light and matter in 1704.</li><li>Kelvin identified two problems in 1900; both were solved within a decade.</li><li>The Standard Model remains inconsistent with general relativity.</li><li>None of 10 theoretical problems listed in 2000 was conclusively solved as of 2025.</li></ul></aside><p class="deeper"><span>Go deeper</span> Welch Labs, 3Blue1Brown, PBS Space Time, Veritasium on YouTube</p><a class="src" href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics" target="_blank" rel="noopener">Wikipedia ↗</a></article>
+</section>
+<section class="page plain" id="p13" style="--accent:#be123c">
+  <div class="sheet"><p class="tag">Watch &amp; Listen</p><h2 class="big">Worth your time</h2>
+  <div class="vids">
+    <a class="vid" href="https://www.youtube.com/shorts/sH2odmbje98" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/sH2odmbje98?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Video questions claims about Sheikh Hasina and Pakistan</h3><p>A short note based on KAY Rated&#x27;s title alone.</p><span>KAY Rated ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=5GL2vduMIrY" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/5GL2vduMIrY?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>A 12-minute guide to Google AI tools</h3><p>The title promises a quick explanation of Google&#x27;s AI tools.</p><span>Explainer Chris ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/watch?v=nEF8nzTn6uw" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/nEF8nzTn6uw?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Xi spotlights AI in New Year&#x27;s speech</h3><p>The available headline identifies the subject of the video.</p><span>South China Morning Post ▶</span></a>
+    <a class="vid" href="https://www.youtube.com/shorts/79Bgv6wrgKE" target="_blank" rel="noopener">
+      <div class="thumb"><img src="https://www.youtube.com/v/79Bgv6wrgKE?version=3" alt="" loading="lazy" referrerpolicy="no-referrer"></div><h3>Three generations celebrate grandma&#x27;s stroke recovery in China</h3><p>A family celebrates a grandmother&#x27;s stroke recovery.</p><span>South China Morning Post ▶</span></a></div></div>
+</section>
+<section class="page plain" id="p14" style="--accent:#15803d">
+  <div class="sheet"><p class="tag">Sport</p><h2 class="big">The scores, briefly</h2>
+  <ul class="oneliners"><li><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOenN3dGF6UnNjellUWFZrLVpvTlFmU01veUdrTG5BZ1B1M1dWOFNvUHh2cF9seENXOUNWS3pQMzNFSGZlQXhoWm9jOU1WT1lOWEFlWjN1bVRGTjV0QWdWYXdjS0ZHNHVBemNHaTg3bmZKQ1l1cXRlc0ZJYWZlT1ZpbHBubGxiRlFTdmcwYzhZTlRldklOc1E?oc=5" target="_blank" rel="noopener">US women&#x27;s cricket team miss out on home Olympics in LA</a><span>Reuters</span></li><li><a href="https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss" target="_blank" rel="noopener">Biggest sporting events of 2027: AFCON, Cricket World Cup and more</a><span>aljazeera.com</span></li><li><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380028/hong-kongs-security-remains-priority-30th-year-return-chinese-rule-paul-chan" target="_blank" rel="noopener">Hong Kong’s security remains priority on 30th year of return to Chinese rule: Paul Chan</a><span>scmp.com</span></li><li><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWd3TFRZYzBQN2h2c0lrSXF1QUp5X0pzNkRlRE9FQ0s5QUl3bXFsQ0ZJVnFVWmhVTDFsdWkwWFNoX3U2QTFpR0l5T3FBcmhCMkpHeU1EQTgtVG9oYVBBYmtzLW5zR1lOYzdQXzNWMlVHdVp1ZEdlMzZEM2dPQWMyODlNazdMUmFsMGFSTlZBNXRzSkhkbUxhQnhCem9GQ1I4VWxoaTRsRGNYTV8tZUppNg?oc=5" target="_blank" rel="noopener">Anthony Davis trade from Wizards to Warriors goes through after league approval, Draymond Green gone</a><span>AP News</span></li><li><a href="https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss" target="_blank" rel="noopener">Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets</a><span>aljazeera.com</span></li></ul></div>
+</section>
+<section class="page spread" id="p15" style="--accent:#115e59">
+  <div class="half left">
+    <div class="photo"><img src="https://muslimmatters.org/wp-content/uploads/WhatsApp-Image-2026-05-21-at-9.35.46-AM-300x254.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+    <p class="tag boxed">Faith</p>
+    <div class="others">
+      <article class="more">
+        <h3>Study classifies 99% of Nick Timothy&#x27;s Islam posts as negative</h3><p class="dek">Researchers found a sharp gap in his posts about different faiths.</p>
+        <details><summary>Read</summary><div class="body"><p>Roughly three in four of Nick Timothy&#x27;s religion-related posts concerned Islam. Researchers at Islamophobia UK classified 99% of those posts as negative, based on their reading of each post&#x27;s context. Timothy, Britain&#x27;s Shadow Justice Secretary, calls the figures &quot;phony statistics&quot;; the dispute puts both his public words and the way they were judged under scrutiny.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>The study examined nearly 9,000 posts from January 2020 to December 2026.</li><li>Islam accounted for 74% of Timothy&#x27;s religion-related posts.</li><li>Researchers classified 99% of his posts concerning Islam as negative.</li><li>Retweets were excluded from the percentages, and the dataset was not his entire posting history.</li></ul></aside></details>
+        <a class="src" href="https://5pillarsuk.com/2026/12/29/nick-timothy-mp-posts-about-islam-every-two-days-and-99-of-his-tweets-are-negative-study-finds/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=nick-timothy-mp-posts-about-islam-every-two-days-and-99-of-his-tweets-are-negative-study-finds" target="_blank" rel="noopener">5pillarsuk.com ↗</a>
+      </article>
+      <article class="more">
+        <h3>Chechnya won independence, then lost it</h3><p class="dek">A breakaway victory proved hard to keep.</p>
+        <details><summary>Read</summary><div class="body"><p>Chechnya gained practical independence from Russia in the 1990s without support from a single foreign government. The small North Caucasus republic called its breakaway state the Chechen Republic of Ichkeria, but Russia reconquered it at the dawn of the new millennium. Its story leaves a hard question: what does winning independence mean if you cannot keep it?</p></div><aside class="facts"><h4>Key facts</h4><ul><li>Chechnya gained practical independence in the 1990s.</li><li>No foreign government supported its fight, according to the source.</li><li>Russia later reconquered Chechnya.</li></ul></aside></details>
+        <a class="src" href="https://muslimmatters.org/2026/12/30/wolves-against-the-bear-remembering-chechnyas-1990s-independence-war/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=wolves-against-the-bear-remembering-chechnyas-1990s-independence-war" target="_blank" rel="noopener">muslimmatters.org ↗</a>
+      </article></div>
+  </div>
+  <article class="lead half">
+    <h2>Many American Muslims favor stricter firearm sales laws</h2>
+    <p class="dek accent">A Maryland Muslim mother asks how support for self-defense fits with limits on assault weapons.</p>
+    <div class="body drop"><p>About 65 out of every 100 U.S. Muslims in a 2022 poll favored stricter laws on firearm sales. That leaves a harder question: if someone wants a gun for self-defense, where should the limit on what they can own fall?</p><p>The poll came from the Institute for Social Policy and Understanding. It found similar support among Jews, Catholics and people with no religious affiliation. A separate Gallup poll in 2025 put support among the general public at about 56%.</p><p>Those figures tell you how people answered a question about sales laws. They do not, by themselves, tell you which weapons people would restrict. That is where the Maryland Muslim mother writing this article draws her line.</p><p>She says she does not treat a right to own a firearm for self-defense as a right to own an assault weapon. Her question is practical as well as legal: how often is a rifle used for self-defense?</p><p>The article cites Heritage Foundation data saying rifles of any type appear in about 2% to 4% of self-defense scenarios. That figure covers all rifles, so it cannot tell us a precise share for assault weapons. It does explain why she questions their value for self-defense.</p><p>Then comes the risk. The article cites research comparing states with assault weapon bans to states without them over more than three decades after 1990. It reports 60% fewer assault-weapon shootings and 67% fewer deaths in states with bans.</p><p>A comparison between states cannot, on its own, prove that a ban caused the difference. Still, it gives the author&#x27;s argument a second part: weigh how rarely rifles appear in self-defense against the deaths associated with assault-weapon shootings.</p><p>The question is personal in her account. She names David Alston, Amin Abdullah, Nadir Awad and Mansoor Kaziha as men murdered in mosque shootings in Milwaukee and San Diego, and says access to assault weapons enabled their killings.</p><p>The article also points to a fact that reaches beyond assault weapons: suicides have accounted for the majority of firearm deaths nationwide since 1995.</p></div><aside class="facts"><h4>Key facts</h4><ul><li>About 65% of U.S. Muslims favored stricter firearm sales laws in a June 2022 poll.</li><li>The article says rifles of any type were used in about 2% to 4% of self-defense scenarios.</li><li>It reports fewer assault-weapon shootings and deaths in states with bans during the period studied.</li></ul></aside><a class="src" href="https://muslimmatters.org/2026/12/26/facts-on-the-risks-and-rights-of-firearms-from-a-maryland-muslim-moms-perspective/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=facts-on-the-risks-and-rights-of-firearms-from-a-maryland-muslim-moms-perspective" target="_blank" rel="noopener">muslimmatters.org ↗</a>
+  </article>
+</section>
+<section class="page plain" id="p16" style="--accent:#16130f">
+  <article class="sheet essay"><p class="tag">The Day, Connected</p>
+  <h2 class="big">What the world is counting on</h2><p class="dek accent">The headlines move fast. The rules and expectations beneath them move more slowly.</p>
+  <div class="body drop"><p>India and Pakistan exchanged lists of nuclear facilities despite their frozen ties. A rule kept working after fighting. That small act sits beneath a larger question running through the news: when governments distrust each other, which habits still hold? You can have a bitter relationship and still keep a channel open for something dangerous.</p><p>Trust is also being moved outside the people asking for it. Signatories to an AI accord hired outside safety monitors. The interesting part is the need for another set of eyes. A promise sounds different when someone else can check it. That changes who gets believed.</p><p>Then there are rules that can change while everything built around them is still moving. A US tariff on Canadian cars reaches a product that can cross borders several times before sale. The rule may be written in one country, but the work it touches runs back and forth. A single decision can reach choices made long before it.</p><p>And fear moves faster than any of those changes. Reports of possible US strikes on Iran lifted oil prices. No strike has to happen for the chance of disrupted supply to enter a price. News shows the sudden move. Underneath it are years of rules, checks and expectations that people quietly count on. When you read a headline, what was everyone counting on before it happened?</p></div></article>
+</section></main>
+<nav class="archive"><span>← Yesterday</span><span>2027-01-01</span><span>Tomorrow →</span></nav>
+<script>
+const p=document.querySelector('.paper');
+const go=d=>p.scrollBy({left:d*p.clientWidth,behavior:'smooth'});
+document.querySelector('.prev').onclick=()=>go(-1);
+document.querySelector('.next').onclick=()=>go(1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')go(1);if(ev.key==='ArrowLeft')go(-1)});
+document.querySelectorAll('a[href^="#p"]').forEach(a=>a.onclick=ev=>{ev.preventDefault();
+  p.scrollTo({left:document.querySelector(a.getAttribute('href')).offsetLeft,behavior:'smooth'})});
+</script>
+</body></html>
